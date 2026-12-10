@@ -1,0 +1,1099 @@
+{
+  "id": "bad-habits",
+  "accent": "rose",
+  "theme": "不良嗜好",
+  "themeEn": "Bad Habits",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ac6ede2000000001a0201e8?type=video&xsec_token=ABgnWzqAb2vVxGuQ9UoOdkQ5sWUHpGEfxfwmB8j5asmyI=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|不良嗜好的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "picking nose",
+      "chinese": "挖鼻孔",
+      "ipa": "ˈpɪkɪŋ noʊz",
+      "image": "vocab/bad-habits/01.webp",
+      "analysis": {
+        "sense": "Picking your nose with a finger; a gross, unhygienic little habit, especially in public.",
+        "definition": "Digging inside your nose with a finger to remove mucus; widely seen as rude and unhygienic, especially when done in public.",
+        "examples": [
+          "Stop picking your nose — grab a tissue instead.",
+          "He got caught picking his nose on the security camera at work."
+        ],
+        "forms": [
+          "pick your nose"
+        ],
+        "wordFamily": [
+          {
+            "word": "pick",
+            "pos": "verb",
+            "chinese": "挖；抠；挑选"
+          },
+          {
+            "word": "nose",
+            "pos": "noun",
+            "chinese": "鼻子"
+          }
+        ],
+        "synonyms": [
+          "nose-picking"
+        ],
+        "antonyms": [
+          "using a tissue"
+        ],
+        "confusables": [
+          "picking at"
+        ],
+        "history": "pick 来自中古英语 piken（戳、抠），nose 来自古英语 nosu；pick your nose 这个动作短语在英语里出现已久，是儿童行为描写和卫生教育里的经典表达，字面直白、毫无修饰。",
+        "mnemonic": "画面记：pick 是『抠、挖』，nose 是鼻子——手指在鼻孔里抠，就是 picking your nose，不用多想。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'picking nose' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语说法，直白甚至有点粗俗感；正式场合谈卫生问题时会改说 nose-picking 或直接避开这个话题。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，直白的动作描述，两地都这么说。",
+          "evidence": [
+            "美国卫生教育材料里常对孩子说 Don't pick your nose",
+            "美式口语中 nose-picker 是挖鼻孔的人（带贬义）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɪ kɪŋ noʊz",
+          "fastIpa": "ˈpɪkɪŋ noʊz",
+          "notes": "picking 重音在第一音节，-ing 读 /ɪŋ/；nose 读 /noʊz/，词尾是浊音 /z/ 不是 /s/。"
+        },
+        "usageNotes": "地道说法是 pick your nose（带物主代词）：Stop picking your nose! 博主卡面写 picking nose 是省略了 your 的标题式写法，跟人说话时要把 your 加回去。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "smoking",
+      "chinese": "吸烟",
+      "ipa": "ˈsmoʊkɪŋ",
+      "image": "vocab/bad-habits/02.webp",
+      "analysis": {
+        "sense": "The habit of inhaling smoke from cigarettes, vapes, or other tobacco products.",
+        "definition": "Breathing in smoke from a burning cigarette, cigar, or pipe, or vapor from an e-cigarette; as a habit, the leading preventable cause of serious illness.",
+        "examples": [
+          "Smoking is not allowed anywhere inside the office building.",
+          "He quit smoking last year after twenty years of a pack a day."
+        ],
+        "forms": [
+          "smoke",
+          "smokes",
+          "smoked"
+        ],
+        "wordFamily": [
+          {
+            "word": "smoke",
+            "pos": "verb",
+            "chinese": "吸烟；冒烟"
+          },
+          {
+            "word": "smoker",
+            "pos": "noun",
+            "chinese": "吸烟者"
+          },
+          {
+            "word": "nonsmoking",
+            "pos": "adjective",
+            "chinese": "禁止吸烟的；无烟的"
+          }
+        ],
+        "synonyms": [
+          "puffing",
+          "lighting up"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "smoldering"
+        ],
+        "history": "smoke 来自古英语 smoca（烟），动词 smocian（冒烟）；吸烟义随着烟草从美洲传入欧洲而产生，smoking 在 19 世纪后固定指吸烟这一习惯，no smoking 则成了全世界最常见的禁令标语之一。",
+        "mnemonic": "smoke 本义就是『烟』：嘴里冒烟的习惯就是 smoking——看到烟，想到吸烟。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'smoking' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，医疗、法律和日常语境都用；禁烟标识上的 No smoking 是最常见的固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英完全通用；美式拼写和用法无任何英式差异。",
+          "evidence": [
+            "美国公共场所标识 No smoking / Smoke-free building",
+            "CDC 等美国机构的标准用词就是 smoking"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsmoʊ kɪŋ",
+          "fastIpa": "ˈsmoʊkɪŋ",
+          "notes": "重音在第一音节；smoke 的 o 读双元音 /oʊ/，别读成单个短音。"
+        },
+        "usageNotes": "smoking 既可指吸烟习惯，也可作形容词区分区域：smoking area / nonsmoking section；在美国餐厅问 smoking or nonsmoking 是老一代说法，现在多数场所全场禁烟。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "drinking",
+      "chinese": "饮酒",
+      "ipa": "ˈdrɪŋkɪŋ",
+      "image": "vocab/bad-habits/03.webp",
+      "analysis": {
+        "sense": "As a bad habit: drinking alcohol regularly or heavily; problem drinking.",
+        "definition": "Consuming alcoholic beverages; in the bad-habits sense, drinking alcohol often or in amounts that harm your health, work, or relationships.",
+        "examples": [
+          "His drinking got so bad that his family staged an intervention.",
+          "Drinking and driving is illegal in every state."
+        ],
+        "forms": [
+          "drink",
+          "drinks",
+          "drank",
+          "drunk"
+        ],
+        "wordFamily": [
+          {
+            "word": "drink",
+            "pos": "verb",
+            "chinese": "喝；饮酒"
+          },
+          {
+            "word": "drinker",
+            "pos": "noun",
+            "chinese": "饮酒者"
+          },
+          {
+            "word": "drunk",
+            "pos": "adjective",
+            "chinese": "喝醉的"
+          }
+        ],
+        "synonyms": [
+          "alcohol use",
+          "binge drinking"
+        ],
+        "antonyms": [
+          "sobriety",
+          "staying sober"
+        ],
+        "confusables": [
+          "drinking (water)"
+        ],
+        "history": "drink 来自古英语 drincan（喝），是日耳曼语族的古老词；当 drinking 单独出现在不良嗜好语境里时，英语母语者默认它指喝酒而非喝水，这个省略义已经固定了几个世纪。",
+        "mnemonic": "drinking 单独出现 = 喝酒：记住这个『省略暗号』——He has a drinking problem 绝不是说他喝水有问题。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'drinking' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语里单独说 drinking 默认指喝酒；正式或医疗语境会写 alcohol use 更精确。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；『drinking 单独出现指喝酒』的约定两地一致。",
+          "evidence": [
+            "美国人说 a drinking problem 默认指酗酒问题",
+            "Drinking and driving 是美国法律宣传的标准短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdrɪŋ kɪŋ",
+          "fastIpa": "ˈdrɪŋkɪŋ",
+          "notes": "重音在第一音节；dr- 连读时听感接近 /dʒr/，但拼读仍按 /dr/ 入门即可。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『饮酒』准确，但要注意：drinking 本身也中性（喝水也是 drinking），只有在不良嗜好、问题语境里才专指喝酒；说自己戒酒是 quit drinking。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "biting lips",
+      "chinese": "咬嘴唇",
+      "ipa": "ˈbaɪtɪŋ lɪps",
+      "image": "vocab/bad-habits/04.webp",
+      "analysis": {
+        "sense": "Biting your lip repeatedly, usually a nervous habit done without noticing.",
+        "definition": "Pressing your teeth into your lip again and again, often when nervous, anxious, or concentrating; as a repeated habit it can leave your lips sore and chapped.",
+        "examples": [
+          "She keeps biting her lip whenever she's nervous before a presentation.",
+          "I have a bad habit of biting my lip when I'm thinking hard."
+        ],
+        "forms": [
+          "bite your lip",
+          "bites",
+          "bit",
+          "bitten"
+        ],
+        "wordFamily": [
+          {
+            "word": "bite",
+            "pos": "verb",
+            "chinese": "咬"
+          },
+          {
+            "word": "lip",
+            "pos": "noun",
+            "chinese": "嘴唇"
+          }
+        ],
+        "synonyms": [
+          "lip-biting"
+        ],
+        "antonyms": [
+          "relaxing"
+        ],
+        "confusables": [
+          "biting nails"
+        ],
+        "history": "bite 来自古英语 bitan（咬），lip 来自古英语 lippa；bite your lip 本是『咬住嘴唇忍住不说/忍住情绪』的动作描写，后来也用来指紧张时反复咬唇的无意识习惯。",
+        "mnemonic": "紧张时牙齿总往嘴唇上跑——bite（咬）加 lip（嘴唇），画面一出来词就记住了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'biting lips' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语的动作描述；心理学语境谈这类习惯时会归入 body-focused repetitive behaviors。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；动作短语两地说法一致。",
+          "evidence": [
+            "美国日常对话 She bites her lip when she's nervous 很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbaɪ tɪŋ lɪps",
+          "fastIpa": "ˈbaɪtɪŋ lɪps",
+          "notes": "bite 的 i 读双元音 /aɪ/；lips 的 i 是短音 /ɪ/，词尾 /ps/ 要收干净。"
+        },
+        "usageNotes": "母语者更常说单数 bite your lip / biting my lip（咬住下唇）；博主卡面的复数 lips 是标题式概括，跟人描述习惯时用单数 lip 更地道。另注意 bite your lip 还有『忍住不说』的习语义。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "gambling",
+      "chinese": "赌博",
+      "ipa": "ˈɡæmblɪŋ",
+      "image": "vocab/bad-habits/05.webp",
+      "analysis": {
+        "sense": "Betting money on games, sports, or chance in hopes of winning more; as a habit, compulsive gambling.",
+        "definition": "Risking money on an uncertain outcome — cards, slots, sports betting, lotteries — hoping to win; as a bad habit it can grow into an addiction that drains savings.",
+        "examples": [
+          "Gambling took everything he had — his house, his car, his savings.",
+          "Online gambling is legal in some states but banned in others."
+        ],
+        "forms": [
+          "gamble",
+          "gambles",
+          "gambled"
+        ],
+        "wordFamily": [
+          {
+            "word": "gamble",
+            "pos": "verb",
+            "chinese": "赌博；冒险"
+          },
+          {
+            "word": "gambler",
+            "pos": "noun",
+            "chinese": "赌徒"
+          },
+          {
+            "word": "bet",
+            "pos": "verb",
+            "chinese": "打赌；下注"
+          }
+        ],
+        "synonyms": [
+          "betting",
+          "wagering"
+        ],
+        "antonyms": [
+          "saving",
+          "investing steadily"
+        ],
+        "confusables": [
+          "gamboling"
+        ],
+        "history": "gamble 可能来自古英语 gamen（游戏）加后缀，字面就是『拿钱玩游戏』；18 世纪起 gambling 固定指赌钱活动，美国内华达州 1931 年将其合法化，拉斯维加斯由此成为世界赌城。",
+        "mnemonic": "gamble 里藏着 game：拿钱去『玩游戏』，赢了是运气、输了是常态——这就是 gambling。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'gambling' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，法律、新闻和日常语境都用；成瘾语境的正式说法是 gambling disorder 或 problem gambling。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国语境里常和 Las Vegas、casinos、sports betting 关联。",
+          "evidence": [
+            "美国帮助热线 1-800-GAMBLER 用的就是 gambler 一词",
+            "sports gambling 是美国体育新闻的高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡæm blɪŋ",
+          "fastIpa": "ˈɡæmblɪŋ",
+          "notes": "重音在第一音节；中间的 b 正常发音，/ˈɡæmblɪŋ/ 三个音节都要读全，别把 b 吞掉。"
+        },
+        "usageNotes": "注意 gamble 还可作比喻：take a gamble（冒一次险），不一定是真赌钱；但 gambling 作不良嗜好时专指赌钱。拼写别漏中间的 b，发音时这个 /b/ 也要读出来。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "overspending",
+      "chinese": "过度消费",
+      "ipa": "ˌoʊvɚˈspɛndɪŋ",
+      "image": "vocab/bad-habits/06.webp",
+      "analysis": {
+        "sense": "Spending more money than you can afford or than you planned, again and again.",
+        "definition": "Spending beyond your budget or income — on shopping, dining out, or lifestyle upgrades — in a pattern that leads to debt and financial stress.",
+        "examples": [
+          "Overspending on takeout coffee added up to hundreds of dollars a month.",
+          "She's trying to cut back after a year of overspending on credit cards."
+        ],
+        "forms": [
+          "overspend",
+          "overspends",
+          "overspent"
+        ],
+        "wordFamily": [
+          {
+            "word": "spend",
+            "pos": "verb",
+            "chinese": "花费"
+          },
+          {
+            "word": "spending",
+            "pos": "noun",
+            "chinese": "支出；消费"
+          },
+          {
+            "word": "budget",
+            "pos": "noun",
+            "chinese": "预算"
+          }
+        ],
+        "synonyms": [
+          "splurging",
+          "overbuying"
+        ],
+        "antonyms": [
+          "budgeting",
+          "saving"
+        ],
+        "confusables": [
+          "underspending"
+        ],
+        "history": "over- 是古英语前缀『超过』，spend 来自拉丁语 expendere（称出重量来付钱，经古法语进入英语）；overspending 是现代个人理财话语里的核心词，随着信用卡普及而高频化。",
+        "mnemonic": "over（过头）加 spending（花钱）：花过头了，就是 overspending——超支的画面直接写在词里。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'overspending' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，个人理财、新闻和日常对话都常用；比 shopaholic 这类调侃词正式。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式发音 over- 儿化为 /oʊvɚ/，本卡已按美式收录。",
+          "evidence": [
+            "美国个人理财媒体的标准词，如 overspending on credit cards"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌoʊ vɚ ˈspɛn dɪŋ",
+          "fastIpa": "ˌoʊvɚˈspɛndɪŋ",
+          "notes": "主重音在 spend 上；over- 的 r 在美式里儿化读 /vɚ/，别按英式读成不带 r 的音。"
+        },
+        "usageNotes": "overspending 强调『超过预算/收入』，对象常是类别：overspending on eating out；一时冲动买贵东西更常用 splurge。博主 IPA 把 over 写成不带 r 的英式式标音，本卡已按美式儿化订正。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "overeating",
+      "chinese": "暴食；吃得过多",
+      "ipa": "ˌoʊvɚˈitɪŋ",
+      "image": "vocab/bad-habits/07.webp",
+      "analysis": {
+        "sense": "Eating more food than your body needs, regularly or in episodes of losing control.",
+        "definition": "Eating beyond fullness on a regular basis — large portions, constant snacking, or binge episodes — in a way that harms health and weight.",
+        "examples": [
+          "Overeating at night is the main reason he's gaining weight.",
+          "Stress at work leads to overeating for a lot of people."
+        ],
+        "forms": [
+          "overeat",
+          "overeats",
+          "overate",
+          "overeaten"
+        ],
+        "wordFamily": [
+          {
+            "word": "eat",
+            "pos": "verb",
+            "chinese": "吃"
+          },
+          {
+            "word": "binge eating",
+            "pos": "noun",
+            "chinese": "暴食（症）"
+          }
+        ],
+        "synonyms": [
+          "binge eating",
+          "gorging"
+        ],
+        "antonyms": [
+          "eating in moderation"
+        ],
+        "confusables": [
+          "overheating"
+        ],
+        "history": "eat 来自古英语 etan，是最古老的日耳曼语词之一；over- 加 eat 构成 overeat（吃过量）在中古英语已出现，overeating 在现代健康话语里专指长期或失控的过量进食。",
+        "mnemonic": "over（过头）加 eating（吃）：吃过头就是 overeating——和 overspending 是同一套 over- 逻辑。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'overeating' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性偏健康语境用词；临床上反复失控暴食称 binge eating disorder，程度比日常 overeating 重。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式发音 over- 儿化，本卡已按美式收录。",
+          "evidence": [
+            "美国健康媒体常用 overeating 指过量进食习惯"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌoʊ vɚ ˈi tɪŋ",
+          "fastIpa": "ˌoʊvɚˈitɪŋ",
+          "notes": "主重音在 eat 上；eat 读长音 /i/，over- 儿化读 /vɚ/。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『暴饮暴食』订正：overeating 只管『吃』不管『饮（酒）』，准确 gloss 是『暴食；吃得过多』。偶尔一顿吃撑是 overate at dinner（一次性的），长期习惯才说 overeating。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "gossiping",
+      "chinese": "说闲话",
+      "ipa": "ˈɡɑsɪpɪŋ",
+      "image": "vocab/bad-habits/08.webp",
+      "analysis": {
+        "sense": "Talking about other people's private lives, often with rumors or unkind details.",
+        "definition": "Sharing news, rumors, or judgments about people who are not present — at work, among friends, or online — often in ways that spread or distort private information.",
+        "examples": [
+          "The team lost trust because a few people kept gossiping about everyone.",
+          "She hates gossiping about coworkers behind their backs."
+        ],
+        "forms": [
+          "gossip",
+          "gossips",
+          "gossiped"
+        ],
+        "wordFamily": [
+          {
+            "word": "gossip",
+            "pos": "noun",
+            "chinese": "闲话；流言"
+          },
+          {
+            "word": "gossipy",
+            "pos": "adjective",
+            "chinese": "爱说闲话的"
+          }
+        ],
+        "synonyms": [
+          "spreading rumors",
+          "talking behind someone's back"
+        ],
+        "antonyms": [
+          "minding your own business"
+        ],
+        "confusables": [
+          "gospel"
+        ],
+        "history": "gossip 来自古英语 godsibb（教亲、干亲），本指关系亲近的人；因为亲近的人之间最爱聊私事，词义在 16 世纪后滑向『闲聊、传闲话』，是典型的词义贬化案例。",
+        "mnemonic": "gossip 和 gospel 只差几个字母但意思天差地别：一个是传闲话、一个是传福音——记住这对『差一字』的对照。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'gossiping' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语常用，带轻微贬义；职场语境里 gossiping 是公认的团队毒药，HR 材料里常直接点名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 /ˈɡɑsɪp/ 已按美式收录。",
+          "evidence": [
+            "美国职场培训常说 gossiping hurts team culture"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡɑ sɪ pɪŋ",
+          "fastIpa": "ˈɡɑsɪpɪŋ",
+          "notes": "重音在第一音节；美式 o 读 /ɑ/，别读成英式的圆唇音。"
+        },
+        "usageNotes": "gossip 可数性注意：闲话内容作名词时多为不可数（office gossip），说闲话的人是 a gossip。动词 gossip about someone 是最常用搭配。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "drug abuse",
+      "chinese": "药物滥用",
+      "ipa": "ˈdrʌɡ əˈbjus",
+      "image": "vocab/bad-habits/09.webp",
+      "analysis": {
+        "sense": "Using illegal drugs, or misusing prescription medicines, in ways that harm health and life.",
+        "definition": "The harmful use of illegal drugs or the misuse of prescription or over-the-counter medicines — taking too much, too often, or for non-medical reasons.",
+        "examples": [
+          "Drug abuse destroyed his career before he finally got treatment.",
+          "The city opened a new center for people struggling with drug abuse."
+        ],
+        "forms": [
+          "abuse drugs"
+        ],
+        "wordFamily": [
+          {
+            "word": "drug",
+            "pos": "noun",
+            "chinese": "药物；毒品"
+          },
+          {
+            "word": "abuse",
+            "pos": "noun",
+            "chinese": "滥用"
+          },
+          {
+            "word": "addiction",
+            "pos": "noun",
+            "chinese": "成瘾"
+          }
+        ],
+        "synonyms": [
+          "substance abuse",
+          "drug misuse"
+        ],
+        "antonyms": [
+          "treatment",
+          "recovery"
+        ],
+        "confusables": [
+          "drug use"
+        ],
+        "history": "drug 来自古法语 drogue（干药材），abuse 来自拉丁语 abuti（用尽、用错）；drug abuse 是 20 世纪美国公共卫生话语的标准词，近年的官方文件更倾向用 substance use disorder 以减少污名。",
+        "mnemonic": "abuse 是『用错、用过头』：药用错了路，就是 drug abuse——记 abuse 的『滥用』义，这个词组就通了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'drug abuse' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "公共卫生与正式语境的标准词；日常口语里人们更常说 using drugs 或直接说具体的毒品问题。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国官方语境现多用 substance abuse / substance use disorder 并行。",
+          "evidence": [
+            "美国机构名如 SAMHSA 处理的正是 substance abuse 问题"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdrʌɡ ə ˈbjus",
+          "fastIpa": "ˈdrʌɡ əˈbjus",
+          "notes": "drug 的 u 读短音 /ʌ/；abuse 作名词时词尾读 /s/（əˈbjus），作动词时读 /z/，别混。"
+        },
+        "usageNotes": "drug 在美国口语里单独出现常指毒品（illegal drugs），在药房语境则指药物（prescription drugs），靠语境区分；drug abuse 涵盖两者。abuse 的名动发音区别见发音栏。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "lying",
+      "chinese": "说谎",
+      "ipa": "ˈlaɪɪŋ",
+      "image": "vocab/bad-habits/10.webp",
+      "analysis": {
+        "sense": "Saying things you know are not true, on purpose; habitual dishonesty.",
+        "definition": "Telling false statements deliberately — to avoid trouble, gain an advantage, or impress others; as a habit, chronic lying destroys trust at work and in relationships.",
+        "examples": [
+          "Lying to your manager about the deadline only makes things worse later.",
+          "He lost his friends because of his constant lying."
+        ],
+        "forms": [
+          "lie",
+          "lies",
+          "lied"
+        ],
+        "wordFamily": [
+          {
+            "word": "lie",
+            "pos": "noun",
+            "chinese": "谎言"
+          },
+          {
+            "word": "liar",
+            "pos": "noun",
+            "chinese": "说谎者"
+          },
+          {
+            "word": "dishonest",
+            "pos": "adjective",
+            "chinese": "不诚实的"
+          }
+        ],
+        "synonyms": [
+          "fibbing",
+          "deceiving"
+        ],
+        "antonyms": [
+          "telling the truth",
+          "being honest"
+        ],
+        "confusables": [
+          "laying"
+        ],
+        "history": "lie（说谎）来自古英语 leogan，是日耳曼语古词；它的现在分词 lying 和 lie（躺，来自 licgan）的分词同形，两个 lie 在古英语里本是两个词，靠语境区分，这一混淆已有一千年。",
+        "mnemonic": "lying 和 laying 只差一个字母：嘴上造假是 lying，手上放东西是 laying——考试和写作里最常见的拼写坑。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'lying' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语常用；语气比 deceiving 直接，父母教育孩子时最常说 Don't lie。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英完全通用，无地域差异。",
+          "evidence": [
+            "美国人教育孩子的固定说法 Lying is wrong / Don't lie to me"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlaɪ ɪŋ",
+          "fastIpa": "ˈlaɪɪŋ",
+          "notes": "lie 的 ie 读双元音 /aɪ/；lying 是两个音节 /ˈlaɪ.ɪŋ/，别和 laying（放置）混读。"
+        },
+        "usageNotes": "三大易混：lie–lied–lied（说谎）、lie–lay–lain（躺）、lay–laid–laid（放置）；本词是『说谎』的 lying。小谎、善意小谎可说 fib / white lie，语气比 lying 轻。博主 IPA 标音混乱，本卡已按标准美式 /ˈlaɪɪŋ/ 重标。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "procrastination",
+      "chinese": "拖延",
+      "ipa": "prəˌkræstɪˈneɪʃən",
+      "image": "vocab/bad-habits/11.webp",
+      "analysis": {
+        "sense": "The habit of delaying tasks you need to do, often until the last minute.",
+        "definition": "Putting off work, decisions, or responsibilities repeatedly — usually in favor of easier or more pleasant activities — until deadlines, stress, or poor results pile up.",
+        "examples": [
+          "Procrastination is why I end up pulling all-nighters before every deadline.",
+          "He's working on his procrastination by breaking big tasks into small steps."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "procrastinate",
+            "pos": "verb",
+            "chinese": "拖延"
+          },
+          {
+            "word": "procrastinator",
+            "pos": "noun",
+            "chinese": "拖延的人"
+          }
+        ],
+        "synonyms": [
+          "putting things off",
+          "delaying"
+        ],
+        "antonyms": [
+          "getting started early"
+        ],
+        "confusables": [
+          "procreation"
+        ],
+        "history": "源自拉丁语 procrastinare：pro-（向前）加 cras（明天），字面就是『推到明天』；16 世纪进入英语后一直专指拖延，是把『明日复明日』写进词根的词。",
+        "mnemonic": "词根 cras = 明天：procrastination 就是把今天的事一律『推到明天』——词源本身就是拖延的定义。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'procrastination' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，心理学、职场和日常语境都用；日常口语更常说 putting it off 或直接用动词 procrastinate。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；学术和职场写作里的标准词。",
+          "evidence": [
+            "美国大学学习中心常开 procrastination 专题讲座"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "prə ˌkræs tɪ ˈneɪ ʃən",
+          "fastIpa": "prəˌkræstɪˈneɪʃən",
+          "notes": "主重音在 -na- 上；开头 prə- 轻读，-tion 读 /ʃən/ 不要逐字硬读。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『拖延症』是口语化说法：procrastination 本义只是『拖延（行为）』，并非医学疾病，后缀 -tion 是名词化；说人拖延用动词 procrastinate 或名词 procrastinator。博主 IPA 拼写混乱，本卡已按标准美式重标。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "oversleeping",
+      "chinese": "睡过头",
+      "ipa": "ˌoʊvɚˈslipɪŋ",
+      "image": "vocab/bad-habits/12.webp",
+      "analysis": {
+        "sense": "Sleeping longer than you intended, past the time you needed to get up.",
+        "definition": "Staying asleep beyond your planned wake-up time — missing alarms, appointments, or work starts; as a pattern it wrecks schedules and mornings.",
+        "examples": [
+          "Oversleeping made him late for his flight to Denver.",
+          "I keep oversleeping on weekdays because I stay up too late."
+        ],
+        "forms": [
+          "oversleep",
+          "oversleeps",
+          "overslept"
+        ],
+        "wordFamily": [
+          {
+            "word": "sleep",
+            "pos": "verb",
+            "chinese": "睡觉"
+          },
+          {
+            "word": "sleep in",
+            "pos": "phrasal verb",
+            "chinese": "（休息日）睡懒觉"
+          }
+        ],
+        "synonyms": [
+          "sleeping in (when unintended)"
+        ],
+        "antonyms": [
+          "waking up on time"
+        ],
+        "confusables": [
+          "sleeping late (intentional)"
+        ],
+        "history": "sleep 来自古英语 slæp，是日耳曼语基础词；over- 加 sleep 表示『睡过界』，oversleep 在中古英语已见，现代闹钟文化里成了迟到原因的头号词。",
+        "mnemonic": "over（过头）家族第三个：睡过头就是 sleep 过了界——oversleeping 和 overspending、overeating 一起记。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'oversleeping' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，说迟到原因时最常用；正式请假说明里也完全可用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式 over- 儿化已按美式收录。",
+          "evidence": [
+            "美国人迟到的经典解释 Sorry, I overslept"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌoʊ vɚ ˈsli pɪŋ",
+          "fastIpa": "ˌoʊvɚˈslipɪŋ",
+          "notes": "主重音在 sleep 上；sleep 读长音 /i/，与短音的 slip（滑倒）别混。"
+        },
+        "usageNotes": "关键区分：oversleep 是无意睡过头（带歉意），sleep in 是休息日有意睡懒觉（享受型）；别把周末的 sleep in 说成 oversleeping，那等于自曝迟到。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "littering",
+      "chinese": "乱扔垃圾",
+      "ipa": "ˈlɪtɚɪŋ",
+      "image": "vocab/bad-habits/13.webp",
+      "analysis": {
+        "sense": "Throwing trash on the ground in public places instead of using a trash can.",
+        "definition": "Dropping or leaving garbage — wrappers, cans, cigarette butts — on streets, parks, or roads instead of disposing of it properly; illegal in most U.S. cities.",
+        "examples": [
+          "Littering carries a fine of up to $500 in this state.",
+          "Someone kept littering in the park, so the city put up cameras."
+        ],
+        "forms": [
+          "litter",
+          "litters",
+          "littered"
+        ],
+        "wordFamily": [
+          {
+            "word": "litter",
+            "pos": "noun",
+            "chinese": "（乱扔的）垃圾"
+          },
+          {
+            "word": "trash",
+            "pos": "noun",
+            "chinese": "垃圾"
+          }
+        ],
+        "synonyms": [
+          "dumping (for large amounts)"
+        ],
+        "antonyms": [
+          "cleaning up",
+          "using a trash can"
+        ],
+        "confusables": [
+          "literature"
+        ],
+        "history": "litter 来自中古法语 litiere（垫草、床铺），先指散落的干草，后引申为『散落一地的杂物』；20 世纪美国反乱扔垃圾运动（Keep America Beautiful）让 littering 成为法律与标语高频词。",
+        "mnemonic": "litter 的画面是『撒了一地』：垃圾撒在公共场所，就是 littering——想想高速公路边的 No Littering 牌子。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'littering' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，法律条文、标语和日常对话都用；罚款标语 No Littering 在美国随处可见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国各州公路标语 No Littering / fines 是最典型语境。",
+          "evidence": [
+            "美国高速公路常见标语 No Littering — $500 fine"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪ tɚ ɪŋ",
+          "fastIpa": "ˈlɪtɚɪŋ",
+          "notes": "重音在第一音节；中间 t 在美式口语里常闪音化近 /d/，词尾 -er 儿化读 /ɚ/。"
+        },
+        "usageNotes": "litter 作动词是『乱扔』，作名词是『被乱扔的垃圾』；大量倾倒建筑垃圾等用 illegal dumping，程度更重。博主 IPA 把 -er 写成非儿化音，本卡已按美式 /ˈlɪtɚɪŋ/ 订正。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "skipping meals",
+      "chinese": "跳过正餐；不按时吃饭",
+      "ipa": "ˈskɪpɪŋ milz",
+      "image": "vocab/bad-habits/14.webp",
+      "analysis": {
+        "sense": "Regularly not eating scheduled meals, like skipping breakfast or lunch.",
+        "definition": "Going without a regular meal — most often breakfast or lunch — because of work, dieting, or forgetfulness; as a pattern it can cause low energy, overeating later, and stomach problems.",
+        "examples": [
+          "Skipping meals at work leaves me starving and cranky by 5 p.m.",
+          "She's been skipping meals to lose weight, but it isn't working."
+        ],
+        "forms": [
+          "skip a meal",
+          "skips",
+          "skipped"
+        ],
+        "wordFamily": [
+          {
+            "word": "skip",
+            "pos": "verb",
+            "chinese": "跳过；略过"
+          },
+          {
+            "word": "meal",
+            "pos": "noun",
+            "chinese": "一餐；正餐"
+          }
+        ],
+        "synonyms": [
+          "missing meals"
+        ],
+        "antonyms": [
+          "eating regular meals"
+        ],
+        "confusables": [
+          "skipping rope (British)"
+        ],
+        "history": "skip 来自斯堪的纳维亚语源（古诺斯语 skopa，跳跃），本义『跳过去』，引申为『略过某一步』；meal 来自古英语 mæl（固定的进餐时间），skip meals 就是把固定的那一餐跳过去。",
+        "mnemonic": "skip 是『跳过一步』：把一餐从一天里跳掉，就是 skipping meals——和 skip a meeting 同一个 skip。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'skipping meals' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语常用短语，健康与职场语境都自然；营养师材料里也直接用 skip meals。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "表『跳过一餐』美英通用；注意 skip 作『跳绳』是英式说法，美国人说 jump rope，但不影响本短语。",
+          "evidence": [
+            "美国健康媒体常提醒 Don't skip breakfast"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈskɪ pɪŋ milz",
+          "fastIpa": "ˈskɪpɪŋ milz",
+          "notes": "skip 的 i 是短音 /ɪ/；meals 的 ea 读长音 /i/，词尾 /lz/ 连读要滑过去。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『不吃饭』订正为『跳过正餐；不按时吃饭』：skipping meals 是跳过某一顿（尤指早餐/午餐），不是完全不吃饭。最常见搭配是 skip breakfast / skip lunch。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "spitting",
+      "chinese": "吐痰",
+      "ipa": "ˈspɪtɪŋ",
+      "image": "vocab/bad-habits/15.webp",
+      "analysis": {
+        "sense": "Forcing saliva out of your mouth onto the ground; in public, a dirty, rude habit.",
+        "definition": "Ejecting spit or phlegm from the mouth, especially onto sidewalks or floors in public; many U.S. cities ban public spitting under local ordinances.",
+        "examples": [
+          "Spitting on the sidewalk can get you a ticket in some cities.",
+          "He has a gross habit of spitting everywhere when he talks outside."
+        ],
+        "forms": [
+          "spit",
+          "spits",
+          "spat"
+        ],
+        "wordFamily": [
+          {
+            "word": "spit",
+            "pos": "noun",
+            "chinese": "唾液；痰"
+          },
+          {
+            "word": "phlegm",
+            "pos": "noun",
+            "chinese": "痰"
+          }
+        ],
+        "synonyms": [
+          "hawking (phlegm)"
+        ],
+        "antonyms": [
+          "swallowing",
+          "using a tissue"
+        ],
+        "confusables": [
+          "spite"
+        ],
+        "history": "spit 来自古英语 spittan（吐），是拟声色彩很强的日耳曼语词；19 世纪末美国公共卫生运动曾以反随地吐痰为重点（结核病防控），spitting 因此进入大量市政条例。",
+        "mnemonic": "spit 的发音本身就像吐东西的动作：短促的 /spɪt/ 一出口，画面就有了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'spitting' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；条例和标语里写 No spitting。语气直白，谈论他人时带嫌弃感。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国多地有禁止公共场所吐痰的地方条例。",
+          "evidence": [
+            "美国标语 No spitting 常见于公交与公共建筑"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspɪ tɪŋ",
+          "fastIpa": "ˈspɪtɪŋ",
+          "notes": "重音在第一音节；中间 t 美式常闪音化；spit 的 i 是短音 /ɪ/。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『随地吐痰』基本达意，但 spitting 本身只表示『吐痰/吐口水』动作，『随地』是场景引申，本卡 gloss 收为『吐痰』。痰的正式词是 phlegm，日常说 spit 即可。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "excessive gaming",
+      "chinese": "过度玩游戏",
+      "ipa": "ɪkˈsɛsɪv ˈɡeɪmɪŋ",
+      "image": "vocab/bad-habits/16.webp",
+      "analysis": {
+        "sense": "Playing video games so much that it interferes with sleep, work, study, or health.",
+        "definition": "Playing games for very long hours on a regular basis — staying up all night, skipping responsibilities — to a degree that damages daily life and well-being.",
+        "examples": [
+          "Excessive gaming ruined his sleep schedule during college.",
+          "Parents worry that excessive gaming is hurting their kids' grades."
+        ],
+        "forms": [
+          "game excessively"
+        ],
+        "wordFamily": [
+          {
+            "word": "excessive",
+            "pos": "adjective",
+            "chinese": "过度的"
+          },
+          {
+            "word": "gaming",
+            "pos": "noun",
+            "chinese": "玩（电子）游戏"
+          },
+          {
+            "word": "game",
+            "pos": "noun",
+            "chinese": "游戏"
+          }
+        ],
+        "synonyms": [
+          "gaming addiction",
+          "binge gaming"
+        ],
+        "antonyms": [
+          "moderate gaming"
+        ],
+        "confusables": [
+          "excessive gambling"
+        ],
+        "history": "excessive 来自拉丁语 excessus（走出去、越界），字面『越界的』；gaming 在电子游戏时代固定指玩电子游戏，excessive gaming 是世卫组织讨论游戏障碍（gaming disorder）时的常用表述。",
+        "mnemonic": "excessive = 越界：玩游戏玩到越过正常生活的界，就是 excessive gaming。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'excessive gaming' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性偏正式的表述，新闻、健康报道和家长语境常用；玩家口语里会说 gaming all day 或 addicted to games。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；健康议题里的国际通用表述。",
+          "evidence": [
+            "美国儿科学会等机构讨论屏幕时间时常用 excessive gaming"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪk ˈsɛ sɪv ˈɡeɪ mɪŋ",
+          "fastIpa": "ɪkˈsɛsɪv ˈɡeɪmɪŋ",
+          "notes": "excessive 重音在第二音节 -cess-；gaming 的 a 读 /eɪ/，别读成拼音式的 a。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『过度游戏』订正为『过度玩游戏』（中文里『游戏』需带动作）。gaming 专指电子游戏，不包括棋牌桌游；程度升级到成瘾是 gaming addiction / gaming disorder。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "nail-biting",
+      "chinese": "咬指甲",
+      "ipa": "ˈneɪlˌbaɪtɪŋ",
+      "image": "vocab/bad-habits/17.webp",
+      "analysis": {
+        "sense": "Biting your fingernails repeatedly, usually a nervous or bored habit.",
+        "definition": "Chewing or nibbling at your fingernails or the skin around them, often unconsciously when anxious, stressed, or bored; it damages nails and can cause infections.",
+        "examples": [
+          "Nail-biting is his tell — you can see him doing it in every meeting.",
+          "She finally quit nail-biting after ten years with bitter nail polish."
+        ],
+        "forms": [
+          "bite your nails"
+        ],
+        "wordFamily": [
+          {
+            "word": "nail",
+            "pos": "noun",
+            "chinese": "指甲"
+          },
+          {
+            "word": "bite",
+            "pos": "verb",
+            "chinese": "咬"
+          },
+          {
+            "word": "onychophagia",
+            "pos": "noun",
+            "chinese": "咬甲癖（医学名）"
+          }
+        ],
+        "synonyms": [
+          "nail chewing"
+        ],
+        "antonyms": [
+          "growing your nails out"
+        ],
+        "confusables": [
+          "biting lips"
+        ],
+        "history": "nail 来自古英语 nægl，bite 来自古英语 bitan；nail-biting 是直白的复合词，心理学文献另有希腊语源的正式名 onychophagia（onycho- 指甲 + -phagia 吃），日常英语从不用它。",
+        "mnemonic": "和 biting lips 是姐妹词：一个咬指甲、一个咬嘴唇——紧张习惯两件套，一起记最牢。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English entry 'nail-biting' in bold black type, with its phonetic transcription and the Chinese translation beneath it, on the bad-habits themed poster.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语常用；医学名 onychophagia 只出现在临床文献，日常说 nail-biting 即可。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英完全通用，无地域差异。",
+          "evidence": [
+            "美国日常对话 Stop biting your nails 是家长常说的话"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈneɪl ˌbaɪ tɪŋ",
+          "fastIpa": "ˈneɪlˌbaɪtɪŋ",
+          "notes": "主重音在 nail 上；nail 的 ai 读 /eɪ/；连字符复合词两部分都要读清。"
+        },
+        "usageNotes": "作定语时带连字符：a nail-biting habit；但 nail-biting 还有一个完全不同的引申义——形容比赛/电影『紧张得让人咬指甲』（a nail-biting finish），读新闻时别误会成坏习惯。"
+      }
+    }
+  ]
+}
