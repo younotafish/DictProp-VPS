@@ -55,6 +55,9 @@ for (const file of files) {
       fail(where, `theme ${field} must be a non-empty string`);
     }
   }
+  if (theme.description !== undefined && (typeof theme.description !== 'string' || theme.description.length === 0)) {
+    fail(where, 'theme description must be a non-empty string when present');
+  }
   if (!SOURCE_KINDS.includes(theme.sourceKind)) {
     fail(where, `sourceKind must be one of ${SOURCE_KINDS.join(', ')}, got ${JSON.stringify(theme.sourceKind)}`);
   }

@@ -294,6 +294,10 @@ export function VocabThemeScreen({
             </button>
           </div>
 
+          {theme.description ? (
+            <p lang="zh-CN" className="mt-2 text-[11px] leading-relaxed text-slate-500 sm:text-xs">{theme.description}</p>
+          ) : null}
+
           <div className="mt-3 hidden grid-cols-3 gap-2 rounded-xl bg-slate-50 px-3 py-2 text-center sm:grid">
             <div><p className="text-sm font-bold text-slate-800">{progress.masteryScore}%</p><p className="text-[10px] text-slate-400">mastery</p></div>
             <div><p className="text-sm font-bold text-slate-800">{progress.reviewed}/{progress.total}</p><p className="text-[10px] text-slate-400">reviewed</p></div>

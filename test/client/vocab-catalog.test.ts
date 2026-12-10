@@ -98,6 +98,13 @@ test('the catalog builder joins word ids to their theme and numbers them in orde
   assert.equal(themes[0].words[0].themeTitle, '认识身体分泌物英语词汇表达');
 });
 
+test('the catalog builder carries a theme description through, and leaves it absent when unset', () => {
+  const withNote = rawTheme();
+  (withNote.themes[0] as { description?: string }).description = '本主题海报为 AI 生成。';
+  assert.equal(buildCatalog(withNote)[0].description, '本主题海报为 AI 生成。');
+  assert.equal(buildCatalog(rawTheme())[0].description, undefined);
+});
+
 test('the catalog builder refuses a word whose ipa is not its analysis fastIpa', () => {
   const catalog = rawTheme();
   catalog.themes[0].words[0].ipa = '/wrong/';
@@ -149,6 +156,27 @@ test('the build script merges a valid fragment and refuses a broken one without 
     assert.match(refused.stderr, /body-fluids.*01/);
     // The good catalog stands.
     assert.equal(JSON.parse(readFileSync(join(root, 'content', 'vocab-catalog.json'), 'utf8')).themes[0].words.length, 2);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('the build script keeps a string description and refuses a non-string one', () => {
+  const root = scratchRepo();
+  try {
+    const fragment = { ...rawTheme().themes[0], description: '本主题海报为 AI 生成。' };
+    writeFileSync(join(root, 'content', 'vocab-source', 'body-fluids.json'), JSON.stringify(fragment));
+    const ok = runBuild(root);
+    assert.equal(ok.status, 0, ok.stderr);
+    assert.equal(JSON.parse(readFileSync(join(root, 'content', 'vocab-catalog.json'), 'utf8')).themes[0].description, '本主题海报为 AI 生成。');
+
+    const badFragment = { ...fragment, description: 42 };
+    writeFileSync(join(root, 'content', 'vocab-source', 'body-fluids.json'), JSON.stringify(badFragment));
+    const refused = runBuild(root);
+    assert.equal(refused.status, 1);
+    assert.match(refused.stderr, /description must be a non-empty string/);
+    // The good catalog stands.
+    assert.equal(JSON.parse(readFileSync(join(root, 'content', 'vocab-catalog.json'), 'utf8')).themes[0].description, '本主题海报为 AI 生成。');
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

@@ -1,0 +1,848 @@
+{
+  "id": "internet-slang",
+  "theme": "网络热词",
+  "themeEn": "Internet Slang",
+  "title": "词汇量暴涨|分类记单词|网络热词的英语词汇",
+  "accent": "sky",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b0f745a0000000026006962?type=video&xsec_token=ABGvhL90UnbwUboYkr_6fhxM9Kk1nvtCylHNzLQVlFoMs=&xsec_source=pc_share",
+  "words": [
+    {
+      "id": "01",
+      "word": "double standard",
+      "chinese": "双重标准（双标）",
+      "ipa": "ˈdʌbəl ˈstændɚd",
+      "image": "vocab/internet-slang/01.webp",
+      "analysis": {
+        "sense": "Applying one set of rules to one person or group and a different, unfair set to another — the classic 'rules for thee, not for me'.",
+        "definition": "A rule or principle that is applied unfairly in different ways to different people or groups, so that one side is judged by a stricter standard than the other.",
+        "forms": [
+          "double standards"
+        ],
+        "wordFamily": [
+          {
+            "word": "standard",
+            "pos": "noun",
+            "chinese": "标准；准则"
+          },
+          {
+            "word": "hypocritical",
+            "pos": "adjective",
+            "chinese": "虚伪的；双标的"
+          }
+        ],
+        "synonyms": [
+          "hypocrisy",
+          "two-faced behavior",
+          "unfairness"
+        ],
+        "antonyms": [
+          "fairness",
+          "impartiality",
+          "consistency"
+        ],
+        "confusables": [
+          "hypocrite",
+          "two-faced"
+        ],
+        "examples": [
+          "It's a total double standard — he takes long lunches every day, but he wrote me up for being five minutes late.",
+          "People are tired of the double standard in how the rules are enforced for stars versus everyone else."
+        ],
+        "history": "double standard 19 世纪末先在货币领域指金银双本位制，20 世纪初转义为『对不同人用不同尺子』；如今在美国政治与社会评论里是批评不公平对待的高频词，中文网络词『双标』正是对它的回译。",
+        "mnemonic": "double 是『双』、standard 是『标准』：两把尺子量人，一把严、一把宽——脑子里立起两把尺子，就是双标。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Double Standard' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "新闻、职场和日常对话都常用，语气带批评意味；正式写作中也完全成立。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，是两地评论不公平现象时的共同标准词。",
+          "evidence": [
+            "美国新闻与社论批评政策不公时高频使用 double standard",
+            "英国媒体同样日常使用该词，无地域标记"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʌ bəl ˈstæn dɚd",
+          "fastIpa": "ˈdʌbəl ˈstændɚd",
+          "notes": "double 与 standard 的重音都在第一音节；美式读法里 standard 词尾 -ard 读儿化的 /ɚd/，别读成英式的长音。"
+        },
+        "usageNotes": "指责双标常说 That's a double standard! 或 call out the double standard；它强调『规则适用不一』，和单纯言行不一的 hypocrisy 有重叠但侧重点不同。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "silent treatment",
+      "chinese": "冷暴力（冷处理）",
+      "ipa": "ˈsaɪlənt ˈtritmənt",
+      "image": "vocab/internet-slang/02.webp",
+      "analysis": {
+        "sense": "Refusing to speak to or acknowledge someone as a way of punishing them or showing anger — the cold shoulder in a relationship.",
+        "definition": "A refusal to communicate with someone, often a partner, friend, or family member, used to express anger or to control or punish them, sometimes classed as a form of emotional abuse.",
+        "forms": [
+          "give someone the silent treatment"
+        ],
+        "wordFamily": [
+          {
+            "word": "silent",
+            "pos": "adjective",
+            "chinese": "沉默的；不作声的"
+          },
+          {
+            "word": "silence",
+            "pos": "noun",
+            "chinese": "沉默；寂静"
+          }
+        ],
+        "synonyms": [
+          "the cold shoulder",
+          "stonewalling",
+          "ostracism"
+        ],
+        "antonyms": [
+          "open communication",
+          "a heart-to-heart talk"
+        ],
+        "confusables": [
+          "cold shoulder",
+          "quiet quitting"
+        ],
+        "examples": [
+          "Every time they argue, he gives her the silent treatment for days.",
+          "Don't give me the silent treatment — just tell me what's wrong."
+        ],
+        "history": "silent treatment 字面是『沉默对待法』，20 世纪初在美国英语中固定成短语；后来美国心理学家研究排斥行为（ostracism）时频繁使用它，中文网络词『冷暴力』在亲密关系语境里基本就是它的对应说法。",
+        "mnemonic": "treatment 本是『治疗、待遇』，silent treatment 却是一种『用沉默当武器』的对待方式——不说话，杀伤力拉满。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Silent Treatment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "亲密关系、家庭和心理话题中的高频说法，日常口语和心理类自媒体内容里都常见。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "这一固定说法在美国的亲密关系与心理健康讨论中尤其高频，是美式日常英语的代表性短语；英国人也能懂，但使用密度以美国为高。",
+          "evidence": [
+            "美国心理与两性关系内容中 give someone the silent treatment 是标准说法",
+            "美剧家庭冲突情节里常听到 Don't give me the silent treatment"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsaɪ lənt ˈtrit mənt",
+          "fastIpa": "ˈsaɪlənt ˈtritmənt",
+          "notes": "silent 里的 t 不发音，读 /ˈsaɪlənt/；treatment 重音在第一音节，ea 读 /i/。"
+        },
+        "usageNotes": "固定搭配是 give someone the silent treatment；中文『冷暴力』范围更宽（还包括冷淡、忽视），silent treatment 专指『故意不理人、不说话』这一招。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "road rage",
+      "chinese": "路怒症",
+      "ipa": "ˈroʊd ˌreɪdʒ",
+      "image": "vocab/internet-slang/03.webp",
+      "analysis": {
+        "sense": "Aggressive or violent behavior by a driver who loses their temper at other drivers — honking, tailgating, shouting, or worse.",
+        "definition": "Sudden violent anger felt or shown by a driver toward other drivers, expressed through aggressive driving, obscene gestures, shouting, or deliberately dangerous behavior on the road.",
+        "forms": [
+          "road-rage incident"
+        ],
+        "wordFamily": [
+          {
+            "word": "rage",
+            "pos": "noun",
+            "chinese": "暴怒；狂怒"
+          },
+          {
+            "word": "aggressive driving",
+            "pos": "noun",
+            "chinese": "攻击性驾驶"
+          }
+        ],
+        "synonyms": [
+          "aggressive driving",
+          "driving anger"
+        ],
+        "antonyms": [
+          "calm driving",
+          "defensive driving"
+        ],
+        "confusables": [
+          "road trip",
+          "rage quit"
+        ],
+        "examples": [
+          "He got so mad at being cut off that he chased the car down the freeway — a scary case of road rage.",
+          "Traffic was awful, but try not to let road rage get to you."
+        ],
+        "history": "road rage 1980 年代末诞生于美国洛杉矶：当时高速公路上接连发生恶性事件，美国媒体造出这个词形容『在路上爆发的怒火』，随后被词典收录并传遍世界；中文『路怒症』就是对它的意译。",
+        "mnemonic": "rage 是暴怒：方向盘一握就变身的怒火就是 road rage——和 rage quit 里的 rage 是同一个『怒』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Road Rage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "新闻报道和日常对话都常用，美国交通安全宣传里是标准词。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "地道的美式造词：源自 1980 年代美国洛杉矶高速公路暴力事件的媒体报道，后被全球英语借用。",
+          "evidence": [
+            "美国交通安全机构的宣传中直接使用 road rage 一词",
+            "美国新闻报道攻击性驾驶事件时的常用标题词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈroʊd ˌreɪdʒ",
+          "fastIpa": "ˈroʊd ˌreɪdʒ",
+          "notes": "road 读 /roʊd/，美式 o 的双元音要滑到位；rage 读 /reɪdʒ/，词尾是 /dʒ/ 不是 /g/，博主标音 reidg 不准确。"
+        },
+        "usageNotes": "road rage 既指情绪也指行为；形容人容易路怒可以说 He has serious road rage. 它比 angry driving 严重得多，包含攻击性驾驶行为。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "social butterfly",
+      "chinese": "社交达人",
+      "ipa": "ˈsoʊʃəl ˈbʌtɚflaɪ",
+      "image": "vocab/internet-slang/04.webp",
+      "analysis": {
+        "sense": "A person who loves socializing, moves easily from group to group, and seems to know everyone at the party.",
+        "definition": "Someone who is very sociable and outgoing, enjoys meeting and talking to many people, and flits from one social group to another the way a butterfly moves between flowers.",
+        "forms": [
+          "social butterflies"
+        ],
+        "wordFamily": [
+          {
+            "word": "socialize",
+            "pos": "verb",
+            "chinese": "社交；与人交往"
+          },
+          {
+            "word": "butterfly",
+            "pos": "noun",
+            "chinese": "蝴蝶"
+          }
+        ],
+        "synonyms": [
+          "people person",
+          "extrovert",
+          "life of the party"
+        ],
+        "antonyms": [
+          "wallflower",
+          "loner",
+          "homebody"
+        ],
+        "confusables": [
+          "wallflower",
+          "party animal"
+        ],
+        "examples": [
+          "She's a total social butterfly — she knew half the people at the wedding by the end of the night.",
+          "I'm not much of a social butterfly; I'd rather talk to two or three people all evening."
+        ],
+        "history": "这个比喻 20 世纪初在美国社交场合的报道中流行起来：像蝴蝶在花丛间飞来飞去一样，社交达人在人群之间轻盈穿梭；后来成为美英通用的固定比喻，中文常译『社交达人』，也有人直译『社交蝴蝶』。",
+        "mnemonic": "想象一只蝴蝶在派对的人群花丛里飞来飞去、每桌都停一下聊两句——那就是 social butterfly。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Social Butterfly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语的固定比喻，语气多为褒义或中性调侃；正式写作中一般改用 sociable 或 outgoing。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；这个比喻在美国社交文化中出现得尤其频繁，但英国人同样日常使用。",
+          "evidence": [
+            "美国校园与职场小传里常用 a social butterfly 自我介绍",
+            "美剧中形容派对达人的常用说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsoʊ ʃəl ˈbʌ tɚ flaɪ",
+          "fastIpa": "ˈsoʊʃəl ˈbʌtɚflaɪ",
+          "notes": "social 读 /ˈsoʊʃəl/，ci 读 /ʃ/；butterfly 的 u 读短音 /ʌ/，美式口语里 tt 闪音化，听感接近 'budderfly'。"
+        },
+        "usageNotes": "和 party animal 区分：social butterfly 强调『会交际、朋友多』，party animal 强调『爱狂欢派对』；和 wallflower（派对里缩在角落的人）正好相反。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "lie flat",
+      "chinese": "躺平",
+      "ipa": "laɪ flæt",
+      "image": "vocab/internet-slang/05.webp",
+      "analysis": {
+        "sense": "To opt out of the rat race: doing the bare minimum, refusing overtime and status competition, and choosing a low-desire, low-pressure life.",
+        "definition": "A lifestyle and attitude, translated from Chinese tangping, in which young people reject overwork and social pressure to achieve, choosing instead to work only as much as needed and live simply.",
+        "forms": [
+          "lying flat",
+          "lie-flat"
+        ],
+        "wordFamily": [
+          {
+            "word": "flat",
+            "pos": "adjective",
+            "chinese": "平的；平躺的"
+          },
+          {
+            "word": "opt out",
+            "pos": "verb",
+            "chinese": "选择退出"
+          }
+        ],
+        "synonyms": [
+          "opting out",
+          "dropping out of the rat race"
+        ],
+        "antonyms": [
+          "hustle culture",
+          "rat race",
+          "climbing the ladder"
+        ],
+        "confusables": [
+          "quiet quitting",
+          "let it rot"
+        ],
+        "examples": [
+          "After five years of 80-hour weeks, he decided to lie flat and took a simple job in a small town.",
+          "The lie-flat movement started as young workers pushed back against hustle culture."
+        ],
+        "history": "『躺平』2021 年在中国网络走红，英文媒体报道时直译为 lie flat / lying flat，美国主流媒体都沿用这个译法介绍这一现象；它因此成为英语新闻里能被普遍理解的借译词，而不是英美本土俚语。",
+        "mnemonic": "lie 是『躺』、flat 是『平』：整个人平躺下来、不再内卷——lie flat 就是把中文躺平逐字搬进英文。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Lie Flat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "新闻和网络讨论中的常用说法，日常聊天谈工作态度时也用；正式场合多用解释性表达。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "中文借译词，美英媒体都用；它在美国新闻英语中已被广泛理解，但并非源自美国本土文化。",
+          "evidence": [
+            "美国主流媒体报道中国青年文化时直接使用 lying flat",
+            "美国社交媒体讨论反内卷时也沿用 lie flat 的说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "laɪ flæt",
+          "fastIpa": "laɪ flæt",
+          "notes": "lie 读 /laɪ/；注意表示『躺』的 lie 过去式是 lay，不要和表示『说谎』的 lie 在时态上混淆。"
+        },
+        "usageNotes": "和 quiet quitting（只做最低限度、躺平式摸鱼）意思接近但不完全相同：lie flat 更彻底，是整体生活态度的退出；跟美国人聊天时，对方多半知道它指中国的躺平文化。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "social anxiety",
+      "chinese": "社交焦虑（社恐）",
+      "ipa": "ˈsoʊʃəl æŋˈzaɪəti",
+      "image": "vocab/internet-slang/06.webp",
+      "analysis": {
+        "sense": "A strong fear of social situations and of being judged by others — feeling painfully nervous about speaking up, meeting people, or being watched.",
+        "definition": "Intense nervousness or fear in social situations, especially fear of embarrassment or negative judgment; in its clinical form it is diagnosed as social anxiety disorder.",
+        "forms": [
+          "social anxiety disorder",
+          "socially anxious"
+        ],
+        "wordFamily": [
+          {
+            "word": "anxiety",
+            "pos": "noun",
+            "chinese": "焦虑"
+          },
+          {
+            "word": "anxious",
+            "pos": "adjective",
+            "chinese": "焦虑的；担心的"
+          }
+        ],
+        "synonyms": [
+          "social phobia",
+          "extreme shyness"
+        ],
+        "antonyms": [
+          "social confidence",
+          "ease in social situations"
+        ],
+        "confusables": [
+          "shyness",
+          "introversion"
+        ],
+        "examples": [
+          "His social anxiety makes even small talk with coworkers feel exhausting.",
+          "A lot of people with social anxiety avoid parties, even though they actually want friends."
+        ],
+        "history": "anxiety 源自拉丁语 anxietas（不安）；social anxiety 作为心理学概念在 20 世纪被正式命名，临床全称是 social anxiety disorder；中文网络词『社恐』就是『社交恐惧症』的缩略，日常口语里已弱化为『怕社交』。",
+        "mnemonic": "anxiety 的核心画面是『揪心』：一到社交场合就揪心、怕被评判，就是 social anxiety。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Social Anxiety' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "既是心理学正式术语，也是日常口语里自嘲『社恐』时的常用词，两个语域都成立。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用的心理学与日常词汇，无地域差别。",
+          "evidence": [
+            "美国心理学会与 NIMH 的科普页面均以 social anxiety 为标准词",
+            "美国日常对话中自嘲社恐时也直接说 social anxiety"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsoʊ ʃəl æŋ ˈzaɪ ə ti",
+          "fastIpa": "ˈsoʊʃəl æŋˈzaɪəti",
+          "notes": "anxiety 重音在第二音节 /æŋˈzaɪəti/；social 的 ci 读 /ʃ/，别逐字硬读。"
+        },
+        "usageNotes": "⚠️ 博主 gloss 只写『社恐』，本卡订正为『社交焦虑（社恐）』：日常说 I have social anxiety 多半是自嘲怕社交，临床确诊要说 social anxiety disorder；另外社恐 ≠ introversion（内向）——内向是性格偏好，社恐是焦虑。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "giving up",
+      "chinese": "放弃；摆烂",
+      "ipa": "ˌɡɪvɪŋ ˈʌp",
+      "image": "vocab/internet-slang/07.webp",
+      "analysis": {
+        "sense": "To stop trying — quitting effort altogether and letting things fall apart, the attitude behind the Chinese slang 摆烂.",
+        "definition": "The act of quitting or surrendering effort; as a rendering of the Chinese internet term bailan （摆烂）, it means deliberately stopping trying and letting a bad situation get worse.",
+        "forms": [
+          "give up",
+          "gave up",
+          "given up"
+        ],
+        "wordFamily": [
+          {
+            "word": "give up",
+            "pos": "verb",
+            "chinese": "放弃"
+          },
+          {
+            "word": "quit",
+            "pos": "verb",
+            "chinese": "退出；放弃"
+          }
+        ],
+        "synonyms": [
+          "quitting",
+          "letting it rot",
+          "throwing in the towel"
+        ],
+        "antonyms": [
+          "persevering",
+          "keeping at it",
+          "pushing through"
+        ],
+        "confusables": [
+          "let it rot",
+          "quiet quitting"
+        ],
+        "examples": [
+          "After the third failed interview, he felt like giving up on the whole job search.",
+          "Giving up isn't always weakness — sometimes it's knowing when to walk away."
+        ],
+        "history": "give up 是英语里历史悠久的短语动词，本义『交出、放弃』；中文『摆烂』走红后，英文报道常以 giving up 或直译 let it rot 来对应，两种译法在美国媒体上都能见到。",
+        "mnemonic": "give up = 把手里的东西『向上交出去』：双手一摊、不干了——放弃的画面感就在这个 up 里。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Giving Up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的日常短语动词，任何非正式和中性场合都可用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "核心英语短语，美英完全通用，无地域差别。",
+          "evidence": [
+            "美国日常对话与影视台词中 give up / giving up 极为高频",
+            "美国体育报道谈球队摆烂时也用 giving up 与 tanking"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡɪ vɪŋ ˈʌp",
+          "fastIpa": "ˌɡɪvɪŋ ˈʌp",
+          "notes": "giving 的 ng 读鼻音 /ŋ/，博主标音写成 givig 是漏了这个音；连读时 giving up 常弱化得很快，但词尾的鼻音不能丢。"
+        },
+        "usageNotes": "博主用 giving up 对应『摆烂』是意译：giving up 本义只是『放弃』，摆烂特有的『破罐破摔、任其变坏』在英文里更贴切的是 let it rot 或 tanking（体育语境）；另外 give up on someone 是『对某人彻底失望』。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "drama queen",
+      "chinese": "戏精",
+      "ipa": "ˈdrɑmə kwin",
+      "image": "vocab/internet-slang/08.webp",
+      "analysis": {
+        "sense": "Someone who reacts to everything with exaggerated emotion and turns small problems into big scenes, as if life were a soap opera.",
+        "definition": "A person who habitually overreacts, seeks attention, and makes a scene out of minor setbacks; used mostly as a teasing or mildly critical label, traditionally for women but now for anyone.",
+        "forms": [
+          "drama queens"
+        ],
+        "wordFamily": [
+          {
+            "word": "drama",
+            "pos": "noun",
+            "chinese": "戏剧；戏剧性事件"
+          },
+          {
+            "word": "dramatic",
+            "pos": "adjective",
+            "chinese": "戏剧性的；夸张的"
+          }
+        ],
+        "synonyms": [
+          "attention seeker",
+          "melodramatic person"
+        ],
+        "antonyms": [
+          "easygoing person",
+          "low-key person"
+        ],
+        "confusables": [
+          "melodramatic",
+          "diva"
+        ],
+        "examples": [
+          "Don't be such a drama queen — it's just a ten-minute delay.",
+          "My brother is a total drama queen when he gets a cold; you'd think he was dying."
+        ],
+        "history": "drama 源自希腊语 dran（行动）；drama queen 20 世纪后期在美国口语中流行开来，字面是『戏剧女王』：把日常生活过成肥皂剧、随时随地飙戏的人；中文『戏精』正好与它对应，如今男女都可以用。",
+        "mnemonic": "queen 是女王，drama queen 是自带剧场的女王：小事一桩也要演满八点档——画面感就是记忆点。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Drama Queen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语吐槽词，带调侃或轻微贬义；当面用要小心，对方可能觉得被贴了标签。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；它在美国影视和日常吐槽中出现频率极高，英国人也日常使用。",
+          "evidence": [
+            "美剧和情景喜剧中 Don't be such a drama queen 是经典的台词式吐槽",
+            "美国日常口语中形容男性也同样使用该词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdrɑ mə kwin",
+          "fastIpa": "ˈdrɑmə kwin",
+          "notes": "drama 美式读 /ˈdrɑmə/；queen 读 /kwin/，qu 读 /kw/——博主标音 kliēn 是错的，本卡已订正。"
+        },
+        "usageNotes": "⚠️ 博主 IPA 把 queen 误标成 kliēn，本卡订正为 /kwin/。用法提醒：drama queen 传统上指女性、带性别色彩，近年男女通用；夸人演技好别用它，那是贬义吐槽。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "mommy's boy",
+      "chinese": "妈宝男",
+      "ipa": "ˈmɑmiz bɔɪ",
+      "image": "vocab/internet-slang/09.webp",
+      "analysis": {
+        "sense": "A grown man who is excessively attached to and controlled by his mother, unable to make decisions without her — the American counterpart of 妈宝男.",
+        "definition": "A boy or man, usually an adult, who is overly dependent on his mother emotionally and practically, letting her influence or control his choices, relationships, and daily life.",
+        "forms": [
+          "mommy's boys"
+        ],
+        "wordFamily": [
+          {
+            "word": "mommy",
+            "pos": "noun",
+            "chinese": "妈妈（美式口语）"
+          },
+          {
+            "word": "mama's boy",
+            "pos": "noun",
+            "chinese": "妈宝男（同义变体）"
+          }
+        ],
+        "synonyms": [
+          "mama's boy",
+          "mother's boy"
+        ],
+        "antonyms": [
+          "independent man",
+          "self-reliant adult"
+        ],
+        "confusables": [
+          "mama's boy",
+          "daddy's girl"
+        ],
+        "examples": [
+          "He's thirty and his mom still picks out his clothes — he's a total mommy's boy.",
+          "She broke up with him because she felt she was dating a mommy's boy, not a partner."
+        ],
+        "history": "mommy 是美式英语对妈妈的口语称呼（英式是 mummy）；mommy's boy 20 世纪在美国口语中固定下来，专指被妈妈管得死死的男人，和中文『妈宝男』几乎一一对应；英式对应说法是 mummy's boy，拼写正好暴露地域。",
+        "mnemonic": "mommy's boy = 妈妈的男孩：三十岁了还躲在妈妈身后做决定——所有格 's 就是那根没剪断的线。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Mommy's Boy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语贬义词，调侃或批评成年男性过度依赖母亲；正式场合不用。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "地道美式：mommy 是美式拼写与称呼，英式对应词是 mummy's boy；本卡按美式拼法收录。",
+          "evidence": [
+            "美式英语中称呼母亲的口语词是 mommy，英式为 mummy",
+            "美国影视与脱口秀中 mommy's boy 是吐槽妈宝男的标准说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɑ miz bɔɪ",
+          "fastIpa": "ˈmɑmiz bɔɪ",
+          "notes": "mommy 读 /ˈmɑmi/，美式 o 读 /ɑ/；boy 读 /bɔɪ/，双元音要滑开。"
+        },
+        "usageNotes": "变体 mama's boy 意思相同、也很常用；注意 daddy's girl（爸宝女）多为中性甚至宠溺语气，而 mommy's boy 几乎总是贬义，别搞反。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "fragile ego",
+      "chinese": "玻璃心（自尊脆弱）",
+      "ipa": "ˈfrædʒəl ˈiɡoʊ",
+      "image": "vocab/internet-slang/10.webp",
+      "analysis": {
+        "sense": "A self-image so easily bruised that any criticism, teasing, or failure feels like a personal attack — the 'glass heart' of Chinese slang.",
+        "definition": "A weak sense of self-worth that is easily damaged by criticism or rejection, causing defensive, angry, or withdrawn reactions to even mild negative feedback.",
+        "forms": [
+          "fragile egos"
+        ],
+        "wordFamily": [
+          {
+            "word": "fragile",
+            "pos": "adjective",
+            "chinese": "易碎的；脆弱的"
+          },
+          {
+            "word": "ego",
+            "pos": "noun",
+            "chinese": "自我；自尊心"
+          }
+        ],
+        "synonyms": [
+          "thin skin",
+          "bruised ego",
+          "insecurity"
+        ],
+        "antonyms": [
+          "thick skin",
+          "strong sense of self",
+          "resilience"
+        ],
+        "confusables": [
+          "thin-skinned",
+          "ego trip"
+        ],
+        "examples": [
+          "He has such a fragile ego that one piece of honest feedback ruined his whole week.",
+          "A fragile ego makes it hard to grow — you hear every suggestion as an insult."
+        ],
+        "history": "ego 是拉丁语的『我』，经弗洛伊德精神分析学说进入日常英语，指『自我、自尊』；fragile ego（脆弱的自我）是心理学与日常吐槽的交叉说法，中文『玻璃心』走红后，它成为英文里最贴切的对应表达之一。",
+        "mnemonic": "fragile 是快递箱上『易碎品』的那个词：把 ego 贴上 fragile 标签，一碰就碎——这就是玻璃心。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Fragile Ego' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语和心理类内容里都常用，语气可调侃可认真；临床语境会用更具体的术语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；注意 fragile 的读法有美英差异，本卡按美式弱化读法收录。",
+          "evidence": [
+            "美国心理自媒体与播客中 fragile ego 是高频说法",
+            "美国日常吐槽中 He's got a fragile ego 很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfræ dʒəl ˈi ɡoʊ",
+          "fastIpa": "ˈfrædʒəl ˈiɡoʊ",
+          "notes": "fragile 美式读 /ˈfrædʒəl/，-ile 弱化为 /əl/（英式常读 /ˈfrædʒaɪl/）；ego 读 /ˈiɡoʊ/。"
+        },
+        "usageNotes": "形容人玻璃心也可以直接说 He's so thin-skinned. ego 相关短语还有 ego trip（自我膨胀地显摆），和 fragile ego 方向相反，别混。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "troll",
+      "chinese": "网络喷子（引战者）",
+      "ipa": "troʊl",
+      "image": "vocab/internet-slang/11.webp",
+      "analysis": {
+        "sense": "A person who deliberately posts provocative or offensive comments online to stir up arguments and upset people for fun.",
+        "definition": "Someone who intentionally provokes, insults, or derails others in online spaces — comment sections, forums, games — in order to get an angry reaction; the word is also a verb for doing it.",
+        "forms": [
+          "trolls",
+          "trolled",
+          "trolling"
+        ],
+        "wordFamily": [
+          {
+            "word": "trolling",
+            "pos": "noun",
+            "chinese": "网络引战；钓鱼式挑衅"
+          },
+          {
+            "word": "troll farm",
+            "pos": "noun",
+            "chinese": "水军农场；有组织的喷子群"
+          }
+        ],
+        "synonyms": [
+          "provocateur",
+          "flamer",
+          "hater"
+        ],
+        "antonyms": [
+          "good-faith commenter",
+          "community member"
+        ],
+        "confusables": [
+          "hater",
+          "keyboard warrior"
+        ],
+        "examples": [
+          "Don't feed the troll — he's just trying to start a fight in the comments.",
+          "The thread got locked after trolls flooded it with insults."
+        ],
+        "history": "troll 本是北欧神话里的洞穴巨怪，动词义是『拖钓』（一种钓鱼法）；1990 年代初美国 Usenet 论坛文化里，trolling 指故意抛下挑衅帖『钓』新手上钩回击，troll 随之变成『网络引战者』，是互联网英语的源头词之一。",
+        "mnemonic": "troll 一词两义：神话里守桥的巨怪 + 钓鱼的拖钩——网络 troll 就是躲在屏幕后下钩、等你上火咬钩的人。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Troll' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "网络日常用语，新闻报道网络现象时也用；线下正式场合一般不用来称呼人。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "网络义源自美国早期论坛（Usenet）文化，是美国互联网输出给全世界的词；如今已全球通用。",
+          "evidence": [
+            "1990 年代美国 Usenet 社群中 trolling 的用法最早成型",
+            "美国新闻报道网络骚扰时 troll 是标准用词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "troʊl",
+          "fastIpa": "troʊl",
+          "notes": "troll 读 /troʊl/，只有一个音节；博主标音 trool 把双元音写成了长音，本卡订正。"
+        },
+        "usageNotes": "⚠️ 博主 gloss『杠精』不准确，本卡订正为『网络喷子（引战者）』：杠精是为抬杠而抬杠，troll 是为激怒、引战而发言，更接近喷子；经典忠告 Don't feed the troll（别理喷子，越理越来劲）。『键盘侠』更贴切的对应是 keyboard warrior。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "pick-up artist",
+      "chinese": "搭讪艺术家（把妹高手）",
+      "ipa": "ˈpɪkʌp ˈɑrtɪst",
+      "image": "vocab/internet-slang/12.webp",
+      "analysis": {
+        "sense": "A man who studies and practices techniques for attracting and seducing women, treating dating like a skill that can be gamed — often with a sleazy reputation.",
+        "definition": "A person, usually a man, who learns and teaches scripted techniques for approaching and seducing women; the term comes from the American seduction community and now often carries a negative, manipulative connotation.",
+        "forms": [
+          "pick-up artists"
+        ],
+        "wordFamily": [
+          {
+            "word": "pick up",
+            "pos": "verb",
+            "chinese": "搭讪；接（人）"
+          },
+          {
+            "word": "seduction",
+            "pos": "noun",
+            "chinese": "勾引；诱惑"
+          }
+        ],
+        "synonyms": [
+          "seducer",
+          "player"
+        ],
+        "antonyms": [
+          "gentleman",
+          "genuine partner"
+        ],
+        "confusables": [
+          "player",
+          "pickup line"
+        ],
+        "examples": [
+          "He read a bunch of pick-up artist forums in college, full of scripts for talking to women.",
+          "Most people today hear 'pick-up artist' and think manipulation, not charm."
+        ],
+        "history": "pick up 本有『搭讪、结识』的口语义；pick-up artist 在 1970 年代美国已零星出现，2005 年美国记者 Neil Strauss 的畅销书《The Game》把这个地下『把妹社群』带入主流，PUA 缩写随之流行，后来中文借走 PUA 并把词义扩大成了泛指精神操控。",
+        "mnemonic": "artist 是『艺术家』：把搭讪包装成一门『艺术』、背套路练技术的人，就是 pick-up artist——褒贬先放一边，画面先记住。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Pick-Up Artist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语和媒体报道中的说法，现多带贬义（操控、套路）；自称时多半是调侃。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "源自美国的把妹社群文化并由美国畅销书带入主流，是典型的美式造词。",
+          "evidence": [
+            "2005 年美国畅销书《The Game》使 pick-up artist 一词主流化",
+            "美国媒体批评约会社群时直接使用该词并缩写为 PUA"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɪk ʌp ˈɑr tɪst",
+          "fastIpa": "ˈpɪkʌp ˈɑrtɪst",
+          "notes": "pick-up 重音在 pick；artist 读 /ˈɑrtɪst/，美式带 r 音；博主标音把 artist 写成 rartist 式拼法，本卡按标准 IPA 收录。"
+        },
+        "usageNotes": "⚠️ 博主 gloss 只写『PUA』是中文借词的回指，本卡订正为『搭讪艺术家（把妹高手）』：英文 pick-up artist 专指练套路搭讪的人，中文 PUA 后来泛化的『精神控制、上级打压』在英文里要说 manipulation / gaslighting，别直接套回去。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "inner turmoil",
+      "chinese": "内耗（内心煎熬）",
+      "ipa": "ˈɪnɚ ˈtɝmɔɪl",
+      "image": "vocab/internet-slang/13.webp",
+      "analysis": {
+        "sense": "Mental and emotional chaos inside — endless overthinking, self-doubt, and conflicting feelings that drain you even when nothing is happening outside.",
+        "definition": "A state of intense internal conflict and emotional disturbance: racing thoughts, self-criticism, and anxiety that consume mental energy, close to the Chinese internet term 内耗 (internal friction).",
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "turmoil",
+            "pos": "noun",
+            "chinese": "混乱；动荡"
+          },
+          {
+            "word": "rumination",
+            "pos": "noun",
+            "chinese": "（心理）反刍思维；反复纠结"
+          }
+        ],
+        "synonyms": [
+          "mental chaos",
+          "emotional turmoil",
+          "overthinking"
+        ],
+        "antonyms": [
+          "inner peace",
+          "peace of mind",
+          "calm"
+        ],
+        "confusables": [
+          "rumination",
+          "burnout"
+        ],
+        "examples": [
+          "On the outside she looked calm, but inside she was in complete turmoil.",
+          "His inner turmoil over the decision kept him up for three nights straight."
+        ],
+        "history": "turmoil 16 世纪进入英语，词源不甚确定，可能与表示『搅动』的词有关，本义是骚乱与混乱；inner turmoil 把这种混乱搬进内心，20 世纪以来是文学与心理写作的常用搭配，中文『内耗』走红后常被拿来作对应译法。",
+        "mnemonic": "turmoil 是外面世界的暴风雨，inner turmoil 是把暴风雨装进脑子里：外面风平浪静，里面翻江倒海。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster showing the English phrase 'Inner Turmoil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "书面和日常口语都可用，语气比 overthinking 更文学、更重；心理类写作里常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用的书面与口语搭配，无地域差别。",
+          "evidence": [
+            "美国心理与健康写作中 inner turmoil 是常见搭配",
+            "美国日常表达中 in turmoil 形容内心状态很自然"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪ nɚ ˈtɝ mɔɪl",
+          "fastIpa": "ˈɪnɚ ˈtɝmɔɪl",
+          "notes": "turmoil 重音在第一音节，美式读 /ˈtɝmɔɪl/ 带儿化音；inner 读 /ˈɪnɚ/，结尾同样儿化。"
+        },
+        "usageNotes": "『内耗』在心理学上更精确的对应是 rumination（反刍思维、反复纠结）；inner turmoil 强调内心混乱煎熬的状态，和内耗高度重叠但更偏文学表达。turmoil 是不可数名词，不说 turmoils。"
+      }
+    }
+  ]
+}

@@ -22,6 +22,8 @@ interface RawTheme {
   theme: string;
   themeEn: string;
   title: string;
+  /** An optional note shown under the theme's title, e.g. an AI-generation disclosure for its poster. */
+  description?: string;
   /** Where the theme came from, as its byline ('必背单词本 · 小红书'). */
   sourceLabel: string;
   sourceUrl: string;
