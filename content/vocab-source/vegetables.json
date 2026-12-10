@@ -1,0 +1,970 @@
+{
+  "id": "vegetables",
+  "accent": "emerald",
+  "theme": "各种蔬菜",
+  "themeEn": "Vegetables",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ad02b37000000001203c48a?type=video&xsec_token=ABBF1WIYMsBY1OoQuQspXfix5nH3SSMndAkbxIr2AR2o0=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种蔬菜的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层有个别字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "kale",
+      "chinese": "羽衣甘蓝",
+      "ipa": "keɪl",
+      "image": "vocab/vegetables/01.webp",
+      "analysis": {
+        "sense": "A leafy green vegetable with curly or flat dark-green leaves, eaten cooked or raw in salads and smoothies.",
+        "definition": "A hardy leafy green in the cabbage family, with tough curly leaves that are sautéed, baked into chips, or blended raw into salads and smoothies.",
+        "examples": [
+          "Kale is a popular base for green smoothies.",
+          "She baked the kale with olive oil and sea salt until it turned crisp."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "curly kale",
+            "pos": "noun",
+            "chinese": "卷叶羽衣甘蓝"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "collard greens",
+          "chard"
+        ],
+        "history": "源自古英语 cale 与拉丁语 caulis（卷心菜、茎），与 cabbage 同源；kale 本是北方欧洲最古老的叶菜之一，近二十年在北美因健康饮食走红。",
+        "mnemonic": "kale 和 cabbage 是远亲：记住 caulis 这根『菜茎』，羽衣甘蓝就是那棵只长叶子不包心的卷心菜亲戚。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Kale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与健康饮食内容里高频；超市沙拉区、果汁店菜单上随处可见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国健康饮食文化让 kale 成了高频日常词。",
+          "evidence": [
+            "美国超市沙拉货架上的 baby kale",
+            "健身食谱里常见的 kale smoothie"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "keɪl",
+          "fastIpa": "keɪl",
+          "notes": "单音节；a 读 /eɪ/ 双元音，滑到位再收 l。"
+        },
+        "usageNotes": "kale 多作不可数名词（some kale）；叶子偏硬，做沙拉时常先用手揉软（massaged kale），煮食则可去掉粗梗。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "carrot",
+      "chinese": "胡萝卜",
+      "ipa": "ˈkærət",
+      "image": "vocab/vegetables/02.webp",
+      "analysis": {
+        "sense": "A long, orange root vegetable, eaten raw, cooked, or juiced, and known for being rich in beta-carotene.",
+        "definition": "The orange taproot of the carrot plant; crunchy and sweet when raw, softer and sweeter when roasted, steamed, or added to soups and stews.",
+        "examples": [
+          "He snacks on baby carrots and hummus at his desk.",
+          "The stew needs two cups of chopped carrots."
+        ],
+        "forms": [
+          "carrots"
+        ],
+        "wordFamily": [
+          {
+            "word": "carrot",
+            "pos": "adjective",
+            "chinese": "胡萝卜色的；橙红色的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "parsnip"
+        ],
+        "history": "源自法语 carotte 与拉丁语 carota，最远可追到希腊语 karōton；橙色品种是荷兰人 17 世纪选育出来的，之前胡萝卜多为紫色或黄色。",
+        "mnemonic": "carrot 的词根里有『头』的影子（希腊语 kara 是头）：胡萝卜就是那根带头的橙色长根。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Carrot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，买菜、做饭、儿童餐话题里天天用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；baby carrots 是美国超市的标志性零食蔬菜。",
+          "evidence": [
+            "美国超市的 baby carrots（一袋装小胡萝卜）",
+            "俗语 carrot and stick（胡萝卜加大棒）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæ rət",
+          "fastIpa": "ˈkærət",
+          "notes": "重音在第一音节；美式 r 卷舌明显，第二音节弱读 /ət/。海报标音偏英式，本卡已按美式重标。"
+        },
+        "usageNotes": "baby carrot 多数不是真的小胡萝卜，而是把大胡萝卜切削成小段的加工品；carrot top 指胡萝卜缨子，也俚指红头发的人。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "tomato",
+      "chinese": "番茄",
+      "ipa": "təˈmeɪtoʊ",
+      "image": "vocab/vegetables/03.webp",
+      "analysis": {
+        "sense": "A round, red (or yellow) fruit eaten as a vegetable, used raw in salads and sandwiches and cooked into sauces.",
+        "definition": "A juicy fruit with seeds and smooth skin, treated as a vegetable in cooking; the base of ketchup, pasta sauce, and countless salads and sandwiches.",
+        "examples": [
+          "Slice the tomato and layer it on the sandwich.",
+          "She grows cherry tomatoes on her balcony every summer."
+        ],
+        "forms": [
+          "tomatoes"
+        ],
+        "wordFamily": [
+          {
+            "word": "tomatoey",
+            "pos": "adjective",
+            "chinese": "番茄味浓的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "potato"
+        ],
+        "history": "源自西班牙语 tomate，最远是墨西哥原住民纳瓦特尔语的 tomatl；16 世纪传入欧洲时曾被当成有毒观赏植物，晚得多才成为食材。",
+        "mnemonic": "tomato 从 tomatl 一路传进英语：记住那句老话，拼写就跟着西班牙语的 tomate 走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Tomato' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；美式读法 təˈmeɪtoʊ 与英式 təˈmɑːtoʊ 不同，是经典的美英发音分界词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "词本身美英通用，但读音分美英：美式读 /eɪ/，英式读 /ɑː/，本卡收美式读法。",
+          "evidence": [
+            "美国人唱的歌词 You say tomato, I say tomahto 就在调侃这组读音",
+            "美国超市里的 Roma tomatoes、cherry tomatoes"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tə ˈmeɪ toʊ",
+          "fastIpa": "təˈmeɪtoʊ",
+          "notes": "重音在第二音节；美式 ma 读 /meɪ/，不要读成英式的 /mɑː/。海报标音写成双 t 的失真形式，本卡已订正。"
+        },
+        "usageNotes": "植物学上 tomato 是水果，烹饪和超市分类里算蔬菜；复数是 tomatoes（加 -es）。green tomato 指未熟的青番茄，南方菜里常油炸食用。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "okra",
+      "chinese": "秋葵",
+      "ipa": "ˈoʊkrə",
+      "image": "vocab/vegetables/04.webp",
+      "analysis": {
+        "sense": "A green, ridged pod vegetable with a sticky inside, used in soups, stews, and Southern cooking like gumbo.",
+        "definition": "The long green seed pods of the okra plant; sliced pods thicken soups and stews, and whole pods are often fried, grilled, or pickled.",
+        "examples": [
+          "Fried okra is a classic Southern side dish.",
+          "Add the okra to the gumbo in the last twenty minutes."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "gumbo",
+            "pos": "noun",
+            "chinese": "秋葵浓汤（路易斯安那名菜）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "orca"
+        ],
+        "history": "源自西非语言（如伊博语 ọ́kụrụ），随奴隶贸易传入美洲，成为美国南方与路易斯安那烹饪的标志食材之一。",
+        "mnemonic": "okra 是从西非一路漂洋过海到路易斯安那的词：想到 gumbo 浓汤，就想到那根黏黏的绿色荚。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Okra' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国南方饮食语境里是日常词；其他地区多在超市冷冻区和民族食品区见到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英都用 okra 一词，但它在美国南方菜里的地位远高于英国，是美式饮食文化词。",
+          "evidence": [
+            "美国南方餐馆菜单上的 fried okra",
+            "路易斯安那名菜 gumbo 靠 okra 增稠"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈoʊ krə",
+          "fastIpa": "ˈoʊkrə",
+          "notes": "重音在第一音节；o 读 /oʊ/ 双元音，海报把首元音误写成长音 o，本卡已订正。"
+        },
+        "usageNotes": "okra 切开后有黏液，很多人不爱；先干煎或油炸再下锅可以减少黏感。它在 gumbo 里兼作增稠剂。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "cucumber",
+      "chinese": "黄瓜",
+      "ipa": "ˈkjukʌmbɚ",
+      "image": "vocab/vegetables/05.webp",
+      "analysis": {
+        "sense": "A long, green-skinned vegetable with watery, crisp flesh, eaten raw in salads and sandwiches or pickled.",
+        "definition": "A cylindrical green fruit eaten as a vegetable; crisp and mild when fresh, and the usual base for American pickles when brined in vinegar.",
+        "examples": [
+          "She put cucumber slices and lemon in her water bottle.",
+          "The salad has cucumber, tomato, and red onion."
+        ],
+        "forms": [
+          "cucumbers"
+        ],
+        "wordFamily": [
+          {
+            "word": "pickle",
+            "pos": "noun",
+            "chinese": "腌黄瓜；泡菜"
+          }
+        ],
+        "synonyms": [
+          "garden cucumber"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "zucchini"
+        ],
+        "history": "源自拉丁语 cucumis（黄瓜），经古法语进入英语；黄瓜原产于南亚，三千多年前就已在印度栽培。",
+        "mnemonic": "cucumber 开头 cu- 和拉丁语 cucumis 一样圆滚滚：想想那根圆长的水灵黄瓜就记住拼写。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cucumber' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；cool as a cucumber（镇定自若）是常用习语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说的 pickle 默认就是腌黄瓜。",
+          "evidence": [
+            "美国三明治店里的 dill pickles",
+            "习语 cool as a cucumber"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkju kʌm bɚ",
+          "fastIpa": "ˈkjukʌmbɚ",
+          "notes": "重音在第一音节；cu 读 /kju/ 带滑音，词尾 -ber 美式读儿化 /bɚ/（非重读用 ɚ）。"
+        },
+        "usageNotes": "美国人说 pickle 时默认指腌黄瓜，而不是泛指泡菜；新鲜黄瓜分 slicing（生吃）和 pickling（腌制）两大类。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "onion",
+      "chinese": "洋葱",
+      "ipa": "ˈʌnjən",
+      "image": "vocab/vegetables/06.webp",
+      "analysis": {
+        "sense": "A round vegetable with papery skin and strong-smelling layers, used chopped in almost every kind of cooking.",
+        "definition": "The bulb of the onion plant, made of fleshy layers with a sharp raw bite that turns sweet when cooked; a base ingredient in soups, sauces, and stir-fries worldwide.",
+        "examples": [
+          "Chop the onion finely before it goes into the pan.",
+          "Caramelized onions make the burger taste sweet and rich."
+        ],
+        "forms": [
+          "onions"
+        ],
+        "wordFamily": [
+          {
+            "word": "oniony",
+            "pos": "adjective",
+            "chinese": "洋葱味重的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "shallot"
+        ],
+        "history": "源自拉丁语 unio（一体、珍珠），经法语 oignon 进入英语；名字说的是洋葱层层合一的球体，也像一颗大珍珠。",
+        "mnemonic": "unio 是『合而为一』：洋葱一层层抱成一个球，就是 unio 说的那个『一体』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Onion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，做饭场景必备。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市按颜色分 yellow、red、white、sweet 等品种。",
+          "evidence": [
+            "美国超市常见的 yellow onion 和 sweet onion",
+            "洋葱圈 onion rings 是美式小吃"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈʌn jən",
+          "fastIpa": "ˈʌnjən",
+          "notes": "重音在第一音节；on- 读 /ʌn/，别按拼写读成『欧』。海报标音基本可用，本卡按标准美式规范化。"
+        },
+        "usageNotes": "切洋葱流泪是丙硫醛类气体刺激眼睛；冷藏后切、靠近水流切都能缓解。green onion 在美国指小葱，与本词的球茎洋葱不同。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "leek",
+      "chinese": "韭葱",
+      "ipa": "lik",
+      "image": "vocab/vegetables/07.webp",
+      "analysis": {
+        "sense": "A long vegetable in the onion family with a white stalk and flat green leaves, with a mild, sweet onion flavor.",
+        "definition": "A member of the onion family grown for its thick white stalk and flat leaves; milder than onion, it is sliced into soups, pies, and potato dishes.",
+        "examples": [
+          "Potato leek soup is on the menu today.",
+          "Wash the leeks well — sand hides between the layers."
+        ],
+        "forms": [
+          "leeks"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "chives",
+          "scallion"
+        ],
+        "history": "源自古英语 lēac，本义泛指洋葱蒜类植物，与 garlic 同源；韭葱还是威尔士的国家象征，戴韭葱上战场是威尔士传说里的老传统。",
+        "mnemonic": "leek 和 garlic 是同根亲戚（都带 -lic/leac 的尾巴）：一个是蒜，一个是长得像大葱的韭葱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Leek' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，汤品和农贸市场语境常见；不如 onion 高频，但超市常年有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；威尔士文化里 leek 是标志性蔬菜。",
+          "evidence": [
+            "美国农贸市场秋冬季的 leeks",
+            "经典汤品 potato leek soup"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "lik",
+          "fastIpa": "lik",
+          "notes": "单音节；ee 读长音 /i/，别读成短音的 lick。"
+        },
+        "usageNotes": "⚠️ 海报把 leek 译作『韭菜』不准确：韭菜是 garlic chives（细叶、韭花味浓），leek 是粗茎的韭葱，更像放大的大葱，本卡 gloss 已订正为『韭葱』。leek 主要吃白色茎部，层间易藏泥沙，要剖开冲洗。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "broccoli",
+      "chinese": "西兰花",
+      "ipa": "ˈbrɑkəli",
+      "image": "vocab/vegetables/08.webp",
+      "analysis": {
+        "sense": "A green vegetable with a thick stalk and a head of small green florets, eaten steamed, roasted, or raw.",
+        "definition": "A cabbage-family vegetable whose edible part is a cluster of unopened green flower buds on a thick stalk; a staple side dish and stir-fry ingredient.",
+        "examples": [
+          "Steamed broccoli with a little garlic is her favorite side.",
+          "The kids will only eat broccoli with cheese sauce on it."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "broccolini",
+            "pos": "noun",
+            "chinese": "小松菜心（西兰花与芥蓝的杂交种）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cauliflower"
+        ],
+        "history": "源自意大利语 broccolo（小嫩芽），是 brocco（芽、尖）的指小词；西兰花在意大利栽培了上千年，20 世纪才在美国普及。",
+        "mnemonic": "broccolo 是『小芽』：西兰花那一头绿，其实是一大簇没开花的小芽。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Broccoli' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，美国儿童餐和健康餐的常客。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；broccoli 是美国销量最大的绿叶类蔬菜之一。",
+          "evidence": [
+            "美国超市冷冻区的 broccoli florets",
+            "俗语说法 broccoli 是 kids 最常挑食的蔬菜之一"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbrɑ kə li",
+          "fastIpa": "ˈbrɑkəli",
+          "notes": "重音在第一音节；美式 bro- 读 /brɑ/，海报标成长音 ɔ，本卡已按美式订正；中间 cco 只发一个 /k/ 音。"
+        },
+        "usageNotes": "broccoli 基本不可数（some broccoli）；一朵叫 a head of broccoli，掰开的小朵叫 florets。它和 cauliflower 是亲戚，一个绿一个白。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "pea",
+      "chinese": "豌豆",
+      "ipa": "pi",
+      "image": "vocab/vegetables/09.webp",
+      "analysis": {
+        "sense": "A small, round, green seed eaten as a vegetable, growing in pods on a climbing plant.",
+        "definition": "The round green seeds of the pea plant, shelled from their pods and eaten fresh, frozen, or dried; sweet and tender when young.",
+        "examples": [
+          "Frozen peas are an easy weeknight side dish.",
+          "She shelled the peas straight into the bowl."
+        ],
+        "forms": [
+          "peas"
+        ],
+        "wordFamily": [
+          {
+            "word": "peapod",
+            "pos": "noun",
+            "chinese": "豌豆荚"
+          }
+        ],
+        "synonyms": [
+          "green pea"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bean"
+        ],
+        "history": "源自希腊语 pison 与拉丁语 pisum；英语旧形 pease 是单复数同形，后人误把词尾 -se 当成复数，才『倒推出』单数 pea。",
+        "mnemonic": "pea 是英语史上著名的『倒推词』：pease 本是一个词，大家听着像复数，就给它减出一个单数 pea。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Pea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；like two peas in a pod（形影不离）是常用习语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；冷冻豌豆是美国家庭冰箱的常备菜。",
+          "evidence": [
+            "美国超市冷冻区的 frozen peas",
+            "习语 like two peas in a pod"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pi",
+          "fastIpa": "pi",
+          "notes": "单音节；ea 读长音 /i/，与字母 P 同音。"
+        },
+        "usageNotes": "pea 与 pee 同音，口头点菜时靠语境区分。sweet pea 既可指食用甜豌豆，也是香豌豆花的名字，别混淆。豌豆苗叫 pea shoots。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "spinach",
+      "chinese": "菠菜",
+      "ipa": "ˈspɪnɪtʃ",
+      "image": "vocab/vegetables/10.webp",
+      "analysis": {
+        "sense": "A leafy green vegetable with soft, dark-green leaves, eaten raw in salads or cooked until just wilted.",
+        "definition": "A fast-growing leafy green rich in iron and folate; baby leaves go into salads, and mature leaves are sautéed, creamed, or folded into eggs and pasta.",
+        "examples": [
+          "Add a handful of spinach to the smoothie — you won't even taste it.",
+          "The spinach wilted down to almost nothing in the hot pan."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "spinachy",
+            "pos": "adjective",
+            "chinese": "菠菜味的；像菠菜的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "kale"
+        ],
+        "history": "源自波斯语 aspanākh，经阿拉伯语、拉丁语 spinachia 一路西传进入英语；菠菜原产波斯，唐朝时也沿同一条路传入中国，得名『波斯菜』。",
+        "mnemonic": "spinach 的老祖宗是波斯语：中文叫它『波斯菜』，英文词根里也藏着同一段丝路旅程。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Spinach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；大力水手 Popeye 吃菠菜是美国流行文化名场面。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；baby spinach 是美国沙拉吧的标配。",
+          "evidence": [
+            "美国沙拉吧里的 baby spinach",
+            "Popeye 大力水手与菠菜罐头"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspɪ nɪtʃ",
+          "fastIpa": "ˈspɪnɪtʃ",
+          "notes": "重音在第一音节；-ach 读 /ɪtʃ/，不要按字面读成『阿克』。海报把词尾音节写得含混，本卡已订正。"
+        },
+        "usageNotes": "spinach 多作不可数名词；生菠菜体积大、一炒就缩水塌成一小团，买的时候要按『缩水率』多备。creamed spinach 是美式牛排馆经典配菜。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "beetroot",
+      "chinese": "甜菜根",
+      "ipa": "ˈbitˌrut",
+      "image": "vocab/vegetables/11.webp",
+      "analysis": {
+        "sense": "The dark-red round root of the beet plant, eaten roasted, boiled, or pickled, with an earthy, sweet taste.",
+        "definition": "The deep-red taproot of the beet plant; it stains everything it touches, sweetens when roasted, and is pickled, juiced, or grated raw into salads.",
+        "examples": [
+          "Roasted beetroot turns sweet and earthy in the oven.",
+          "Her hands were stained pink from peeling the beetroots."
+        ],
+        "forms": [
+          "beetroots"
+        ],
+        "wordFamily": [
+          {
+            "word": "beet",
+            "pos": "noun",
+            "chinese": "甜菜；甜菜根（美国常用名）"
+          }
+        ],
+        "synonyms": [
+          "beet"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "turnip"
+        ],
+        "history": "由古英语 bēte（源自拉丁语 bēta，甜菜）加 root（根）复合而成；甜菜根的红色来自甜菜红素，古罗马人最早是把它当药用的。",
+        "mnemonic": "beetroot = beet + root，直白得不能再直白：甜菜的根，就叫 beetroot。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Beetroot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语可懂，但在美国日常买菜时使用频率低于 beet。"
+        },
+        "americanEnglish": {
+          "status": "british-leaning",
+          "explanation": "beetroot 是英式常用叫法；美国超市和菜谱里这种蔬菜通常直接叫 beet 或 beets，beetroot 在美国多出现在果汁、粉末等产品名里。本卡保留收录供识别，实际在美国买菜请用 beet。",
+          "evidence": [
+            "美国超市标牌写作 beets 而非 beetroot",
+            "美国产品名 beetroot powder / beetroot juice 中仍能见到 beetroot"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbit ˌrut",
+          "fastIpa": "ˈbitˌrut",
+          "notes": "重音在第一音节；beet 与 root 都是长音 /u/ 与 /i/，别读短。海报标音用了长音符号，本卡按标准美式规范化。"
+        },
+        "usageNotes": "在美国点菜、买菜时说 beets 最稳妥：a bunch of beets（一把甜菜）。beetroot 与 beet 指同一种蔬菜的根，叶子部分叫 beet greens，也可食用。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "lettuce",
+      "chinese": "生菜",
+      "ipa": "ˈlɛtəs",
+      "image": "vocab/vegetables/12.webp",
+      "analysis": {
+        "sense": "A leafy salad vegetable with crisp, mild leaves, used as the base of salads and in sandwiches and wraps.",
+        "definition": "A plant grown for its large, crisp leaves; romaine, iceberg, and butter lettuce are the everyday American types for salads, burgers, and wraps.",
+        "examples": [
+          "The taco came wrapped in a big lettuce leaf instead of a tortilla.",
+          "Wash and dry the lettuce before you build the salad."
+        ],
+        "forms": [
+          "lettuces"
+        ],
+        "wordFamily": [
+          {
+            "word": "romaine",
+            "pos": "noun",
+            "chinese": "罗马生菜；直立生菜"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cabbage"
+        ],
+        "history": "源自拉丁语 lactūca，来自 lac（奶）——生菜茎叶折断时会流出乳白色汁液，名字记的就是这股『奶』。",
+        "mnemonic": "lettuce 的词根是 lac（奶）：掰开生菜梗看到的白色乳汁，就是它名字的由来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Lettuce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，沙拉、三明治、汉堡场景天天用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；iceberg 与 romaine 是美国最常见的两个生菜品种名。",
+          "evidence": [
+            "凯撒沙拉用的 romaine lettuce",
+            "汉堡里的 iceberg lettuce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛ təs",
+          "fastIpa": "ˈlɛtəs",
+          "notes": "重音在第一音节；第二音节弱读 /ə/，海报把词尾标成 ts，本卡已订正为 /təs/。"
+        },
+        "usageNotes": "lettuce 作蔬菜名多不可数（some lettuce）；论整棵说 a head of lettuce。生菜怕冻也怕捂，洗后要甩干再冷藏才脆。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "cauliflower",
+      "chinese": "花椰菜",
+      "ipa": "ˈkɑləˌflaʊɚ",
+      "image": "vocab/vegetables/13.webp",
+      "analysis": {
+        "sense": "A white vegetable made of a tight head of small white florets on a thick stem, eaten steamed, roasted, or mashed.",
+        "definition": "A cabbage-family vegetable whose head is a dense cluster of white flower buds; mild in flavor, it is roasted whole, riced, or swapped in for potatoes and grains.",
+        "examples": [
+          "Cauliflower rice is a low-carb swap for regular rice.",
+          "She roasted the cauliflower with smoked paprika."
+        ],
+        "forms": [
+          "cauliflowers"
+        ],
+        "wordFamily": [
+          {
+            "word": "broccoli",
+            "pos": "noun",
+            "chinese": "西兰花（近亲蔬菜）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "broccoli"
+        ],
+        "history": "源自意大利语 cavolfiore，拆开是拉丁语 caulis（卷心菜）加 flōs（花）：花椰菜就是『卷心菜开的花』，中文名『花椰菜』是同一个思路。",
+        "mnemonic": "cauli- 是卷心菜，-flower 是花：花椰菜 = 开着花的卷心菜，中英文名字想到一块去了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cauliflower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；cauliflower rice（花椰菜米）是美国低碳饮食热词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；花椰菜在美国健康饮食里热度很高。",
+          "evidence": [
+            "美国超市的 cauliflower rice",
+            "低碳食谱里的 cauliflower pizza crust"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑ lə ˌflaʊ ɚ",
+          "fastIpa": "ˈkɑləˌflaʊɚ",
+          "notes": "主重音在第一音节，次重音在 -flow-；词尾 -er 美式读儿化 /ɚ/（非重读）。海报标音把首元音写成长音 ɔ，本卡已按美式订正。"
+        },
+        "usageNotes": "cauliflower 与 broccoli 是同科亲戚：一个白花、一个绿花。美国人还把它做成『米』和披萨饼底，是低碳饮食的明星替身食材。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "asparagus",
+      "chinese": "芦笋",
+      "ipa": "əˈspærəɡəs",
+      "image": "vocab/vegetables/14.webp",
+      "analysis": {
+        "sense": "A vegetable of long, thin green spears with small pointed tips, eaten steamed, grilled, or roasted in spring.",
+        "definition": "The young shoots of the asparagus plant, picked as slender green (or white or purple) spears; a spring vegetable that cooks in minutes and pairs with eggs, pasta, and grilled meats.",
+        "examples": [
+          "Grilled asparagus with lemon is a perfect spring side.",
+          "Snap off the woody ends before you cook the asparagus."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "asparagus fern",
+            "pos": "noun",
+            "chinese": "文竹（芦笋属观赏植物）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自希腊语 asparagos，经拉丁语进入英语；芦笋在古希腊罗马既是食材也是药材，罗马皇帝奥古斯都爱吃芦笋到留下『比芦笋熟得还快』的谚语。",
+        "mnemonic": "asparagus 是个纯希腊血统的老词：两千年前罗马人就拿它打比方说『快得像煮芦笋』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Asparagus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，春季菜单和超市时令区常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国华盛顿州、加州、密歇根州是主产区。",
+          "evidence": [
+            "美国春季菜单上的 grilled asparagus",
+            "超市按把出售的 a bunch of asparagus"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈspæ rə ɡəs",
+          "fastIpa": "əˈspærəɡəs",
+          "notes": "重音在第二音节；spa- 读 /spær/ 带 r 音，开头 a 弱读 /ə/，词尾 -gus 读 /ɡəs/。海报标音与标准美式基本一致，本卡规范化标出重音。"
+        },
+        "usageNotes": "asparagus 多作不可数名词，按把买（a bunch of asparagus）；根部木质化的老头要折断去掉——顺着自然断点掰最准。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "cabbage",
+      "chinese": "卷心菜",
+      "ipa": "ˈkæbɪdʒ",
+      "image": "vocab/vegetables/15.webp",
+      "analysis": {
+        "sense": "A round vegetable with thick leaves wrapped tightly into a head, eaten raw in slaw or cooked in soups and stir-fries.",
+        "definition": "A leafy brassica that forms a dense round head; shredded raw it becomes coleslaw, and cooked it fills soups, dumplings, and corned-beef dinners.",
+        "examples": [
+          "She shredded the cabbage for coleslaw.",
+          "Cabbage rolls are stuffed with rice and ground beef."
+        ],
+        "forms": [
+          "cabbages"
+        ],
+        "wordFamily": [
+          {
+            "word": "coleslaw",
+            "pos": "noun",
+            "chinese": "卷心菜沙拉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lettuce"
+        ],
+        "history": "源自法语 caboche（头），最远是拉丁语 caput（头）：卷心菜长得就像一颗圆脑袋，名字直接按形状取的。",
+        "mnemonic": "cabbage 的老祖宗是 caput（头）：抱成一颗头的菜，就叫『头菜』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Cabbage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；coleslaw 是美式烧烤的标配配菜。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国圣帕特里克节的 corned beef and cabbage 是经典搭配。",
+          "evidence": [
+            "美式烧烤配菜 coleslaw",
+            "St. Patrick's Day 的 corned beef and cabbage"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæ bɪdʒ",
+          "fastIpa": "ˈkæbɪdʒ",
+          "notes": "重音在第一音节；-bage 读 /bɪdʒ/，别读成『贝奇』之外的怪音。海报把中间元音写成无点 ı，本卡已规范化。"
+        },
+        "usageNotes": "cabbage 与 lettuce 都能做沙拉，但 cabbage 更硬更耐放、能下锅炒；lettuce 只适合生吃。中文里它也叫圆白菜、包菜、甘蓝。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "radish",
+      "chinese": "萝卜",
+      "ipa": "ˈrædɪʃ",
+      "image": "vocab/vegetables/16.webp",
+      "analysis": {
+        "sense": "A small, crisp root vegetable with a peppery bite, eaten raw in salads and tacos or pickled.",
+        "definition": "A fast-growing root vegetable, usually red-skinned and white inside in the US, with a sharp, peppery crunch; daikon is its large white Asian relative.",
+        "examples": [
+          "Slice the radishes thin and toss them over the tacos.",
+          "Radishes and butter with a pinch of salt is a classic French snack, popular in US bistros too."
+        ],
+        "forms": [
+          "radishes"
+        ],
+        "wordFamily": [
+          {
+            "word": "daikon",
+            "pos": "noun",
+            "chinese": "白萝卜（日本大根）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "turnip"
+        ],
+        "history": "源自拉丁语 rādīx（根），经古英语 rædic 进入英语；萝卜是最早被驯化的根菜之一，古埃及工人就靠它当口粮。",
+        "mnemonic": "radish 的词根 rādīx 就是『根』本身（radical 也是这个根）：萝卜是最有『根』味的菜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Radish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，沙拉和墨西哥餐场景常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市的 radish 默认指小红萝卜，白萝卜多借日语词叫 daikon。",
+          "evidence": [
+            "美国超市成袋出售的 red radishes",
+            "taco 上的 radish 切片"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈræ dɪʃ",
+          "fastIpa": "ˈrædɪʃ",
+          "notes": "重音在第一音节；-dish 读 /dɪʃ/ 收尾干净。海报把词尾音节写成残缺形式，本卡已订正。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『小萝卜』只指美国常见的小红萝卜；radish 是萝卜的统称，白萝卜在美国多叫 daikon，本卡 gloss 订正为『萝卜』。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "zucchini",
+      "chinese": "西葫芦",
+      "ipa": "zuˈkini",
+      "image": "vocab/vegetables/17.webp",
+      "analysis": {
+        "sense": "A long, green summer squash with soft skin and mild flesh, eaten grilled, sautéed, or baked into breads.",
+        "definition": "A summer squash picked young, with dark-green skin and pale, watery flesh; it grills and sautés fast and disappears into zucchini bread and fritters.",
+        "examples": [
+          "The garden zucchini got as big as a baseball bat.",
+          "Zucchini bread is a sweet way to use up a bumper crop."
+        ],
+        "forms": [
+          "zucchinis"
+        ],
+        "wordFamily": [
+          {
+            "word": "squash",
+            "pos": "noun",
+            "chinese": "瓜类；南瓜属蔬菜"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cucumber"
+        ],
+        "history": "源自意大利语 zucchino，是 zucca（葫芦、南瓜）的指小词；20 世纪初随意大利移民进入美国，英语直接借用了意大利名。",
+        "mnemonic": "zucchini 是意大利语的『小葫芦』：词尾 -ini 就是意大利语的『小』，和 bikini 没关系，别记串。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Zucchini' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，美国夏季菜园的明星产量王。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "zucchini 是美式标准叫法；英国人把同一种瓜叫 courgette（借自法语），本卡收美式词。",
+          "evidence": [
+            "美国超市与农贸市场的 zucchini",
+            "英式菜单上对应的 courgette"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "zu ˈki ni",
+          "fastIpa": "zuˈkini",
+          "notes": "重音在第二音节；zu- 读 /zu/ 不要拖长成海报标的长音，cch 只发一个 /k/ 音。"
+        },
+        "usageNotes": "在英国菜单上看到 courgette，别慌，就是 zucchini。zucchini 属于 summer squash，个头越大籽越多，买中等大小的最好吃。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "celery",
+      "chinese": "芹菜",
+      "ipa": "ˈsɛlɚi",
+      "image": "vocab/vegetables/18.webp",
+      "analysis": {
+        "sense": "A vegetable of long, pale-green crunchy stalks, eaten raw with dips or chopped into soups and salads.",
+        "definition": "A marsh plant grown for its crisp, stringy stalks; raw sticks go with dips and wings, and chopped celery forms the base of soups with onion and carrot.",
+        "examples": [
+          "Celery sticks and ranch dip are a game-day staple.",
+          "The soup starts with onion, carrot, and celery, all diced small."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "celeriac",
+            "pos": "noun",
+            "chinese": "根芹"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "parsley"
+        ],
+        "history": "源自法语 céleri 与意大利语 seleri，最远是希腊语 selinon（芹菜/欧芹）；古希腊人把芹菜叶编成花环，戴在运动会冠军头上。",
+        "mnemonic": "celery 的希腊祖先 selinon 曾是冠军花环的材料：芹菜在古希腊是戴在头上的荣誉，不只是盘里的菜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Celery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；ants on a log（芹菜船）是美国经典儿童零食。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；celery 是美式 mirepoix 蔬菜底料三件套之一。",
+          "evidence": [
+            "美式汤底 mirepoix 里的 celery",
+            "儿童零食 ants on a log（芹菜配花生酱和葡萄干）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɛ lɚ i",
+          "fastIpa": "ˈsɛlɚi",
+          "notes": "重音在第一音节；中间音节美式读儿化弱音 /lɚ/（非重读用 ɚ）。海报标音省去了儿化，本卡已订正。"
+        },
+        "usageNotes": "一根芹菜的单根茎叫 a stalk（超市论把卖时 a bunch of celery）；芹菜、洋葱、胡萝卜同炒是西式汤底 mirepoix 的固定组合。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "eggplant",
+      "chinese": "茄子",
+      "ipa": "ˈɛɡˌplænt",
+      "image": "vocab/vegetables/19.webp",
+      "analysis": {
+        "sense": "A large vegetable with glossy purple skin and soft, spongy flesh, eaten grilled, roasted, or in dishes like eggplant parmesan.",
+        "definition": "A nightshade fruit eaten as a vegetable, with shiny purple-black skin and creamy flesh that soaks up oil and sauces; the star of eggplant parmesan and baba ghanoush.",
+        "examples": [
+          "Eggplant parmesan is his favorite vegetarian main.",
+          "Salt the eggplant slices and let them drain for twenty minutes."
+        ],
+        "forms": [
+          "eggplants"
+        ],
+        "wordFamily": [
+          {
+            "word": "aubergine",
+            "pos": "noun",
+            "chinese": "茄子（英式叫法）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "aubergine"
+        ],
+        "history": "eggplant 直译是『鸡蛋植物』：早期传入欧美的白色品种长得像挂在藤上的鸡蛋，名字由此而来；茄子本身经印度、波斯、阿拉伯一路西传，词路与 aubergine 相同。",
+        "mnemonic": "白色茄子像鸡蛋挂在枝上，eggplant 的名字就是这么看图取的——记住那颗『蛋』就记住这个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about vegetables showing the English word 'Eggplant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；美式菜单上 eggplant parmesan 是国民级素食主菜。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "eggplant 是美式标准叫法；英国人叫 aubergine，本卡收美式词，这正是美英蔬菜词最经典的一组分界。",
+          "evidence": [
+            "美国意式餐馆的 eggplant parmesan",
+            "英式菜单上对应的 aubergine"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɛɡ ˌplænt",
+          "fastIpa": "ˈɛɡˌplænt",
+          "notes": "主重音在第一音节；egg 读 /ɛɡ/ 短音，海报把首元音写成 e，本卡已规范化；plant 美式读 /plænt/。"
+        },
+        "usageNotes": "在英国菜单上看到 aubergine 就是 eggplant。茄子吸油，先盐渍脱水再下锅能少吸油、口感更紧实。"
+      }
+    }
+  ]
+}

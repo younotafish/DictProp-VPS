@@ -1,0 +1,996 @@
+{
+  "id": "types-of-water",
+  "accent": "indigo",
+  "theme": "各种水",
+  "themeEn": "Types of Water",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6abfd299000000001c00dc51?type=video&xsec_token=ABJx-9o_ooJd4B2OUIPbscGtRipifcSfoDqwAz9EfhWs4=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种水的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词头与释义无误，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "water",
+      "chinese": "水",
+      "ipa": "ˈwɔtɚ",
+      "image": "vocab/types-of-water/01.webp",
+      "analysis": {
+        "sense": "The clear liquid that falls as rain and fills rivers, lakes and oceans; the basic liquid people drink every day.",
+        "definition": "The essential colorless liquid for drinking, washing and life itself; the base word in this theme, naming water from any source.",
+        "examples": [
+          "Drink a glass of water before breakfast.",
+          "The plants need water every day in summer."
+        ],
+        "forms": [
+          "waters",
+          "watered",
+          "watering"
+        ],
+        "wordFamily": [
+          {
+            "word": "watery",
+            "pos": "adjective",
+            "chinese": "水汪汪的；含水多的"
+          },
+          {
+            "word": "water",
+            "pos": "verb",
+            "chinese": "浇水；给……供水"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "waiter"
+        ],
+        "history": "源自古英语 wæter，与德语 Wasser 同源，同属印欧语根 *wed-（水、湿）；是英语最古老的核心词之一：印欧语根已有三千多年历史，英语 wæter 本身约一千五百年。",
+        "mnemonic": "water 里的 t 在美式口语里常发成闪音，听感像『wa-der』——记住这个闪音，就抓住了美式 water 的灵魂。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的日常词，点餐、生活、科普里无处不在；单说 water 默认指可饮用的水。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用词；美式特色在发音——词中 t 常闪音化，听起来接近 d。",
+          "evidence": [
+            "美国人点餐常说 Just water, please",
+            "美式口语中 water 的 t 闪音化是标志性发音"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɔ tɚ",
+          "fastIpa": "ˈwɔtɚ",
+          "notes": "两音节，重音在第一音节；词尾 -er 美式读儿化弱音 /ɚ/，口语中 t 常闪音化成近似 d 的音。"
+        },
+        "usageNotes": "⚠️ 海报把 water 标作 [ˈwɔ:ter]，是拼写式标音；美式标准为 ˈwɔtɚ，本主题所有复合词的 water 部分都按此读法。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "seawater",
+      "chinese": "海水",
+      "ipa": "ˈsiˌwɔtɚ",
+      "image": "vocab/types-of-water/02.webp",
+      "analysis": {
+        "sense": "The salty water of the seas and oceans.",
+        "definition": "Water from the sea or ocean, containing dissolved salt and minerals, as opposed to fresh water from lakes and rivers.",
+        "examples": [
+          "Seawater is too salty to drink.",
+          "The aquarium pumps in seawater from the bay."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sea",
+            "pos": "noun",
+            "chinese": "海；海洋"
+          },
+          {
+            "word": "ocean",
+            "pos": "noun",
+            "chinese": "大洋；海洋"
+          }
+        ],
+        "synonyms": [
+          "salt water"
+        ],
+        "antonyms": [
+          "freshwater",
+          "fresh water"
+        ],
+        "confusables": [],
+        "history": "复合词 sea（古英语 sæ，海）加 water；英语自古用 seawater 区分海里的咸水与陆地淡水，航海时代起固定连写成一个词。",
+        "mnemonic": "seawater = sea（海）+ water（水）：海里的水就是 seawater，连写一个词、重音在 sea 上。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Seawater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，海洋、环保与旅行语境里的标准词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式拼写固定连写 seawater，不分写。",
+          "evidence": [
+            "美国环保报道中常见的 seawater intrusion（海水入侵）",
+            "美式词典中 seawater 为连写词条"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsi ˌwɔ tɚ",
+          "fastIpa": "ˈsiˌwɔtɚ",
+          "notes": "重音在第一音节 sea 上；water 部分弱读，整体三音节连读要顺。"
+        },
+        "usageNotes": "seawater 专指海里的水；salt water 泛指一切含盐的水（包括配制的盐水），别混用。形容词也同形，如 seawater fish（海水鱼）。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "groundwater",
+      "chinese": "地下水",
+      "ipa": "ˈɡraʊndˌwɔtɚ",
+      "image": "vocab/types-of-water/03.webp",
+      "analysis": {
+        "sense": "Water held underground in soil and rock layers, supplying wells and springs.",
+        "definition": "Water stored beneath the ground in saturated soil and rock; a major source of drinking water drawn up through wells.",
+        "examples": [
+          "Many farms depend on groundwater for irrigation.",
+          "The town tests its groundwater every year."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ground",
+            "pos": "noun",
+            "chinese": "地面；土地"
+          },
+          {
+            "word": "aquifer",
+            "pos": "noun",
+            "chinese": "含水层"
+          }
+        ],
+        "synonyms": [
+          "underground water"
+        ],
+        "antonyms": [
+          "surface water"
+        ],
+        "confusables": [
+          "groundwork"
+        ],
+        "history": "复合词 ground 加 water，19 世纪水文地质学兴起后固定为专业术语，指饱和带中储存的水；如今是美国农业与环保报道的高频词。",
+        "mnemonic": "groundwater = ground（地）下面的 water：藏在土层和岩层里的水，就是地下水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Groundwater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "新闻、环保与农业语境的标准词，日常谈井水来源时也常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国地质调查局（USGS）的水资源报告里 groundwater 是核心术语。",
+          "evidence": [
+            "USGS 报告高频词 groundwater resources",
+            "美国农业州新闻中的 groundwater levels"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡraʊnd ˌwɔ tɚ",
+          "fastIpa": "ˈɡraʊndˌwɔtɚ",
+          "notes": "重音在第一音节；aʊ 是双元音，要从 a 滑到 ʊ，别读成单个『奥』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA 把 aʊ 写成 ao 形（[ˈgraond …]），本卡按美式 ˈɡraʊndˌwɔtɚ 重标。groundwater 是不可数名词，一般不加复数。易混词 groundwork 指『基础工作』，听音只差词尾。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "freshwater",
+      "chinese": "淡水",
+      "ipa": "ˈfrɛʃˌwɔtɚ",
+      "image": "vocab/types-of-water/04.webp",
+      "analysis": {
+        "sense": "Water that is not salty, found in lakes, rivers and rain; also describes fish and habitats living in such water.",
+        "definition": "Non-salty water from lakes, rivers and streams; as a modifier it describes animals, plants and ecosystems that live in non-salty water.",
+        "examples": [
+          "Freshwater fish cannot survive in the ocean.",
+          "Most of the world's freshwater is locked in ice caps and glaciers."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "fresh",
+            "pos": "adjective",
+            "chinese": "新鲜的；淡的（不咸的）"
+          }
+        ],
+        "synonyms": [
+          "fresh water"
+        ],
+        "antonyms": [
+          "seawater",
+          "salt water"
+        ],
+        "confusables": [],
+        "history": "fresh 在古英语 fersc 本义『新鲜、未腐坏』，用于水时引申为『不咸的』；freshwater 连写多作定语，名词『淡水』本身在美式里更常分写 fresh water。",
+        "mnemonic": "fresh（新鲜的）+ water：不咸、喝起来『新鲜』的水，就是淡水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Freshwater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "科普与日常通用；作定语（freshwater fish）时美式固定连写。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式用法里连写的 freshwater 主要作定语，名词义常分写。",
+          "evidence": [
+            "美国渔业资料中的 freshwater fish",
+            "美式科普常写 freshwater ecosystems"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfrɛʃ ˌwɔ tɚ",
+          "fastIpa": "ˈfrɛʃˌwɔtɚ",
+          "notes": "重音在第一音节；fresh 的 ʃ 是『嘘』音，别读成 s 或 ∫ 形的含混音。"
+        },
+        "usageNotes": "⚠️ 海报 IPA 中 ʃ 被写成 ∫ 形，本卡已重标。名词『淡水』在美国日常里更常分写 fresh water；连写的 freshwater 主要作定语，如 freshwater fish（淡水鱼）、freshwater lake（淡水湖）。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "sewage water",
+      "chinese": "污水",
+      "ipa": "ˈsuɪdʒ ˌwɔtɚ",
+      "image": "vocab/types-of-water/05.webp",
+      "analysis": {
+        "sense": "Dirty water carrying human and household waste, flowing through sewers to treatment plants.",
+        "definition": "Waste water that contains human waste and household or industrial refuse; in everyday American English it is usually called simply sewage or wastewater.",
+        "examples": [
+          "Sewage water is treated before it returns to the river.",
+          "The plant processes millions of gallons of sewage water a day."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sewage",
+            "pos": "noun",
+            "chinese": "污水；下水道污物"
+          },
+          {
+            "word": "sewer",
+            "pos": "noun",
+            "chinese": "下水道"
+          }
+        ],
+        "synonyms": [
+          "wastewater",
+          "sewage"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "sewerage"
+        ],
+        "history": "sewage 来自 sewer（下水道，源自古法语 sewiere，水道），后缀 -age 表示『汇集之物』；19 世纪城市下水道系统建成后，sewage 成为『经下水道汇集的污水』的固定词。",
+        "mnemonic": "sewage 里藏着 sewer（下水道）的影子：流进下水道的那种脏水，就是污水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Sewage Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "市政、环保与新闻语境用词；日常口头里美国人更常单说 sewage。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国市政工程里 sewage treatment（污水处理）是标准搭配。",
+          "evidence": [
+            "美国城市官网常见的 sewage treatment plant",
+            "新闻中的 sewage spill（污水泄漏）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsu ɪdʒ ˌwɔ tɚ",
+          "fastIpa": "ˈsuɪdʒ ˌwɔtɚ",
+          "notes": "sewage 两音节，重音在第一音节；首音节是短促的 /su/ 接 /ɪ/，别拉长成 suː。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [ˈsu:ɪdʒ] 把首音节拉长，美式标准为 ˈsuɪdʒ。日常美式里单说 sewage 或 wastewater 更常见；sewerage 指下水道系统本身，别和 sewage 混。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "rainwater",
+      "chinese": "雨水",
+      "ipa": "ˈreɪnˌwɔtɚ",
+      "image": "vocab/types-of-water/06.webp",
+      "analysis": {
+        "sense": "Water that has fallen as rain, often collected in barrels for gardens.",
+        "definition": "Rain after it lands and is collected or flows on the ground; Americans often harvest it in rain barrels for watering plants.",
+        "examples": [
+          "She collects rainwater for her garden.",
+          "Rainwater ran off the roof into the barrel."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "rain",
+            "pos": "noun",
+            "chinese": "雨；雨水"
+          },
+          {
+            "word": "rainfall",
+            "pos": "noun",
+            "chinese": "降雨量"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "复合词 rain（古英语 regn，雨）加 water；雨水收集在美国西部干旱州是常见话题，rain barrel（雨水桶）与 rainwater harvesting（雨水收集）是固定说法。",
+        "mnemonic": "rain + water：从天上落下来、被接住存起来的水，就是 rainwater，连写一个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Rainwater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与环保语境通用，园艺话题里尤其高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国环保署（EPA）推广雨水收集时用的正是 rainwater 一词。",
+          "evidence": [
+            "EPA 资料中的 rainwater harvesting",
+            "美国园艺店出售的 rain barrel"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈreɪn ˌwɔ tɚ",
+          "fastIpa": "ˈreɪnˌwɔtɚ",
+          "notes": "重音在第一音节；rain 的 eɪ 要滑满，别读成单个 e。"
+        },
+        "usageNotes": "rainwater 连写为一个词；收集雨水说 collect 或 harvest rainwater。单纯指『下雨』的过程用 rain，别用 rainwater 替代。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "waste water",
+      "chinese": "废水",
+      "ipa": "ˈweɪst ˌwɔtɚ",
+      "image": "vocab/types-of-water/07.webp",
+      "analysis": {
+        "sense": "Used water from homes, factories or farms that must be treated before it can be released.",
+        "definition": "Water that has been used in homes, industry or agriculture and carries pollutants; the standard American spelling for this concept is the single word wastewater.",
+        "examples": [
+          "The factory must treat its wastewater before discharge.",
+          "Wastewater from the plant flows to the treatment facility."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "waste",
+            "pos": "noun",
+            "chinese": "废物；废弃物"
+          },
+          {
+            "word": "wastewater",
+            "pos": "noun",
+            "chinese": "废水（标准连写）"
+          }
+        ],
+        "synonyms": [
+          "wastewater",
+          "effluent"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "waist"
+        ],
+        "history": "waste 源自拉丁语 vastus（荒芜的、空的），与 vast 同源；废水概念随工业排污管理兴起，美国环保法规里固定连写为 wastewater。",
+        "mnemonic": "waste 是『废弃』：用过、要废弃处理的水就是废水；记住美式法规里它连写成 wastewater，就不会写错。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Waste Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "环保、工程与新闻语境用词；正式文件里美式一律用连写的 wastewater。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "概念美英通用；拼写上美式标准是连写 wastewater，海报的分写形式在正式写作中不推荐。",
+          "evidence": [
+            "美国 EPA 文件统一拼写 wastewater",
+            "美式工程词典中 wastewater 为独立词条"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈweɪst ˌwɔ tɚ",
+          "fastIpa": "ˈweɪst ˌwɔtɚ",
+          "notes": "waste 读 /weɪst/，eɪ 双元音滑到位；与 waist（腰）同音，靠语境区分。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [ˈwerst] 把 waste 的 eɪ 误写成 er，美式标准 ˈweɪst。美国正式语境（EPA、工程、市政）一律连写 wastewater；海报分写 waste water 能看懂，但写文件请用 wastewater。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "tapwater",
+      "chinese": "自来水",
+      "ipa": "ˈtæpˌwɔtɚ",
+      "image": "vocab/types-of-water/08.webp",
+      "analysis": {
+        "sense": "Water supplied through pipes to a faucet in homes and buildings; treated drinking water from the municipal supply.",
+        "definition": "Treated water delivered through a public supply system to household taps; in American English it is normally written as two words, tap water.",
+        "examples": [
+          "Is the tap water here safe to drink?",
+          "She filled the bottle with tap water."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "tap",
+            "pos": "noun",
+            "chinese": "龙头；水龙头"
+          },
+          {
+            "word": "faucet",
+            "pos": "noun",
+            "chinese": "水龙头（美式常用）"
+          }
+        ],
+        "synonyms": [
+          "tap water",
+          "city water"
+        ],
+        "antonyms": [
+          "bottled water"
+        ],
+        "confusables": [],
+        "history": "tap 源自古英语 tæppa（塞子、龙头）；自来水随城市供水普及而得名。美式口语指水龙头本身更常用 faucet，但『自来水』固定说 tap water。",
+        "mnemonic": "tap 是龙头：拧开龙头就来的水就是自来水；记住美式标准分写 tap water，画面就对了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Tapwater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最日常的生活词，租房、旅行、餐饮场景天天用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "词本身美英通用；差别在拼写与龙头叫法——美式标准分写 tap water，龙头多叫 faucet。",
+          "evidence": [
+            "美国租房广告中的 tap water included 一类生活描述",
+            "美式词典词条为分写的 tap water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtæp ˌwɔ tɚ",
+          "fastIpa": "ˈtæpˌwɔtɚ",
+          "notes": "tap 的 æ 是大口音，嘴巴张开读『泰普』的开头感；重音在第一音节。"
+        },
+        "usageNotes": "⚠️ 海报连写 tapwater，美式标准拼写是分写 tap water，本卡词头按海报原样保留，例句用标准分写。海报 IPA 中 æ 形似 ee，本卡重标 ˈtæpˌwɔtɚ。美国人说水龙头多用 faucet，但『自来水』固定说 tap water。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "soda water",
+      "chinese": "苏打水",
+      "ipa": "ˈsoʊdə ˌwɔtɚ",
+      "image": "vocab/types-of-water/09.webp",
+      "analysis": {
+        "sense": "Carbonated water with a little added sodium bicarbonate or salts; a fizzy mixer for drinks.",
+        "definition": "Effervescent water made by charging water with carbon dioxide, traditionally with sodium bicarbonate; drunk on its own and used as a cocktail mixer. In the US the common shelf name is club soda.",
+        "examples": [
+          "He ordered a soda water with lime.",
+          "Top the juice with soda water for some fizz."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "soda",
+            "pos": "noun",
+            "chinese": "苏打；汽水"
+          },
+          {
+            "word": "club soda",
+            "pos": "noun",
+            "chinese": "苏打水（美式货架常用名）"
+          }
+        ],
+        "synonyms": [
+          "club soda",
+          "carbonated water",
+          "seltzer"
+        ],
+        "antonyms": [
+          "still water"
+        ],
+        "confusables": [
+          "soda pop"
+        ],
+        "history": "soda 指碳酸钠，源自中世纪拉丁语 soda；18 世纪末人工充气水以 soda water 之名流行，成为酒吧调酒的基础气泡水，美国货架上后来多称 club soda。",
+        "mnemonic": "soda water 是加了 soda（苏打）又充了气的水：有泡、带一点咸味，调酒师的最爱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Soda Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "餐饮与酒吧口语词；超市语境里美国人更认 club soda 这个名字。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国市场的独特之处是同类产品多标 club soda，soda water 多见于菜单与老派说法。",
+          "evidence": [
+            "美国酒吧菜单上的 soda water",
+            "超市货架的 club soda 与 soda water 指同一类水"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsoʊ də ˌwɔ tɚ",
+          "fastIpa": "ˈsoʊdə ˌwɔtɚ",
+          "notes": "soda 的 so 读 /soʊ/ 双元音；两词重音都在各自首音节，连读别吞掉 water 的 t。"
+        },
+        "usageNotes": "在美国，soda 单独一个词在口语里常指汽水（软饮料），点单要说全 soda water；买瓶装苏打水时认准 club soda 标签。soda pop 是老式说法，指软饮料，别混。细究起来三者不同：club soda 含添加的矿物质（钠盐等），seltzer 只是加了二氧化碳的水，soda water 是泛称，调酒时别完全等同。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "mineral water",
+      "chinese": "矿泉水",
+      "ipa": "ˈmɪnərəl ˌwɔtɚ",
+      "image": "vocab/types-of-water/10.webp",
+      "analysis": {
+        "sense": "Water from underground sources that naturally contains minerals like calcium and magnesium.",
+        "definition": "Naturally mineral-rich water sourced from a protected underground spring or well and bottled at the source; sold still or sparkling in US stores.",
+        "examples": [
+          "She prefers mineral water for its taste.",
+          "A bottle of mineral water costs two dollars here."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "mineral",
+            "pos": "noun",
+            "chinese": "矿物质；矿物"
+          },
+          {
+            "word": "spring",
+            "pos": "noun",
+            "chinese": "泉；泉水"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "tonic water"
+        ],
+        "history": "mineral 源自中世纪拉丁语 mineralis（矿物的）；欧洲温泉疗养传统让 mineral water 成为『含矿物质的天然水』专名，美国 FDA 对其矿物质含量设有明确标准。",
+        "mnemonic": "mineral（矿物质）+ water：在地下穿过岩层、带上一身矿物质的水，就是矿泉水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Mineral Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "超市与餐饮日常词，标签法规语境里是严格定义的品类名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 FDA 规定 mineral water 的总溶解固体不低于 250 ppm，且矿物质须天然来自地层。",
+          "evidence": [
+            "美国 FDA 瓶装水分类中的 mineral water",
+            "超市品牌如 San Pellegrino 标注 mineral water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɪ nə rəl ˌwɔ tɚ",
+          "fastIpa": "ˈmɪnərəl ˌwɔtɚ",
+          "notes": "mineral 三音节，重音在第一音节；中间的 e 弱化成 /ə/，别逐字读满。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [ˈmɪnəral] 音节失真，本卡重标 ˈmɪnərəl。mineral water 与 spring water 在美国标签法规里是不同品类：前者强调矿物质天然达标，后者只强调水源是泉。tonic water 是加奎宁的苦味汽水，不是矿泉水。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "sparkling water",
+      "chinese": "气泡水",
+      "ipa": "ˈspɑrklɪŋ ˌwɔtɚ",
+      "image": "vocab/types-of-water/11.webp",
+      "analysis": {
+        "sense": "Water infused with carbon dioxide bubbles; fizzy water sold plain or flavored.",
+        "definition": "Carbonated water with visible bubbles and a crisp bite; the standard American term for unsweetened fizzy water, sold plain or flavored by many brands.",
+        "examples": [
+          "Would you like still or sparkling water?",
+          "Sparkling water with lemon is my go-to drink."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sparkle",
+            "pos": "verb",
+            "chinese": "闪烁；冒泡"
+          },
+          {
+            "word": "sparkling",
+            "pos": "adjective",
+            "chinese": "起泡的；闪烁的"
+          }
+        ],
+        "synonyms": [
+          "seltzer",
+          "carbonated water",
+          "club soda"
+        ],
+        "antonyms": [
+          "still water",
+          "flat water"
+        ],
+        "confusables": [
+          "sparkling wine"
+        ],
+        "history": "sparkling 是 sparkle（火花、闪烁）的分词，水中气泡上升如火花闪烁，故名；19 世纪起成为碳酸水的通用名，在美国餐饮语境里与 still water（无气水）成对出现。",
+        "mnemonic": "气泡在水里像小火花（spark）一样闪：sparkling water 就是气泡水，点餐时与 still（无气）相对，最好记。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Sparkling Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国餐厅与超市的高频词，服务员问 still or sparkling 是标准开场。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国市场近十年因风味气泡水品牌走红而使用量大增。",
+          "evidence": [
+            "美国餐厅固定问法 Still or sparkling?",
+            "LaCroix 等品牌的 flavored sparkling water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspɑr klɪŋ ˌwɔ tɚ",
+          "fastIpa": "ˈspɑrklɪŋ ˌwɔtɚ",
+          "notes": "sparkling 的 ar 美式带 r 音读 /ɑr/；重音在第一音节，-kling 收尾轻快。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [ˈspo:rklɪŋ] 把 ɑr 写成 o:r，本卡按美式 ˈspɑrklɪŋ 重标（含 r 音）。注意 sparkling wine 是起泡酒，只差一个词、完全是另一回事。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "spring water",
+      "chinese": "泉水",
+      "ipa": "ˈsprɪŋ ˌwɔtɚ",
+      "image": "vocab/types-of-water/12.webp",
+      "analysis": {
+        "sense": "Water that flows naturally from an underground spring, often bottled for drinking.",
+        "definition": "Water sourced from an underground formation that flows naturally to the surface; bottled spring water is a major category in US stores.",
+        "examples": [
+          "The spring water tastes clean and cold.",
+          "They bottle spring water from the mountains."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "spring",
+            "pos": "noun",
+            "chinese": "泉；春天；弹簧"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "spring 源自古英语 springan（涌出、跳跃），泉的本义即『从地下涌出之水』；spring water 在美国是瓶装水法定品类之一，水源必须为天然涌出的泉。",
+        "mnemonic": "spring 有『涌出』的本义：自己从地下涌出来的水，就是泉水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Spring Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与标签语境通用，瓶装水货架上的标准品类名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 FDA 对 spring water 的水源有明确定义，品牌如 Poland Spring 即以此品类命名。",
+          "evidence": [
+            "美国品牌 Poland Spring 的 spring water 标签",
+            "FDA 瓶装水分类中的 spring water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsprɪŋ ˌwɔ tɚ",
+          "fastIpa": "ˈsprɪŋ ˌwɔtɚ",
+          "notes": "spring 的 spr- 三辅音连珠，起音要快；ŋ 是后鼻音，别读成 n 加 g。"
+        },
+        "usageNotes": "spring 还有『春天、弹簧』义，靠语境区分。spring water 强调水源是泉，mineral water 强调矿物质含量，两者在美国标签法规里是不同品类，别互换。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "purified water",
+      "chinese": "纯净水",
+      "ipa": "ˈpjʊrəˌfaɪd ˌwɔtɚ",
+      "image": "vocab/types-of-water/13.webp",
+      "analysis": {
+        "sense": "Water cleaned by filtration, distillation or reverse osmosis to remove chemicals and contaminants.",
+        "definition": "Water purified through processes such as reverse osmosis or distillation to meet purity standards; the most common type of bottled water sold in the US.",
+        "examples": [
+          "The lab uses purified water for experiments.",
+          "Most store-brand bottled water is purified water."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "purify",
+            "pos": "verb",
+            "chinese": "净化"
+          },
+          {
+            "word": "pure",
+            "pos": "adjective",
+            "chinese": "纯净的"
+          },
+          {
+            "word": "purification",
+            "pos": "noun",
+            "chinese": "净化"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "purify 源自拉丁语 purificare（使纯净：purus 纯 + facere 做）；purified water 随反渗透技术普及，成为美国瓶装水标签上最常见的品类名。",
+        "mnemonic": "purified 是『被做纯』过的水：过滤、蒸馏、反渗透轮番处理过的水，就是纯净水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Purified Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "超市标签与实验室语境的标准词，日常买水时天天见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国两大瓶装水品牌 Dasani 与 Aquafina 卖的都是 purified water。",
+          "evidence": [
+            "Dasani 与 Aquafina 标签上的 purified water",
+            "美国药房出售的 purified water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpjʊ rə ˌfaɪd ˌwɔ tɚ",
+          "fastIpa": "ˈpjʊrəˌfaɪd ˌwɔtɚ",
+          "notes": "purified 三音节，主重音在第一音节，-fied 带次重音，water 次重音收尾；pjʊ 起音是『pyoo』一滑而过。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [ˈpjore fard] 失真严重（元音与音节均乱），本卡按美式 ˈpjʊrəˌfaɪd 重标。purified water 是工艺总称，distilled water 只是其中一种工艺（蒸馏）的产物，别混为一谈。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "well water",
+      "chinese": "井水",
+      "ipa": "ˈwɛl ˌwɔtɚ",
+      "image": "vocab/types-of-water/14.webp",
+      "analysis": {
+        "sense": "Water drawn from a well dug or drilled into the ground, common in rural homes not on city supply.",
+        "definition": "Groundwater pumped from a private or public well; many rural American homes rely on well water and are responsible for testing it themselves.",
+        "examples": [
+          "Their house runs on well water.",
+          "Well water should be tested once a year."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "well",
+            "pos": "noun",
+            "chinese": "井；水井"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "city water",
+          "municipal water"
+        ],
+        "confusables": [],
+        "history": "well（井）源自古英语 wella（泉、溪流），本义即涌水之处；well water 是美国乡村住宅的固定说法，与 city water（市政供水）相对而存在。",
+        "mnemonic": "well 是井：从井里抽上来的水就是 well water，美国乡间房子十有八九喝它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Well Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国乡村生活与房产语境的高频词，城市日常较少听到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；在美国语境里尤其常见——约千万户美国家庭靠私人水井供水，well water 是房产描述的固定项。",
+          "evidence": [
+            "美国房源描述中的 on well water / city water 对比",
+            "美国疾控中心对 well water 检测的建议"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɛl ˌwɔ tɚ",
+          "fastIpa": "ˈwɛl ˌwɔtɚ",
+          "notes": "well 的 e 是短元音 /ɛ/，别读成 /iː/；两词各自重音在首音节，连读平稳。"
+        },
+        "usageNotes": "美国买房看房时 private well（私人水井）与 well water 是高频信息点；井水未经市政消毒，房主需自行定期检测，这与 city water 的最大区别就在这里。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "distilled water",
+      "chinese": "蒸馏水",
+      "ipa": "dɪˈstɪld ˌwɔtɚ",
+      "image": "vocab/types-of-water/15.webp",
+      "analysis": {
+        "sense": "Water purified by boiling it into steam and condensing it back, leaving minerals and impurities behind.",
+        "definition": "Water made by distillation — boiled to vapor and condensed — so it contains almost no minerals; used in labs, irons, humidifiers and CPAP machines in the US.",
+        "examples": [
+          "Use distilled water in the humidifier.",
+          "The iron works better with distilled water."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "distill",
+            "pos": "verb",
+            "chinese": "蒸馏"
+          },
+          {
+            "word": "distillation",
+            "pos": "noun",
+            "chinese": "蒸馏（过程）"
+          }
+        ],
+        "synonyms": [
+          "purified water"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "deionized water"
+        ],
+        "history": "distill 源自拉丁语 destillare（滴下：de- 向下 + stilla 水滴）；蒸馏本是炼金术与酿酒技术，后被用于制取几乎不含矿物质的实验与医用水。",
+        "mnemonic": "distill 是『一滴一滴滴下来』：水蒸气冷凝成滴、收集起来，就是蒸馏水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Distilled Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "药房、实验室与家电说明语境的标准词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房与超市常年出售 gallon 装 distilled water，供呼吸机与加湿器使用。",
+          "evidence": [
+            "美国超市货架的 distilled water 大桶装",
+            "CPAP 呼吸机说明书要求使用 distilled water"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪ ˈstɪld ˌwɔ tɚ",
+          "fastIpa": "dɪˈstɪld ˌwɔtɚ",
+          "notes": "distilled 重音在第二音节；首音节弱读 /dɪ/，别在前面加 r 或拖长。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [drˈstɪld] 多出一个 r 且丢了首音节，美式标准 dɪˈstɪld。蒸馏水几乎不含矿物质，美国人买它多为加湿器、呼吸机和熨斗防垢；deionized water（去离子水）是实验室另一种纯水，工艺不同。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "river water",
+      "chinese": "河水",
+      "ipa": "ˈrɪvɚ ˌwɔtɚ",
+      "image": "vocab/types-of-water/16.webp",
+      "analysis": {
+        "sense": "Water flowing in a river; fresh surface water used for irrigation, industry and, after treatment, drinking.",
+        "definition": "The water of a river; as a category it contrasts with groundwater and lake water among fresh surface waters.",
+        "examples": [
+          "River water is treated before it reaches homes.",
+          "Kids were warned not to drink river water on the hike."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "river",
+            "pos": "noun",
+            "chinese": "河流"
+          },
+          {
+            "word": "stream",
+            "pos": "noun",
+            "chinese": "溪流；小河"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "river 源自拉丁语 ripa（河岸），经古法语 riviere 进入英语，本义与河岸相连；river water 是水资源管理里的基础分类词，与 groundwater（地下水）相对。",
+        "mnemonic": "river 是河：河里流着的水就是 river water；注意 river 以卷舌的 r 开头，别读成 n 开头。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'River Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "水资源、环保与户外语境的通用分类词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国许多城市的自来水源正是 river water，如取自河流的取水口。",
+          "evidence": [
+            "美国市政供水介绍中的 river water source",
+            "环保报道中的 river water quality"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɪ vɚ ˌwɔ tɚ",
+          "fastIpa": "ˈrɪvɚ ˌwɔtɚ",
+          "notes": "river 两音节，重音在第一音节，词尾 -er 读儿化 /ɚ/；首字母 r 要卷舌。"
+        },
+        "usageNotes": "⚠️ 海报 IPA 把 river 的首字母标成 n 形（[ˈnvər]），river 实际以 r 开头、美式读 ˈrɪvɚ，本卡已订正。river water 多作集合概念；具体说某条河的水，也常直接说 the water in the river。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "pond water",
+      "chinese": "池塘水",
+      "ipa": "ˈpɑnd ˌwɔtɚ",
+      "image": "vocab/types-of-water/17.webp",
+      "analysis": {
+        "sense": "The still water of a pond, often green with algae and home to frogs and fish.",
+        "definition": "Water in a small, shallow body of standing water; pond water suggests stagnant, untreated natural water and is not for drinking.",
+        "examples": [
+          "Pond water turned green in the summer heat.",
+          "Don't let the dog drink pond water."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "pond",
+            "pos": "noun",
+            "chinese": "池塘"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "pound"
+        ],
+        "history": "pond 源自古英语 pund（围起的水塘，与 pound『围栏』同源）；pond water 在美国口语里常带『静止、不流动』的联想，园艺与宠物语境里高频出现。",
+        "mnemonic": "pond 是围起来的小水塘：塘里静止的水就是 pond water；听音别和 pound（磅）混了，那是它的同源亲戚。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Pond Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "园艺、宠物与户外话题里的日常词，常带『别喝』的提醒语境。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国宠物护理与露营指南里普遍提醒不要让宠物喝 pond water。",
+          "evidence": [
+            "美国宠物护理文章中的 pond water 提醒",
+            "园艺语境的 pond water for plants"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɑnd ˌwɔ tɚ",
+          "fastIpa": "ˈpɑnd ˌwɔtɚ",
+          "notes": "pond 的元音是 /ɑ/，别读成 /oʊ/；与 pound 的区别在元音：pond 是 /ɑ/，pound 是双元音 /aʊ/。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [pond] 把 /ɑ/ 写成字母 o，本卡按美式 ˈpɑnd 重标。pond water 常含藻类与微生物，美国宠物与露营建议里普遍提醒不要饮用。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "lake water",
+      "chinese": "湖水",
+      "ipa": "ˈleɪk ˌwɔtɚ",
+      "image": "vocab/types-of-water/18.webp",
+      "analysis": {
+        "sense": "The water of a lake; a major source of drinking water for cities on large lakes.",
+        "definition": "Water from a lake, one of the main fresh surface-water sources; several US cities draw their tap water from lake water after treatment.",
+        "examples": [
+          "Chicago gets its drinking water from Lake Michigan.",
+          "Lake water levels dropped during the drought."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "lake",
+            "pos": "noun",
+            "chinese": "湖；湖泊"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lack"
+        ],
+        "history": "lake 源自古英语 lacu（湖、池），与拉丁语 lacus 同源；美国五大湖沿岸城市如芝加哥、密尔沃基的自来水，正是以 lake water 为水源。",
+        "mnemonic": "lake 是湖：湖里的水就是 lake water；想想芝加哥人杯中的自来水，源头就是密歇根湖的 lake water。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of water showing the English word 'Lake Water' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "水资源与地方新闻语境的通用分类词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国语境里 lake water 常与五大湖城市供水绑定出现。",
+          "evidence": [
+            "芝加哥市政供水介绍中的 Lake Michigan 水源",
+            "美国干旱报道中的 lake water levels"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈleɪk ˌwɔ tɚ",
+          "fastIpa": "ˈleɪk ˌwɔtɚ",
+          "notes": "lake 的 a 读双元音 /eɪ/，别读成单个 /e/；与 lack（缺乏）只差尾音 k 前的元音长短感，听辨靠语境。"
+        },
+        "usageNotes": "lake water 与 river water、groundwater 并列，是美国水资源报道里的基础分类词；具体指某湖的水时，也可直接说 the water from Lake Michigan。"
+      }
+    }
+  ]
+}

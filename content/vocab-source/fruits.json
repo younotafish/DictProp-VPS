@@ -1,0 +1,974 @@
+{
+  "id": "fruits",
+  "accent": "amber",
+  "theme": "各种水果",
+  "themeEn": "Fruits",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6acedc10000000001500df4e?type=video&xsec_token=ABXEh1uWIQu1FtueVzbsz0LN6nOq2iuYgh0fuft1nYtyc=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种水果的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "mulberry",
+      "chinese": "桑葚",
+      "ipa": "ˈmʌlˌbɛri",
+      "image": "vocab/fruits/01.webp",
+      "analysis": {
+        "sense": "A dark purple-black berry that grows on the mulberry tree; sweet and juicy, it stains fingers and clothes easily.",
+        "definition": "The sweet, dark fruit of the mulberry tree, eaten fresh or dried; the tree's leaves are also the food of silkworms.",
+        "examples": [
+          "Mulberries stain your hands purple if you pick them ripe.",
+          "We spread a sheet under the tree and shook down the mulberries."
+        ],
+        "forms": [
+          "mulberries"
+        ],
+        "wordFamily": [
+          {
+            "word": "mulberry",
+            "pos": "adjective",
+            "chinese": "深紫红色的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "blackberry",
+          "raspberry"
+        ],
+        "history": "源自古英语 mōrberie，与拉丁语 morum（桑葚）相关，词尾的 -berry 是后加的「浆果」成分；桑叶是蚕的食料，桑葚与丝绸之路也因此结缘。",
+        "mnemonic": "mulberry = mull（琢磨）+ berry（浆果）：站在桑树下琢磨半天，摘下一颗紫黑的浆果，就是桑葚。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Mulberry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与超市语境通用；美国农贸市场和果酱、派的语境里常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国南部和加州的后院果树语境里 mulberry 很常见。",
+          "evidence": [
+            "美国农贸市场里常卖 fresh mulberries",
+            "Mulberry pie 是美国南方常见的家常甜点"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmʌl ˌbɛ ri",
+          "fastIpa": "ˈmʌlˌbɛri",
+          "notes": "重音在第一音节，第二音节带次重音；berry 部分读 /bɛri/，别读成 /beri/ 的平铺音。"
+        },
+        "usageNotes": "桑葚易碎易染色，英语里常搭配 stain（染污）说；注意与 blackberry（黑莓，灌木结的聚合果）区分，两者不是同一种果。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "peach",
+      "chinese": "桃子",
+      "ipa": "pitʃ",
+      "image": "vocab/fruits/02.webp",
+      "analysis": {
+        "sense": "A soft, juicy round fruit with fuzzy skin and a large hard pit in the center; also a light pink-orange color.",
+        "definition": "A sweet stone fruit with soft fuzzy skin, grown widely in warm US states like Georgia and California.",
+        "examples": [
+          "Georgia is famous for its peaches in the summer.",
+          "She bit into a ripe peach and the juice ran down her chin."
+        ],
+        "forms": [
+          "peaches"
+        ],
+        "wordFamily": [
+          {
+            "word": "peachy",
+            "pos": "adjective",
+            "chinese": "极好的；桃红色的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "beach",
+          "pitch"
+        ],
+        "history": "源自拉丁语 persicum malum（波斯苹果），经古法语 pesche 进入英语；桃子其实原产中国，只是经波斯传入欧洲，名字便记成了中转站。",
+        "mnemonic": "peach 和 beach 只差一个辅音：去 beach（海滩）的路上吃个 peach（桃子），夏天就齐了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Peach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；形容词 peachy 在口语里表示『极好的』，是美国口语的活泼说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；佐治亚州的官方昵称就是 Peach State，peach 在美国文化里出镜率极高。",
+          "evidence": [
+            "美国人夸事顺利常说 Everything's peachy",
+            "佐治亚州车牌上印着 Peach State"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pitʃ",
+          "fastIpa": "pitʃ",
+          "notes": "只有一个音节；开头 p 送气，结尾 /tʃ/ 收干净，别拖成长元音加尾音。"
+        },
+        "usageNotes": "peach 是核果，中间的大核叫 pit；夸人讨人喜欢可以说 She's a peach。注意 peachy 的口语义『极好的』与水果本义无关。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "watermelon",
+      "chinese": "西瓜",
+      "ipa": "ˈwɔtɚˌmɛlən",
+      "image": "vocab/fruits/03.webp",
+      "analysis": {
+        "sense": "A very large, round or oval fruit with a hard green rind, sweet red juicy flesh, and black seeds.",
+        "definition": "A big melon with green skin and sweet, watery red flesh, eaten cold in slices, especially at summer picnics and cookouts.",
+        "examples": [
+          "Nothing beats cold watermelon on a hot July afternoon.",
+          "We bought a seedless watermelon for the picnic."
+        ],
+        "forms": [
+          "watermelons"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cantaloupe",
+          "honeydew"
+        ],
+        "history": "复合词 water + melon：melon 源自希腊语 mēlopepōn（瓜类）；西瓜果肉含水量超过九成，water 这个前缀是名副其实的写实命名。",
+        "mnemonic": "watermelon 里全是 water：一刀切开水汪汪的瓜，就是西瓜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Watermelon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词，美国夏季野餐、烧烤聚会的标志性水果。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；在美国夏季语境里 watermelon 是国民级水果，seedless watermelon（无籽西瓜）是超市常客。",
+          "evidence": [
+            "美国超市夏季主推 seedless watermelon",
+            "国庆野餐桌上必有 watermelon slices"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɔ tɚ ˌmɛ lən",
+          "fastIpa": "ˈwɔtɚˌmɛlən",
+          "notes": "主重音在第一音节；第二音节是儿化弱读 /tɚ/，用 ɚ 不用 ɝ，因为它不重读。"
+        },
+        "usageNotes": "⚠️ 海报标音把末音节写成近似 [melon] 的读法且丢了儿化，本卡按标准美式 ˈwɔtɚˌmɛlən 重标。无籽西瓜说 seedless watermelon；瓜皮是 rind，瓜瓤是 flesh。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "persimmon",
+      "chinese": "柿子",
+      "ipa": "pɚˈsɪmən",
+      "image": "vocab/fruits/04.webp",
+      "analysis": {
+        "sense": "A sweet orange fruit that is soft and jelly-like when fully ripe but sharply astringent when unripe.",
+        "definition": "An orange autumn fruit, eaten very soft and ripe in the US; unripe ones taste chalky and puckery from tannins.",
+        "examples": [
+          "Persimmons are in season in the fall, right around Thanksgiving.",
+          "Wait until the persimmon is completely soft before you eat it."
+        ],
+        "forms": [
+          "persimmons"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "permission",
+          "cinnamon"
+        ],
+        "history": "源自美洲原住民波瓦坦语 pasimenan（干果），17 世纪随弗吉尼亚殖民进入英语，是少数源自北美原住民语言的水果名。",
+        "mnemonic": "persimmon 开头 per- 弱读成 /pɚ/：轻轻带过 per，重重落在 -simmon 上，就是柿子。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Persimmon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用，美国秋季农贸市场常见；美式柿子品种 Fuyu 和 Hachiya 在超市都有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，但柿子在美国饮食里远比在英国常见，美国秋季食谱里 persimmon pudding 是传统甜点。",
+          "evidence": [
+            "美国感恩节食谱里有 persimmon pudding",
+            "加州农贸市场秋季卖 Fuyu persimmons"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pɚ ˈsɪ mən",
+          "fastIpa": "pɚˈsɪmən",
+          "notes": "重音在第二音节；首音节是儿化弱读 /pɚ/，用 ɚ 不用 ɝ，别读成清晰的『佩尔』。"
+        },
+        "usageNotes": "⚠️ 海报标音 [perˈsmen] 把两个元音都写错，本卡按标准美式 pɚˈsɪmən 重标。没熟透的柿子发涩，英语说 astringent；能直接脆吃的品种是 Fuyu。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "strawberry",
+      "chinese": "草莓",
+      "ipa": "ˈstrɔˌbɛri",
+      "image": "vocab/fruits/05.webp",
+      "analysis": {
+        "sense": "A soft red heart-shaped fruit with tiny seeds on its surface, sweet with a little tartness, eaten fresh or in desserts.",
+        "definition": "A bright red, juicy berry with seeds on the outside, picked fresh in spring and summer across the US.",
+        "examples": [
+          "We went strawberry picking at a farm outside town.",
+          "She topped the pancakes with fresh strawberries and cream."
+        ],
+        "forms": [
+          "strawberries"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "raspberry",
+          "blueberry"
+        ],
+        "history": "源自古英语 strēawberige；straw 一说指它匍匐铺开的茎，一说指果面如碎屑般的籽粒，确切来源至今仍有争议。",
+        "mnemonic": "strawberry = straw（吸管/稻草）+ berry：想象用吸管喝草莓汁，先记住 straw，再接 berry。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Strawberry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；美国春季的 strawberry picking（摘草莓）是常见家庭活动。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；加州是美国草莓主产区，超市里 strawberries 常年有售。",
+          "evidence": [
+            "美国超市里 Driscoll's strawberries 随处可见",
+            "春季农场活动 strawberry picking 很受欢迎"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈstrɔ ˌbɛ ri",
+          "fastIpa": "ˈstrɔˌbɛri",
+          "notes": "重音在第一音节；straw 读 /strɔ/，别按字母读成 /stra/；berry 部分带次重音。"
+        },
+        "usageNotes": "⚠️ 海报标音把 straw 写成 [stra:]，本卡按美式 ˈstrɔˌbɛri 重标。草莓的『莓类』伙伴还有 raspberry（树莓）和 blueberry（蓝莓），拼写都以 -berry 结尾。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "fig",
+      "chinese": "无花果",
+      "ipa": "fɪɡ",
+      "image": "vocab/fruits/06.webp",
+      "analysis": {
+        "sense": "A soft, sweet fruit with thin skin and many tiny seeds inside, eaten fresh or dried; grows on the fig tree.",
+        "definition": "A pear-shaped fruit with sweet, soft flesh and crunchy tiny seeds, sold fresh in late summer or dried year-round in the US.",
+        "examples": [
+          "Fresh figs are only in stores for a few weeks each summer.",
+          "He snacks on dried figs and walnuts in the afternoon."
+        ],
+        "forms": [
+          "figs"
+        ],
+        "wordFamily": [
+          {
+            "word": "fig leaf",
+            "pos": "noun",
+            "chinese": "无花果叶；遮羞物"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "pig",
+          "fog"
+        ],
+        "history": "源自拉丁语 ficus，经古法语 figue 进入英语；ficus 至今仍是无花果属的植物学名，室内植物里常见的琴叶榕也是这一属。",
+        "mnemonic": "fig 只有三个字母：f-i-g，短促一读，就像一口咬下小小的无花果。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Fig' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用；鲜无花果在美国属于季节性水果，干无花果全年有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国常见的鲜食品种有 Mission figs 和 Brown Turkey figs。",
+          "evidence": [
+            "美国超市里 Mission figs 是常见品种",
+            "Fig Newtons 是美国经典无花果夹心饼干"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fɪɡ",
+          "fastIpa": "fɪɡ",
+          "notes": "单音节短词；元音是短促的 /ɪ/，结尾 g 读 /ɡ/，别读成 /k/。"
+        },
+        "usageNotes": "⚠️ 海报标音用普通字母 [fig] 代替音标，本卡按标准美式 fɪɡ 重标。成语 fig leaf（遮羞布）源自《圣经》里亚当夏娃用无花果叶遮身的故事。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "pineapple",
+      "chinese": "菠萝",
+      "ipa": "ˈpaɪnˌæpəl",
+      "image": "vocab/fruits/07.webp",
+      "analysis": {
+        "sense": "A large tropical fruit with rough spiky skin, sweet yellow flesh, and a crown of stiff green leaves.",
+        "definition": "A tropical fruit with tough, diamond-patterned skin and sweet-tart yellow flesh, sold whole or in rings and chunks.",
+        "examples": [
+          "Fresh pineapple is much sweeter than the canned kind.",
+          "They grilled pineapple slices next to the burgers."
+        ],
+        "forms": [
+          "pineapples"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "apple",
+          "pine cone"
+        ],
+        "history": "由 pine（松果）加 apple（旧义泛指果实）构成：因外形酷似松果而得名；pineapple 最初在英语里指松果本身，17 世纪后才转指菠萝。",
+        "mnemonic": "pineapple 长得像 pine cone（松果）、吃起来是 apple（果子）：外形加果味，名字就记住了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Pineapple' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；夏威夷是美国菠萝的标志性产地，pineapple 也是待客热情的传统象征。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市里 fresh pineapple 和 pineapple juice 都是常备品。",
+          "evidence": [
+            "夏威夷 Dole 种植园是美国菠萝的标志",
+            "美式披萨争议词条 Hawaiian pizza 里就有 pineapple"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpaɪn ˌæ pəl",
+          "fastIpa": "ˈpaɪnˌæpəl",
+          "notes": "重音在第一音节；pine 读 /paɪn/，apple 部分弱化成 /æpəl/，别逐字读成『派恩苹果』。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ˈperneepel] 严重失真，本卡按标准美式 ˈpaɪnˌæpəl 重标。菠萝切好的圆片叫 pineapple rings，罐头菠萝是 canned pineapple。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "pitaya",
+      "chinese": "火龙果",
+      "ipa": "pɪˈtaɪə",
+      "image": "vocab/fruits/08.webp",
+      "analysis": {
+        "sense": "A bright pink or yellow tropical fruit from a cactus, with white or magenta flesh speckled with tiny black seeds; also called dragon fruit.",
+        "definition": "The fruit of a climbing cactus, with vivid pink skin and mild, kiwi-like flesh; in US stores it is usually labeled dragon fruit.",
+        "examples": [
+          "Pitaya bowls are blended thick and topped with granola at juice bars.",
+          "The pitaya's pink skin makes it the prettiest fruit on the shelf."
+        ],
+        "forms": [
+          "pitayas"
+        ],
+        "wordFamily": [],
+        "synonyms": [
+          "dragon fruit"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "papaya"
+        ],
+        "history": "源自西班牙语 pitaya，其源头可能是加勒比泰诺语对这类仙人掌果实的称呼，经西班牙殖民传播后进入英语。",
+        "mnemonic": "pitaya 的重音在中间：pi-TA-ya，像一节节往上爬的仙人掌茎，重音也往上走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Pitaya' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "在美国日常语境里不如 dragon fruit 常用，多见于果汁店、健康食品和进口水果区；认识这个词有助于看懂高端超市标签。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英超市都有售，但美国零售标签以 dragon fruit 为主，pitaya 更多出现在果汁吧菜单（如 pitaya bowl）上。",
+          "evidence": [
+            "美国果汁吧菜单上的 pitaya bowl 就是火龙果碗",
+            "Whole Foods 的进口水果区两种标签都出现过"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pɪ ˈtaɪ ə",
+          "fastIpa": "pɪˈtaɪə",
+          "notes": "重音在第二音节；-taya 读 /taɪə/ 两段滑音，别读成 /tara/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [pɪˈtara] 把末段读错，本卡按标准美式 pɪˈtaɪə 重标。在美国买火龙果，认 dragon fruit 这个标签最稳；pitaya 与 papaya 拼写相近，别看错。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "mango",
+      "chinese": "芒果",
+      "ipa": "ˈmæŋɡoʊ",
+      "image": "vocab/fruits/09.webp",
+      "analysis": {
+        "sense": "A tropical stone fruit with smooth skin that turns yellow-orange when ripe, and sweet, juicy orange flesh.",
+        "definition": "A sweet tropical fruit with a large flat pit, eaten fresh, dried, or blended into smoothies; Florida and Hawaii grow them in the US.",
+        "examples": [
+          "The mango was so ripe it almost fell apart when I cut it.",
+          "Mango sticky rice is her favorite Thai dessert."
+        ],
+        "forms": [
+          "mangoes",
+          "mangos"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "tango",
+          "manga"
+        ],
+        "history": "源自葡萄牙语 manga，其源头是马来语 mangga，再往前可追溯到泰米尔语 māṅkāy；名字一路记录了芒果从南亚经海上贸易西传的路线。",
+        "mnemonic": "mango 里有 go：剥好芒果 go（一口）下去，甜汁四溢——记住 man-go 的节奏。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Mango' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；美国超市常年有进口芒果，佛罗里达夏季还有本地产季。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国常见的 Ataulfo 和 Kent 等品种在超市标签上直接标注。",
+          "evidence": [
+            "美国超市里 Ataulfo mango 是常见品种",
+            "佛罗里达每年夏天有 mango season"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmæŋ ɡoʊ",
+          "fastIpa": "ˈmæŋɡoʊ",
+          "notes": "重音在第一音节；中间是 /ŋɡ/ 连读，go 读双元音 /ɡoʊ/，别读成单个 /u/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ˈmæangoo] 把 /ŋɡ/ 和结尾双元音都写错，本卡按标准美式 ˈmæŋɡoʊ 重标。复数是 mangoes；芒果干是 dried mango。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "durian",
+      "chinese": "榴莲",
+      "ipa": "ˈdʊriən",
+      "image": "vocab/fruits/10.webp",
+      "analysis": {
+        "sense": "A large tropical fruit with a hard, spiky shell and soft, creamy flesh famous for its very strong smell.",
+        "definition": "A spiky, football-sized fruit from Southeast Asia with custard-like flesh and a smell so strong it is banned on many trains and hotels.",
+        "examples": [
+          "You can smell the durian before you even see the stall.",
+          "Durian is an acquired taste — people love it or can't stand it."
+        ],
+        "forms": [
+          "durians"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "during",
+          "dorian"
+        ],
+        "history": "源自马来语 durian，词根 duri 是「刺」的意思；果壳满布尖刺，名字直接写出了它最显眼的特征。",
+        "mnemonic": "durian 的 duri 是『刺』：满身是刺的水果之王，闻着冲、吃着香，就是榴莲。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Durian' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "在美国属于亚洲超市和东南亚餐馆语境的词，日常主流超市较少见；但美国食客对它的话题度很高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用词，来源是东南亚；在美国主要通过亚洲超市（冷冻或整颗）进入日常购买语境。",
+          "evidence": [
+            "美国亚洲超市冷冻区常有 durian",
+            "不少酒店和地铁明文禁止携带 durian"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʊ ri ən",
+          "fastIpa": "ˈdʊriən",
+          "notes": "重音在第一音节；dur 读 /dʊr/ 带 r 音，别按字母逐个读成 du-ri-an 三个满音节。"
+        },
+        "usageNotes": "⚠️ 海报标音只是把字母原样抄进括号，本卡按标准美式 ˈdʊriən 重标。形容榴莲的气味常用 pungent（刺鼻的）；an acquired taste 表示『需要慢慢习惯的口味』。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "kiwi",
+      "chinese": "猕猴桃",
+      "ipa": "ˈkiwi",
+      "image": "vocab/fruits/11.webp",
+      "analysis": {
+        "sense": "A small oval fruit with fuzzy brown skin and bright green flesh with tiny black seeds; short for kiwifruit.",
+        "definition": "A fuzzy brown-skinned fruit with green, sweet-tart flesh, eaten halved with a spoon or peeled and sliced.",
+        "examples": [
+          "Cut the kiwi in half and scoop it out with a spoon.",
+          "Kiwi adds a tart kick to fruit salad."
+        ],
+        "forms": [
+          "kiwis"
+        ],
+        "wordFamily": [
+          {
+            "word": "kiwifruit",
+            "pos": "noun",
+            "chinese": "猕猴桃（完整名称）"
+          }
+        ],
+        "synonyms": [
+          "kiwifruit"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "wiki"
+        ],
+        "history": "词源是毛利语 kiwi，本指新西兰的几维鸟；这种原产中国的水果 20 世纪在新西兰商业化种植后，以 kiwi fruit 之名行销全球，名字便固定下来。",
+        "mnemonic": "kiwi 读起来像『kee-wee』连叫两声，正像几维鸟的叫声；果子和鸟同名，记一个等于记两个。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Kiwi' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；在美国超市语境里单说 kiwi 默认就是猕猴桃，指鸟或新西兰人时靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国加州也有猕猴桃种植，超市里 kiwi 是常备水果。",
+          "evidence": [
+            "美国超市标签上 kiwi 与 kiwifruit 混用",
+            "金色品种常标 SunGold kiwi"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈki wi",
+          "fastIpa": "ˈkiwi",
+          "notes": "两个音节都是长音 /i/，重音在第一音节；拼写里的 w 要读出来，别漏掉。"
+        },
+        "usageNotes": "kiwi 一词三义：猕猴桃、几维鸟、新西兰人（口语）。水果的完整名是 kiwifruit，介意歧义时用它最清楚。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "avocado",
+      "chinese": "牛油果",
+      "ipa": "ˌævəˈkɑdoʊ",
+      "image": "vocab/fruits/12.webp",
+      "analysis": {
+        "sense": "A green fruit with rough or smooth skin, soft buttery flesh, and one large pit, used in salads, toast, and guacamole.",
+        "definition": "A pear-shaped fruit with creamy, mild flesh, famous in the US for avocado toast and guacamole; it ripens after picking.",
+        "examples": [
+          "She smashed avocado on toast with a pinch of chili flakes.",
+          "The avocado isn't ripe yet — give it two more days on the counter."
+        ],
+        "forms": [
+          "avocados"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自西班牙语 aguacate，其源头是纳瓦特尔语 āhuacatl（阿兹特克语）；进入英语后被民间词源改写成 avocado 的拼写。",
+        "mnemonic": "avocado 的重音像爬坡：a-vo-CA-do 一路往上，最高点在 ca——像牛油果由硬变软的耐心等待。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Avocado' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词，美国轻食文化的标志食材；Hass avocado 是超市绝对主力品种。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人均消费量极高，Super Bowl 期间 guacamole 消耗量更是年度高峰。",
+          "evidence": [
+            "美国超市主力品种 Hass avocado",
+            "超级碗周末 guacamole 用量激增是美国年度新闻"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæ və ˈkɑ doʊ",
+          "fastIpa": "ˌævəˈkɑdoʊ",
+          "notes": "主重音在第三音节 -ca-；开头是弱读 /ævə/，结尾 do 读 /doʊ/ 双元音。"
+        },
+        "usageNotes": "⚠️ 海报标音把结尾写成 [doo]，本卡按标准美式 ˌævəˈkɑdoʊ 重标。牛油果做的酱是 guacamole；判断熟没熟看手感：ripe avocado 按压微微发软。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "lemon",
+      "chinese": "柠檬",
+      "ipa": "ˈlɛmən",
+      "image": "vocab/fruits/13.webp",
+      "analysis": {
+        "sense": "A yellow citrus fruit with very sour juice, used in cooking, drinks, and cleaning products.",
+        "definition": "An oval yellow citrus fruit whose sour juice flavors lemonade, seafood, salads, and baked goods.",
+        "examples": [
+          "A squeeze of lemon brightens the whole dish.",
+          "When life gives you lemons, make lemonade."
+        ],
+        "forms": [
+          "lemons"
+        ],
+        "wordFamily": [
+          {
+            "word": "lemonade",
+            "pos": "noun",
+            "chinese": "柠檬水"
+          },
+          {
+            "word": "lemony",
+            "pos": "adjective",
+            "chinese": "柠檬味的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lime",
+          "melon"
+        ],
+        "history": "源自古法语 limon，其源头经阿拉伯语 laymūn、波斯语一路向东追溯；柠檬沿贸易路线西传，名字也在每一站被转写了一次。",
+        "mnemonic": "lemon 和 melon 只差字母顺序：酸的是 lemon（柠檬），甜的大瓜是 melon——把 e 放在前面，酸味先到。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Lemon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；lemonade 是美国夏季的国民饮料，柠檬摊是经典儿童创业意象。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国谚语 When life gives you lemons, make lemonade 出镜率极高。",
+          "evidence": [
+            "美国谚语 When life gives you lemons, make lemonade",
+            "夏季街头常有 kids' lemonade stand"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛ mən",
+          "fastIpa": "ˈlɛmən",
+          "notes": "重音在第一音节；le 读 /lɛ/ 短音，别读成 /li/；词尾是弱读 /mən/。"
+        },
+        "usageNotes": "柠檬汁说 lemon juice，切片说 lemon wedge；青柠是 lime，个头更小、颜色绿，别与 lemon 混用。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "plum",
+      "chinese": "李子",
+      "ipa": "plʌm",
+      "image": "vocab/fruits/14.webp",
+      "analysis": {
+        "sense": "A round, smooth-skinned stone fruit, purple, red, or yellow, sweet when ripe with a little tartness near the skin.",
+        "definition": "A juicy stone fruit eaten fresh or dried into prunes; US orchards sell many varieties in late summer.",
+        "examples": [
+          "The plums at the farmers market were sweet and still warm from the sun.",
+          "She packed a plum and a sandwich for lunch."
+        ],
+        "forms": [
+          "plums"
+        ],
+        "wordFamily": [
+          {
+            "word": "prune",
+            "pos": "noun",
+            "chinese": "西梅干"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "plumb",
+          "plume"
+        ],
+        "history": "源自古英语 plūme，来自拉丁语 prunum（李子、梅子），与 prune（西梅干）同源——prune 正是 plum 干制后的形态，名字里藏着亲戚关系。",
+        "mnemonic": "plum 只有一个音节，短促干脆，就像一口咬下李子时果汁迸出的那一下。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Plum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用；美国夏末水果摊和果园采摘的常见品类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；加州是美国李子和西梅干的主产区，plum 与 prune 都是超市常备词。",
+          "evidence": [
+            "加州供应美国大部分 plums 和 prunes",
+            "超市干果区 prunes 常年有售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "plʌm",
+          "fastIpa": "plʌm",
+          "notes": "单音节；pl 连读一气呵成，元音是 /ʌ/，别读成 /plɑm/。"
+        },
+        "usageNotes": "李子干了叫 prune（西梅干），两者是同一词族，别当成两种无关水果。plum 还有引申义『肥差、好职位』，如 a plum job。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "cherry",
+      "chinese": "樱桃",
+      "ipa": "ˈtʃɛri",
+      "image": "vocab/fruits/15.webp",
+      "analysis": {
+        "sense": "A small, round, glossy red or dark fruit with a single hard pit and a thin stem, sweet or tart.",
+        "definition": "A small stone fruit sold fresh in early summer in the US, eaten by the handful or baked into pies.",
+        "examples": [
+          "Cherry season in Washington is short, so we buy them by the bag.",
+          "She tied the cherry stem in a knot with her tongue."
+        ],
+        "forms": [
+          "cherries"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "berry",
+          "sherry"
+        ],
+        "history": "源自古法语 cherise，因词尾的 -s 被误认为复数标记，单数被回构为 cherry；这是英语里少见的『假复数变单数』案例，pea（豌豆）也经历过同样的变化。",
+        "mnemonic": "cherry 开头 ch- 就像咬樱桃的『咔嚓』声；记住 cherise 变 cherry 的故事，这个词就忘不掉。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Cherry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；华盛顿州和密歇根州是美国樱桃主产区，夏季樱桃季话题度高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国西北樱桃（Northwest cherries）在夏季超市大量上市。",
+          "evidence": [
+            "美国超市夏季主推 Northwest cherries",
+            "华盛顿的樱桃采摘是季节性活动"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɛ ri",
+          "fastIpa": "ˈtʃɛri",
+          "notes": "重音在第一音节；开头 /tʃ/ 像『吃』的起音，che 读 /tʃɛ/，别读成 /tʃi/。"
+        },
+        "usageNotes": "一颗樱桃的梗叫 stem，核叫 pit；车厘子就是 cherry 的音译营销名，本质是同一词。cherry on top 表示『锦上添花的那一点』。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "apricot",
+      "chinese": "杏子",
+      "ipa": "ˈeɪprɪˌkɑt",
+      "image": "vocab/fruits/16.webp",
+      "analysis": {
+        "sense": "A small, round, golden-orange stone fruit, softer and less juicy than a peach, often sold dried.",
+        "definition": "A small orange stone fruit with velvety skin, eaten fresh in early summer or dried year-round as a snack.",
+        "examples": [
+          "Dried apricots are an easy trail snack with nuts.",
+          "The apricot tree in their yard ripens all at once in June."
+        ],
+        "forms": [
+          "apricots"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "peach",
+          "nectarine"
+        ],
+        "history": "源自拉丁语 praecoquum（早熟的果子），经阿拉伯语、葡萄牙语一路辗转进入英语；杏子在核果里成熟最早，名字里就写着『早熟』二字。",
+        "mnemonic": "apricot 开头 a 读 /eɪ/：A 级的早熟果子——『早』和『A』一起记，读音和词源都拿下。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Apricot' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用；鲜杏在美国是初夏短季水果，杏干则全年有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；加州供应美国绝大部分杏子，dried apricots 是常见零食。",
+          "evidence": [
+            "美国超市干果区 dried apricots 常年有售",
+            "加州是美国 apricot 主产区"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈeɪ prɪ ˌkɑt",
+          "fastIpa": "ˈeɪprɪˌkɑt",
+          "notes": "重音在第一音节；a 有两种美式读法，本卡按 /eɪ/ 收录（也可读 /æ/）；-cot 的 o 读 /ɑ/，别读成 /oʊ/。"
+        },
+        "usageNotes": "⚠️ 海报标音把词尾写成 [cot] 的 /o/，本卡按标准美式 ˈeɪprɪˌkɑt 重标（首音节亦可读 /ˈæprɪ-/，两种读法在美国都常见）。杏、桃、油桃（nectarine）同为核果，按个头和表皮区分。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "lychee",
+      "chinese": "荔枝",
+      "ipa": "ˈlitʃi",
+      "image": "vocab/fruits/17.webp",
+      "analysis": {
+        "sense": "A tropical fruit with rough red shell, translucent sweet white flesh, and one shiny black seed.",
+        "definition": "A small round fruit from southern China with a bumpy red rind and juicy, floral-sweet flesh, sold fresh, canned, or in bubble tea.",
+        "examples": [
+          "Fresh lychees show up at Asian markets for just a few weeks each summer.",
+          "She ordered a lychee bubble tea with coconut jelly."
+        ],
+        "forms": [
+          "lychees"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "longan",
+          "rambutan"
+        ],
+        "history": "源自粤语 lai6 zi2（荔枝）的音译，18 世纪随中国贸易进入英语；拼写 lychee 在美国最常见，佛罗里达南部也有少量种植。",
+        "mnemonic": "lychee 读作 LEE-chee，像连着说两个『丽』的轻声；果子小巧，读音也小巧。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Lychee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "在美国属于亚洲超市和奶茶店语境的词；主流语境里出现频率中等，但辨识度高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国拼写以 lychee 为主，佛罗里达和夏威夷有本地产季，奶茶店菜单上 lychee 是固定口味。",
+          "evidence": [
+            "美国奶茶店菜单上 lychee 是常驻口味",
+            "佛罗里达夏季有本地 lychee 上市"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈli tʃi",
+          "fastIpa": "ˈlitʃi",
+          "notes": "重音在第一音节；ly- 读 /li/，-chee 读 /tʃi/，两个音节都是 /i/ 收尾，轻快短促。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ˈlartli:] 严重失真，与 lychee 的实际读音毫无关系，本卡按标准美式 ˈlitʃi 重标。荔枝的近亲 longan（龙眼）和 rambutan（红毛丹）在亚洲超市常同柜出售，注意区分。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "blueberry",
+      "chinese": "蓝莓",
+      "ipa": "ˈbluˌbɛri",
+      "image": "vocab/fruits/18.webp",
+      "analysis": {
+        "sense": "A small, round, blue-purple berry, sweet with mild tartness, native to North America and eaten fresh or baked into muffins and pies.",
+        "definition": "A small blue berry rich in antioxidants, sold fresh or frozen in the US and folded into pancakes, muffins, and smoothies.",
+        "examples": [
+          "Wild blueberries in Maine are smaller but way more flavorful.",
+          "He stirred a handful of blueberries into his oatmeal."
+        ],
+        "forms": [
+          "blueberries"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "blackberry",
+          "bilberry"
+        ],
+        "history": "复合词 blue + berry，因果实呈蓝紫色而得名；北美是蓝莓的原产地之一，缅因州的野生蓝莓采摘已有上百年历史。",
+        "mnemonic": "blueberry = blue（蓝）+ berry（莓）：蓝色的莓，名字就是它本人的证件照。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Blueberry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；蓝莓松饼和蓝莓派是美国烘焙的经典品类，冷冻蓝莓全年有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；蓝莓是北美本土水果，美国是全球主要产区，超市地位稳固。",
+          "evidence": [
+            "缅因州以 wild blueberries 闻名",
+            "美国超市冷冻区 frozen blueberries 常年有售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈblu ˌbɛ ri",
+          "fastIpa": "ˈbluˌbɛri",
+          "notes": "重音在第一音节；blue 读 /blu/ 长音，berry 带次重音读 /bɛri/。"
+        },
+        "usageNotes": "蓝莓表面那层白霜叫 bloom，是新鲜的标志，别误以为是脏东西。近亲 bilberry（欧洲越橘）个头更小、果肉带红色，买进口果酱时可能遇到。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "papaya",
+      "chinese": "木瓜",
+      "ipa": "pəˈpaɪə",
+      "image": "vocab/fruits/19.webp",
+      "analysis": {
+        "sense": "A large tropical fruit with orange flesh and many black seeds in the center, soft and sweet when ripe.",
+        "definition": "A melon-like tropical fruit with salmon-orange flesh, eaten fresh with lime or blended; Hawaii is the main US growing state.",
+        "examples": [
+          "Papaya with a squeeze of lime is a classic tropical breakfast.",
+          "The papaya is ripe when the skin turns mostly yellow."
+        ],
+        "forms": [
+          "papayas"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "pitaya",
+          "pawpaw"
+        ],
+        "history": "源自西班牙语 papaya，其源头是加勒比阿拉瓦克语对这种果实的称呼，哥伦布时代之后随作物在全球热带地区传播而进入各国语言。",
+        "mnemonic": "papaya 三个音节 pa-PA-ya，重音像波浪的中间峰；果肉也是中间最甜，记法和吃法一致。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Papaya' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用；夏威夷木瓜在美国超市是固定品类，青木瓜还用于东南亚菜式。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市里 Hawaiian papaya 是标准品类，个头比墨西哥木瓜小。",
+          "evidence": [
+            "美国超市常卖 Hawaiian papaya",
+            "青木瓜沙拉 Som Tum 在泰餐馆很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pə ˈpaɪ ə",
+          "fastIpa": "pəˈpaɪə",
+          "notes": "重音在第二音节；首尾两个音节都是弱读 /ə/，中间 -pa- 读 /paɪ/ 最响亮。"
+        },
+        "usageNotes": "⚠️ 海报标音末音节写成 [e]，本卡按标准美式 pəˈpaɪə 重标。木瓜与火龙果（pitaya）拼写只差几个字母，超市标签别看混；未熟的青木瓜说 green papaya。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "longan",
+      "chinese": "龙眼",
+      "ipa": "ˈlɔŋɡən",
+      "image": "vocab/fruits/20.webp",
+      "analysis": {
+        "sense": "A small round tropical fruit with thin brown shell, translucent flesh, and a shiny black seed that looks like an eyeball; a relative of the lychee.",
+        "definition": "A lychee relative with drier, smokier-sweet flesh, sold fresh in clusters or dried for teas and desserts in Asian markets.",
+        "examples": [
+          "Dried longan is simmered into sweet herbal teas.",
+          "Fresh longans are less juicy than lychees but keep longer."
+        ],
+        "forms": [
+          "longans"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lychee",
+          "loganberry"
+        ],
+        "history": "源自粤语 lung4 ngaan5（龙眼）的音译，字面意思是「龙的眼睛」：剥开果壳，半透明果肉裹着乌黑的籽，看起来正像一只眼珠。",
+        "mnemonic": "longan 的中文名自带画面：龙（long）的眼睛（an 近音）——果肉裹黑籽像眼珠，画面记住，词就记住。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about fruits showing the English word 'Longan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "在美国属于亚洲超市和中药食材语境的词；干龙眼（桂圆）比鲜果更常见于华人超市货架。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国华人超市里 dried longan 是煲汤泡茶的常备干货，鲜果则为季节性进口。",
+          "evidence": [
+            "美国华人超市干货区常有 dried longan",
+            "龙眼干在甜汤里写作 longan tea 的配料"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɔŋ ɡən",
+          "fastIpa": "ˈlɔŋɡən",
+          "notes": "重音在第一音节；long- 读 /lɔŋ/ 后紧接 /ɡ/，词尾是弱读 /ən/。"
+        },
+        "usageNotes": "⚠️ 海报标音只是把字母原样抄进括号，本卡按标准美式 ˈlɔŋɡən 重标。龙眼干又叫桂圆，英语仍说 dried longan；与 lychee 的区别是果壳光滑土黄、果肉更干爽。注意 loganberry（罗甘莓）只是拼写相近，是完全不同的莓果。"
+      }
+    }
+  ]
+}

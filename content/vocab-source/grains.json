@@ -1,0 +1,990 @@
+{
+  "id": "grains",
+  "accent": "rose",
+  "theme": "五谷杂粮",
+  "themeEn": "Grains & Cereals",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6acd9b35000000001c00e35b?type=video&xsec_token=AB3hOeg96AaGqDT78RU8uz1v9EKAj_cO_mGhggPDzfyJs=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|五谷杂粮的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "soybean",
+      "chinese": "大豆",
+      "ipa": "ˈsɔɪbin",
+      "image": "vocab/grains/01.webp",
+      "analysis": {
+        "sense": "The protein-rich bean of the soy plant, eaten whole or turned into tofu, soy milk, soy sauce, and oil.",
+        "definition": "A small round bean from East Asia that is a major source of plant protein and oil, used in foods like tofu, tempeh, edamame, and soy sauce.",
+        "examples": [
+          "Soybeans are the main ingredient in tofu and soy milk.",
+          "Farmers in Iowa grow corn and soybeans on a huge scale."
+        ],
+        "forms": [
+          "soybeans"
+        ],
+        "wordFamily": [
+          {
+            "word": "soy",
+            "pos": "noun",
+            "chinese": "大豆；豆制品（统称）"
+          },
+          {
+            "word": "soy milk",
+            "pos": "noun",
+            "chinese": "豆浆"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "edamame"
+        ],
+        "history": "soy 来自日语 shōyu（酱油）一词经荷兰语转入英语，bean 是古英语 bēan（豆）；原产东亚的大豆先是靠酱油被西方认识，后来整颗豆子就叫了 soybean。",
+        "mnemonic": "soybean = soy（大豆）+ bean（豆）：能做成酱油、豆腐的那种豆，就是大豆。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Soybean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "食品与农业语境的标准词，超市、菜谱和农业新闻里都用 soybean。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "美式标准词头是 soybean（一个词）；英式更常写 soya bean 或单独用 soya。",
+          "evidence": [
+            "美国超市豆制品区标的是 soybeans 与 soy milk",
+            "英式食品包装上常见 soya bean 写法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɔɪ bin",
+          "fastIpa": "ˈsɔɪbin",
+          "notes": "重音在第一音节；soy 读 /sɔɪ/ 双元音滑到位，bean 读 /bin/ 短促收尾，别拖成长音。"
+        },
+        "usageNotes": "⚠️ 海报标音把 bean 部分写成长音 iː，本卡已按美式 ˈsɔɪbin 收录。大豆在青毛豆阶段采收就是 edamame（毛豆），是同一植物的不同采收期。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "lentil",
+      "chinese": "小扁豆",
+      "ipa": "ˈlɛntəl",
+      "image": "vocab/grains/02.webp",
+      "analysis": {
+        "sense": "A small, flat, lens-shaped legume that cooks quickly without soaking, used in soups, curries, and salads.",
+        "definition": "A small, lens-shaped legume seed — red, green, brown, or black — that cooks fast and is a staple protein in soups and Indian dals.",
+        "examples": [
+          "Red lentils break down quickly in soup.",
+          "She made a lentil salad with lemon and herbs."
+        ],
+        "forms": [
+          "lentils"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lintel"
+        ],
+        "history": "源自古法语 lentille，来自拉丁语 lenticula（小透镜），是 lens（透镜）的指小形式——小扁豆的形状就是一枚小小的凸透镜，名字由此而来。",
+        "mnemonic": "lentil 和 lens（透镜）同源：把一枚小透镜放进汤里煮，就是小扁豆。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Lentil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "菜谱与超市干货区的标准词，红、绿、棕各色小扁豆都叫 lentils。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用词，两种英语里拼写读音都一样。",
+          "evidence": [
+            "美国超市干货区常售 red lentils 与 green lentils",
+            "印度餐厅菜单上的 dal 主要就是小扁豆做的"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛn təl",
+          "fastIpa": "ˈlɛntəl",
+          "notes": "重音在第一音节；第二音节是 /təl/ 弱读，别读成清晰的『特尔』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『扁豆』，容易与中文里另一种扁豆混淆，本卡订正为『小扁豆』；标音 ['lentl] 漏了第二音节的弱读元音，已重标为 ˈlɛntəl。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "rice",
+      "chinese": "大米",
+      "ipa": "raɪs",
+      "image": "vocab/grains/03.webp",
+      "analysis": {
+        "sense": "The starchy grain that is a staple food for half the world, cooked plain or used in dishes from sushi to jambalaya.",
+        "definition": "The seeds of the rice plant, husked and cooked as the world's most common staple grain; also the cooked food itself, served with almost any cuisine.",
+        "examples": [
+          "We had rice with grilled chicken for dinner.",
+          "This rice cooker makes perfect rice every time."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "paddy",
+            "pos": "noun",
+            "chinese": "稻谷；稻田"
+          },
+          {
+            "word": "rice flour",
+            "pos": "noun",
+            "chinese": "米粉（粉状）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "rye",
+          "lice"
+        ],
+        "history": "经古法语 ris、意大利语 riso，源自希腊语 oryza，最终可追溯到亚洲栽培稻的古名；英语里 rice 自中世纪起就是这种东方谷物的固定名字。",
+        "mnemonic": "rice 的发音 /raɪs/ 和 ice 只差一个 r：煮熟的白米饭，像一碗晶莹的小冰粒。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Rice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "主食词，是日常餐桌上出现频率最高的谷物词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英完全通用，拼写读音无差别。",
+          "evidence": [
+            "美国菜单上 steamed rice 是各国菜系的通用配菜",
+            "超市大米区按 long-grain、jasmine、basmati 分类出售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "raɪs",
+          "fastIpa": "raɪs",
+          "notes": "单音节 /raɪs/，aɪ 双元音从 /a/ 滑到 /ɪ/，收尾 /s/ 干净利落。"
+        },
+        "usageNotes": "rice 是不可数名词：说 a bowl of rice，不说 a rice；只有指不同品种时才用 rices。海报标音 [rais] 是简化写法，本卡按标准美式 raɪs 收录。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "wheat",
+      "chinese": "小麦",
+      "ipa": "wit",
+      "image": "vocab/grains/04.webp",
+      "analysis": {
+        "sense": "The cereal grain ground into flour for bread, pasta, and noodles; one of the world's main staple crops.",
+        "definition": "A widely grown cereal whose grains are milled into flour for bread, pasta, and pastries; whole wheat versions keep the bran and germ for extra fiber.",
+        "examples": [
+          "Kansas is famous for its wheat fields.",
+          "Whole wheat bread has more fiber than white bread."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "whole wheat",
+            "pos": "adjective",
+            "chinese": "全麦的"
+          },
+          {
+            "word": "wheat germ",
+            "pos": "noun",
+            "chinese": "小麦胚芽"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "weed"
+        ],
+        "history": "源自古英语 hwǣte，与 white 同根——小麦磨出的面粉在一片粗粮里最显白，古英语便以『白』的词根给它命名。",
+        "mnemonic": "wheat 和 white 只差两个字母：磨出白面粉的那种谷物，就是小麦。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Wheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "农业、食品与烘焙语境的标准词，口语书面都常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；whole wheat 是美国食品标签上的固定说法。",
+          "evidence": [
+            "美国食品标签常用 whole wheat 标全麦产品",
+            "堪萨斯州在英文报道里常被称作美国的小麦主产区"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wit",
+          "fastIpa": "wit",
+          "notes": "单音节 /wit/；开头的 wh 在美式里多读 /w/，与 wit（机智）同音。"
+        },
+        "usageNotes": "wheat 是不可数名词；小麦磨成的粉是 flour，别把 wheat 当 flour 用。buckwheat（荞麦）名字里虽有 wheat，却不是小麦。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "corn",
+      "chinese": "玉米",
+      "ipa": "kɔrn",
+      "image": "vocab/grains/05.webp",
+      "analysis": {
+        "sense": "The tall American cereal plant with yellow kernels on a cob, eaten as a vegetable and used for flour, oil, and animal feed.",
+        "definition": "A tall grass grown for its large ears of yellow kernels; eaten on the cob, ground into cornmeal, and processed into oil, syrup, and feed across the Americas.",
+        "examples": [
+          "We grilled corn on the cob at the barbecue.",
+          "Corn tortillas are made from ground corn."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "cornmeal",
+            "pos": "noun",
+            "chinese": "玉米面"
+          },
+          {
+            "word": "popcorn",
+            "pos": "noun",
+            "chinese": "爆米花"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "coin",
+          "acorn"
+        ],
+        "history": "源自古英语 corn（谷物、籽粒），本是各类谷物的统称；到了北美殖民地，它被当地最主要的作物玉米独占，美式英语里 corn 从此专指玉米。",
+        "mnemonic": "corn on the cob，一整根玉米棒配黄油，是美国夏日烧烤最经典的画面，看到画面就记住这个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Corn' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国日常餐桌高频词，烧烤、超市和快餐语境里天天出现。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "在美国 corn 专指玉米；英国人把玉米叫 maize，corn 在英式英语里泛指当地谷物。",
+          "evidence": [
+            "美国菜单上的 corn on the cob 就是玉米棒",
+            "英式英语称玉米为 maize，超市罐头也标 sweetcorn 或 maize"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kɔrn",
+          "fastIpa": "kɔrn",
+          "notes": "单音节 /kɔrn/，元音后紧跟 r 音，一口气收住，别读成两个音节。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ko:ɪn] 完全标错，照它读会读成 coin（硬币），本卡已订正为 kɔrn。corn 作食物是不可数名词；脚上的鸡眼也叫 corn，靠语境区分。英式/学术上玉米叫 maize。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "sorghum",
+      "chinese": "高粱",
+      "ipa": "ˈsɔrɡəm",
+      "image": "vocab/grains/06.webp",
+      "analysis": {
+        "sense": "A drought-resistant cereal grain grown for food, syrup, and animal feed, common in African and Asian cooking and in the American South.",
+        "definition": "A tall, drought-tolerant grain from Africa, eaten as a whole grain or flour, boiled into sweet syrup, and widely used as livestock feed.",
+        "examples": [
+          "Sorghum syrup is a traditional sweetener in the South.",
+          "Farmers plant sorghum where the climate is too dry for corn."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sorghum flour",
+            "pos": "noun",
+            "chinese": "高粱粉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "millet"
+        ],
+        "history": "经意大利语 sorgo 进入英语，可能源自拉丁语 Syricum（叙利亚的）一词；这种原产非洲的耐旱谷物经地中海贸易传入欧洲时，被安上了东方的地名。",
+        "mnemonic": "sorghum 中间的 gh 只读一个 /ɡ/：sor-gum 两下读完，高粱到手，别逐字母硬拼。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Sorghum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "农业与食品语境词，日常餐桌出现频率低于 corn 和 wheat。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国南方的高粱糖浆传统让它在美式饮食里很有存在感。",
+          "evidence": [
+            "美国南方的传统甜味剂就是 sorghum syrup",
+            "无麸质烘焙食谱里常用 sorghum flour"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɔr ɡəm",
+          "fastIpa": "ˈsɔrɡəm",
+          "notes": "重音在第一音节；gh 读 /ɡ/，第二音节弱读 /ɡəm/，别把元音读成 a。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['so:rgam] 元音全错位，本卡已重标为 ˈsɔrɡəm。高粱米、高粱面在美国多以 sorghum flour 的形式出现在无麸质食品区。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "millet",
+      "chinese": "小米",
+      "ipa": "ˈmɪlɪt",
+      "image": "vocab/grains/07.webp",
+      "analysis": {
+        "sense": "A group of small round grains from grasses, cooked like rice or porridge; the classic grain for Chinese millet porridge.",
+        "definition": "Small round seeds of several grasses, cooked whole as porridge or a rice substitute; the type used for Chinese millet porridge is mainly foxtail millet.",
+        "examples": [
+          "Millet porridge is a classic breakfast in northern China.",
+          "She swapped rice for millet to add variety to her meals."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "foxtail millet",
+            "pos": "noun",
+            "chinese": "粟；谷子"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "sorghum"
+        ],
+        "history": "源自古法语 millet，来自拉丁语 milium（粟）；小米类谷物在欧亚大陆被种植了几千年，是最古老的主食之一。",
+        "mnemonic": "millet 里两个 i 都是短音：mi-lit 两小粒蹦出来，正像一碗小米的颗粒感。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Millet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "食品与健康饮食语境词，超市谷物区和菜谱里都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国健康食品语境里 millet 是常驻谷物。",
+          "evidence": [
+            "美国超市健康谷物区出售 hulled millet",
+            "小米粥在英文食谱里通称 millet porridge"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɪ lɪt",
+          "fastIpa": "ˈmɪlɪt",
+          "notes": "两音节都读短促的 /ɪ/，重音在第一音节，别把任何一节拖成长音。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['milit] 把两个 /ɪ/ 都写成了 i，本卡已重标为 ˈmɪlɪt。millet 是粟类谷物的统称，中文『小米』特指其中最常见的一种。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "barley",
+      "chinese": "大麦",
+      "ipa": "ˈbɑrli",
+      "image": "vocab/grains/08.webp",
+      "analysis": {
+        "sense": "A cereal grain used for beer, whiskey, soups, and animal feed, with chewy, pearly grains when cooked.",
+        "definition": "One of the oldest cultivated grains, used to brew beer and distill whiskey, thicken soups, and feed livestock; its cooked grains are chewy and mild.",
+        "examples": [
+          "Beef and barley soup is perfect for a cold day.",
+          "Most beer is brewed from barley malt."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "barley malt",
+            "pos": "noun",
+            "chinese": "大麦芽"
+          },
+          {
+            "word": "barley tea",
+            "pos": "noun",
+            "chinese": "大麦茶"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "barely"
+        ],
+        "history": "源自古英语 bærlic（大麦的），与古英语 bere（大麦）同源；大麦是人类最早驯化的谷物之一，也是啤酒与威士忌的源头粮食。",
+        "mnemonic": "barley 里藏着 bar：酒吧（bar）里啤酒的源头，就是大麦（barley）麦芽。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Barley' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "食品、酿造与农业语境的标准词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，啤酒文化让它在两种英语里都很高频。",
+          "evidence": [
+            "美国精酿啤酒介绍里必提 barley malt",
+            "大麦茶在美国亚超按 barley tea 出售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɑr li",
+          "fastIpa": "ˈbɑrli",
+          "notes": "重音在第一音节；/ɑr/ 带 r 音张口读，第二音节 /li/ 轻收。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['ba:rli] 用 a: 代替 /ɑ/，本卡已重标为 ˈbɑrli。barley 与 barely 只差一个字母、发音也不同：大麦是 ˈbɑrli，barely（几乎不）是 ˈbɛrli。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "oats",
+      "chinese": "燕麦",
+      "ipa": "oʊts",
+      "image": "vocab/grains/09.webp",
+      "analysis": {
+        "sense": "The grains of the oat plant, usually rolled or steel-cut and eaten as oatmeal, granola, and baked goods.",
+        "definition": "The seeds of the oat plant, sold rolled, steel-cut, or ground, and eaten mainly as breakfast cereal, oatmeal, and oat milk.",
+        "examples": [
+          "I eat oats with berries for breakfast almost every day.",
+          "These cookies are made with rolled oats."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "oat",
+            "pos": "noun",
+            "chinese": "燕麦（单粒或植株）"
+          },
+          {
+            "word": "oatmeal",
+            "pos": "noun",
+            "chinese": "燕麦粥"
+          },
+          {
+            "word": "oat milk",
+            "pos": "noun",
+            "chinese": "燕麦奶"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "oath"
+        ],
+        "history": "源自古英语 āte（燕麦粒）；英语里 oats 习惯以复数形式出现，就像它在碗里从来不是一粒，而是一把一把的样子。",
+        "mnemonic": "oats 结尾的 s 不是装饰：燕麦总是一大把出现，复数形式就是它当食物时的标准长相。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Oats' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "早餐语境高频词，oatmeal、oat milk 都由它派生。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；燕麦早餐在两种英语文化里都很日常。",
+          "evidence": [
+            "美国早餐经典 oatmeal 就是用 oats 煮的",
+            "美国咖啡店菜单上 oat milk latte 已是标配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "oʊts",
+          "fastIpa": "oʊts",
+          "notes": "单音节 /oʊts/，以双元音 /oʊ/ 开头，/ts/ 收尾干净，别读成 /u/ 长音。"
+        },
+        "usageNotes": "⚠️ 海报标音 [oots] 把 /oʊ/ 写成了 oo，本卡已订正为 oʊts。作为食物时 oats 用复数形式；单说一株或一粒燕麦才用单数 oat。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "buckwheat",
+      "chinese": "荞麦",
+      "ipa": "ˈbʌkwit",
+      "image": "vocab/grains/10.webp",
+      "analysis": {
+        "sense": "A triangular seed used like a grain for noodles, pancakes, and porridge — despite its name, it is not wheat and is gluten-free.",
+        "definition": "The dark triangular seeds of a flowering plant, ground into flour for soba noodles and pancakes; treated as a grain in cooking but unrelated to wheat.",
+        "examples": [
+          "Soba noodles are traditionally made from buckwheat flour.",
+          "Buckwheat pancakes have a nutty, earthy flavor."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "buckwheat flour",
+            "pos": "noun",
+            "chinese": "荞麦粉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "wheat"
+        ],
+        "history": "buck 来自 beech（山毛榉），wheat 指谷物——荞麦籽形状像山毛榉的三角小坚果，又被当谷物吃，荷兰语 boekweit 便称它『山毛榉小麦』，英语直译沿用至今。",
+        "mnemonic": "buckwheat 是『假小麦』：名字带 wheat，植物学上却和真小麦毫无关系，记住这层反差就不会忘。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Buckwheat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "食品语境词，日餐、早餐与无麸质食品区常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；荞麦面和荞麦煎饼在两种英语里都用这个名字。",
+          "evidence": [
+            "美国早餐店菜单上有 buckwheat pancakes",
+            "日餐 soba 在美国菜单上标注为 buckwheat noodles"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌk wit",
+          "fastIpa": "ˈbʌkwit",
+          "notes": "重音在第一音节；buck 读 /bʌk/ 短促有力，wheat 部分读 /wit/ 轻收。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['bokwi:t] 首元音与尾元音都标错，本卡已重标为 ˈbʌkwit。荞麦本身不含麸质，所以无麸质食品区常见它的身影。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "quinoa",
+      "chinese": "藜麦",
+      "ipa": "ˈkinwɑ",
+      "image": "vocab/grains/11.webp",
+      "analysis": {
+        "sense": "A tiny, protein-rich Andean seed cooked like a grain, popular in salads and grain bowls.",
+        "definition": "A small seed from the Andes with complete protein, rinsed and cooked like rice; technically a seed, but used as a grain in salads and bowls.",
+        "examples": [
+          "This salad has quinoa, kale, and roasted sweet potatoes.",
+          "Rinse quinoa before cooking to remove its bitter coating."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "couscous"
+        ],
+        "history": "来自西班牙语 quinoa，源头是克丘亚语 kinwa——安第斯山民种植了几千年的高原种子，近几十年才成为风靡全球的健康食品。",
+        "mnemonic": "quinoa 的读法不按拼写走：记住 keen-wah（ˈkinwɑ），『藜麦 keen、哇一声』，一次记对。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Quinoa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "健康饮食语境高频词，餐厅菜单和超市谷物区都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，读音都按西班牙语来源读作 ˈkinwɑ。",
+          "evidence": [
+            "美国超市谷物区 quinoa 是常驻健康食材",
+            "美国餐厅的 grain bowl 常以 quinoa 打底"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkin wɑ",
+          "fastIpa": "ˈkinwɑ",
+          "notes": "两音节：/ˈkin wɑ/；qui- 读 /ki/，不要按字母猜成 /kwɪ/。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['ki:nwa:] 把长音拖满，本卡已按美式 ˈkinwɑ 收录。藜麦严格说是种子不是谷物，但烹饪上一直按谷物使用，煮前冲洗能去掉表面的苦味。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "black rice",
+      "chinese": "黑米",
+      "ipa": "blæk raɪs",
+      "image": "vocab/grains/12.webp",
+      "analysis": {
+        "sense": "Rice varieties with a black-purple bran layer, rich in anthocyanins, which cook up deep purple with a nutty taste.",
+        "definition": "A group of rice varieties whose outer layer is black to deep purple; when cooked it turns dark purple and tastes slightly nutty and chewy.",
+        "examples": [
+          "Black rice turns deep purple when cooked.",
+          "She served black rice with coconut milk for dessert."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [
+          "forbidden rice"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "wild rice"
+        ],
+        "history": "黑米在中国有上千年栽培史，传说曾是专供皇室的贡米，英语里因此得名 forbidden rice（禁米）——普通人吃不到的米，如今在超市随处可买。",
+        "mnemonic": "black rice 煮熟会变深紫：黑是生米外壳的颜色，紫是它煮熟后的真面目，一黑一紫记两遍。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Black Rice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "超市与健康食谱用词，包装上常与 forbidden rice 并标。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；forbidden rice 这个别名在美国市场尤其流行。",
+          "evidence": [
+            "美国健康食品店常把 black rice 标为 forbidden rice 出售",
+            "英文食谱里黑米常用于 grain bowl 与椰奶甜品"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blæk raɪs",
+          "fastIpa": "blæk raɪs",
+          "notes": "两个词都读清楚：black 的 æ 张口，rice 的 /aɪ/ 双元音滑到位。"
+        },
+        "usageNotes": "黑米不是 wild rice（野米）：野米是另一种水草的籽，颗粒细长、价格更高。买黑米时认准 black rice 或 forbidden rice 两种标签。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "glutinous rice",
+      "chinese": "糯米",
+      "ipa": "ˈɡlutənəs raɪs",
+      "image": "vocab/grains/13.webp",
+      "analysis": {
+        "sense": "A short-grain rice that becomes very sticky when cooked, used for rice cakes, mochi, and sticky-rice desserts.",
+        "definition": "A type of rice whose starch makes it soft and very sticky when steamed; the base of mochi, rice cakes, zongzi, and mango sticky rice.",
+        "examples": [
+          "Glutinous rice is soaked overnight before steaming.",
+          "Mango sticky rice is a classic Thai dessert."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [
+          "sticky rice",
+          "sweet rice"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "gluttonous"
+        ],
+        "history": "glutinous 来自拉丁语 gluten（胶水）——糯米煮熟后黏得像胶，名字说的正是这种黏性；它与麸质的 gluten 同源，但糯米本身并不含麸质。",
+        "mnemonic": "glutinous 里有 glue 的同源影子：黏得像胶水一样的米，就是糯米。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Glutinous Rice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "菜谱与包装上的正式名；美国人口头上更常说 sticky rice。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；区别只在口头常用名，美国菜单偏爱 sticky rice。",
+          "evidence": [
+            "美国泰餐菜单统一把糯米写成 sticky rice",
+            "美国亚超包装上 glutinous rice 与 sweet rice 两种标法并存"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡlu tə nəs raɪs",
+          "fastIpa": "ˈɡlutənəs raɪs",
+          "notes": "glutinous 读 /ˈɡlu tə nəs/，中间两节弱读；重音在 glu 上，rice 正常重读。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['glu:tanas rais] 多处元音失真，本卡已重标为 ˈɡlutnəs raɪs。在美国买糯米，认 sticky rice、sweet rice、glutinous rice 三种标签都可以；它名字带 glutinous，却是天然 gluten-free 的。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "pearl barley",
+      "chinese": "珍珠大麦",
+      "ipa": "pɝl ˈbɑrli",
+      "image": "vocab/grains/14.webp",
+      "analysis": {
+        "sense": "Barley grains that have been hulled and polished until they are round and pearly, cooking faster than whole barley.",
+        "definition": "Barley kernels stripped of their husk and bran and polished smooth, so they look like small pearls and cook in about half an hour, usually for soups.",
+        "examples": [
+          "Pearl barley cooks in about thirty minutes.",
+          "Add pearl barley to the soup for a chewy bite."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "barley",
+            "pos": "noun",
+            "chinese": "大麦"
+          },
+          {
+            "word": "hulled barley",
+            "pos": "noun",
+            "chinese": "去壳全粒大麦"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "Job's tears"
+        ],
+        "history": "pearl（珍珠）加 barley（大麦）：大麦粒去掉外壳与麸皮、打磨到圆润发亮，像一颗颗小珍珠，pearl barley 的名字就是它加工后的样子。",
+        "mnemonic": "把大麦磨成珍珠的样子：圆润发亮、丢进汤里煮的那一粒，就是 pearl barley。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Pearl Barley' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "超市谷物区与菜谱用词，常放在汤料附近出售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读音 pearl 用儿化 /ɝ/，与英式长音不同。",
+          "evidence": [
+            "美国超市谷物区出售 pearl barley，多放在汤料旁",
+            "美式菜谱的蘑菇大麦汤常用 pearl barley"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pɝl ˈbɑr li",
+          "fastIpa": "pɝl ˈbɑrli",
+          "notes": "pearl 一口气读成 /pɝl/，元音是重读儿化音 /ɝ/；barley 重音在第一音节。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『珍珠麦』不完整，本卡订正为『珍珠大麦』；标音 [pɜ:rl 'ba:rli] 是英式长音写法，已按美式重标。注意别和薏米（Job's tears）混淆，两者是完全不同的谷物。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "rye",
+      "chinese": "黑麦",
+      "ipa": "raɪ",
+      "image": "vocab/grains/15.webp",
+      "analysis": {
+        "sense": "A hardy cereal grain used for dark bread, crackers, and whiskey, with a deep, earthy flavor.",
+        "definition": "A cold-tolerant grain with dark, dense kernels, milled for hearty breads and crackers and distilled into rye whiskey.",
+        "examples": [
+          "Rye bread is the classic base for a Reuben sandwich.",
+          "This whiskey is distilled from rye."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "rye bread",
+            "pos": "noun",
+            "chinese": "黑麦面包"
+          },
+          {
+            "word": "rye whiskey",
+            "pos": "noun",
+            "chinese": "黑麦威士忌"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "wry"
+        ],
+        "history": "源自古英语 ryge，是北方寒冷地区最耐寒的谷物之一；黑麦面包与黑麦威士忌让这种粗犷的谷物在欧美饮食里站稳了脚跟。",
+        "mnemonic": "rye 读 /raɪ/，和 rice 只差一个尾音 /s/：少一截 s 的那个短词，就是黑麦。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Rye' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "食品与酒类语境词，面包房和酒柜上都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；黑麦威士忌在美国有专门的法规类别。",
+          "evidence": [
+            "美国熟食店的 Reuben 三明治指定用 rye bread",
+            "美国威士忌分类里有 rye whiskey 一类"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "raɪ",
+          "fastIpa": "raɪ",
+          "notes": "单音节 /raɪ/，与 eye 同韵，短促收尾不加任何尾音。"
+        },
+        "usageNotes": "rye 既可指谷物，也可指黑麦威士忌，还常借指黑麦面包，靠语境区分。海报标音 [rai] 为简化写法，本卡按标准美式 raɪ 收录。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "chickpea",
+      "chinese": "鹰嘴豆",
+      "ipa": "ˈtʃɪkpi",
+      "image": "vocab/grains/16.webp",
+      "analysis": {
+        "sense": "A round, beige legume with a nutty taste, the base of hummus and falafel and a staple of Mediterranean and Indian cooking.",
+        "definition": "A plump, tan-colored bean with a small beak-like bump, mashed into hummus, fried into falafel, and simmered in curries and stews.",
+        "examples": [
+          "Hummus is made by blending chickpeas with tahini.",
+          "Roasted chickpeas make a crunchy snack."
+        ],
+        "forms": [
+          "chickpeas"
+        ],
+        "wordFamily": [],
+        "synonyms": [
+          "garbanzo bean"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "split pea"
+        ],
+        "history": "chick 来自拉丁语 cicer（鹰嘴豆）经古法语 chiche 辗转而来，与小鸡无关；pea 是因为它大小形状像豌豆——名字其实是音译加意译的组合。",
+        "mnemonic": "chickpea 开头是 /tʃ/ 的爆破音：先发出『吃』的音，再接上 pea（豆），鹰嘴豆就读对了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Chickpea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "超市与餐厅菜单标准词，罐头区和地中海菜谱里高频出现。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国包装上 chickpea 与 garbanzo bean 两种名字并行。",
+          "evidence": [
+            "美国超市罐头区 chickpeas 与 garbanzo beans 两种标签并存",
+            "地中海餐厅的 hummus 以 chickpea 为主料"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɪk pi",
+          "fastIpa": "ˈtʃɪkpi",
+          "notes": "重音在第一音节；开头 ch 读 /tʃ/ 爆破音，pea 读 /pi/ 短收，不要拖长。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['thikpi:] 把开头的 /tʃ/ 错写成 th，本卡已重标为 ˈtʃɪkpi。在美国包装上，chickpea 与 garbanzo bean 指的是同一种豆子，买哪个都一样。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "mung bean",
+      "chinese": "绿豆",
+      "ipa": "mʌŋ bin",
+      "image": "vocab/grains/17.webp",
+      "analysis": {
+        "sense": "A small green legume used for sprouts, soups, and desserts across Asia; its sprouts are the classic crunchy bean sprouts.",
+        "definition": "A tiny green bean from South Asia, sprouted for crunchy bean sprouts and cooked into sweet soups, pastes, and dessert fillings.",
+        "examples": [
+          "Mung bean soup is a cooling summer dessert in China.",
+          "Bean sprouts in stir-fries are usually mung bean sprouts."
+        ],
+        "forms": [
+          "mung beans"
+        ],
+        "wordFamily": [
+          {
+            "word": "mung bean sprout",
+            "pos": "noun",
+            "chinese": "绿豆芽"
+          },
+          {
+            "word": "mung bean paste",
+            "pos": "noun",
+            "chinese": "绿豆沙"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "soybean"
+        ],
+        "history": "mung 来自印地语 mūng，源头是梵语 mudga——这种原产南亚的小绿豆沿着亚洲各地的厨房一路传播，英语直接借用了它的本地名字。",
+        "mnemonic": "mung 的尾音是鼻音 /ŋ/ 不是 /g/：读『芒』把声音收进鼻子，绿豆就读对了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Mung Bean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "亚超与食谱标准词，豆芽语境里尤其常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；豆芽在两种英语的食谱里都写作 mung bean sprouts。",
+          "evidence": [
+            "美国亚超与健康食品店出售干 mung beans",
+            "美式炒菜食谱里 mung bean sprouts 是常用配料"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mʌŋ bin",
+          "fastIpa": "mʌŋ bin",
+          "notes": "mung 读 /mʌŋ/，结尾是鼻音 ŋ，舌尖不补 g 音；bean 读 /bin/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [mʌg bi:n] 把尾鼻音 ŋ 错写成 g，本卡已订正为 mʌŋ bin。绿豆发的芽是 mung bean sprouts，黄豆发的芽是 soybean sprouts，买豆芽时别拿错。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "red bean",
+      "chinese": "红豆",
+      "ipa": "rɛd bin",
+      "image": "vocab/grains/18.webp",
+      "analysis": {
+        "sense": "Small red beans used in sweet soups, pastes, and desserts in East Asia — usually the adzuki bean — and in savory dishes elsewhere.",
+        "definition": "Small red beans cooked sweet or savory; in East Asian desserts the name almost always means the adzuki bean, ground into sweet paste or simmered into soup.",
+        "examples": [
+          "Red bean paste fills these soft mooncakes.",
+          "She simmered a sweet red bean soup with lotus seeds."
+        ],
+        "forms": [
+          "red beans"
+        ],
+        "wordFamily": [
+          {
+            "word": "red bean paste",
+            "pos": "noun",
+            "chinese": "红豆沙"
+          },
+          {
+            "word": "red bean soup",
+            "pos": "noun",
+            "chinese": "红豆汤"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "kidney bean"
+        ],
+        "history": "red bean 是按颜色命名的直白说法；中文红豆在植物学上是赤豆，英语商品名 adzuki bean 来自日语 azuki 的音译，两种叫法指的是同一种豆。",
+        "mnemonic": "red bean 先记颜色再记身份：红色的、做成豆沙馅的那种豆，就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Red Bean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "甜品与亚超语境常用词，菜单上出现频率很高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；具体所指靠菜系语境判断，见用法说明。",
+          "evidence": [
+            "美国亚超的红豆包装多标 red bean 或 adzuki bean",
+            "美式甜点食谱用 red bean paste 做馅料"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɛd bin",
+          "fastIpa": "rɛd bin",
+          "notes": "red 读 /rɛd/，短 e 音不要拖长；bean 读 /bin/，两词节奏均匀。"
+        },
+        "usageNotes": "美国南方菜 red beans and rice 里的 red beans 是小红豆（small red beans，与 kidney bean 相近但不是同一种），和做豆沙的红豆（adzuki bean）也不是同一种，点菜买菜时要看语境。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "black bean",
+      "chinese": "黑豆",
+      "ipa": "blæk bin",
+      "image": "vocab/grains/19.webp",
+      "analysis": {
+        "sense": "Small black beans with a creamy texture, staples of Latin American cooking in soups, burritos, and rice dishes.",
+        "definition": "A small, shiny black bean (the black turtle bean) with a soft, creamy inside, central to Cuban, Mexican, and Brazilian dishes.",
+        "examples": [
+          "Black bean soup is a Cuban classic.",
+          "The burrito comes with black beans and rice."
+        ],
+        "forms": [
+          "black beans"
+        ],
+        "wordFamily": [
+          {
+            "word": "black bean soup",
+            "pos": "noun",
+            "chinese": "黑豆汤"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "black soybean"
+        ],
+        "history": "black bean 按颜色得名；在美洲原住民农业里，豆类与玉米、南瓜并称『三姐妹』作物（指豆类整体，不专指黑豆），拉丁美洲的黑豆汤与黑豆配饭把它带进了全世界的厨房。",
+        "mnemonic": "black bean 记画面：墨西哥卷饼里那一勺黑亮软糯的豆子，就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about grains and cereals showing the English word 'Black Bean' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "拉美菜与日常菜单高频词，超市罐头区常驻品种。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国的拉美餐饮让 black beans 成为日常词。",
+          "evidence": [
+            "美国墨西哥餐厅菜单上 black beans 是标配配菜",
+            "美国快餐的卷饼配料表里普遍有 black beans"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blæk bin",
+          "fastIpa": "blæk bin",
+          "notes": "black 读 /blæk/，æ 要张口；两词连读时 k 与 b 轻轻相连即可。"
+        },
+        "usageNotes": "注意中美『黑豆』所指不同：中文黑豆多指黑大豆（black soybean），美国菜单上的 black bean 是黑芸豆（black turtle bean），做 burrito 和黑豆汤的是后者。"
+      }
+    }
+  ]
+}

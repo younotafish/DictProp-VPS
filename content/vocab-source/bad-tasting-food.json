@@ -1,0 +1,1225 @@
+{
+  "id": "bad-tasting-food",
+  "accent": "amber",
+  "theme": "食物难吃",
+  "themeEn": "Bad-Tasting Food",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ac44d71000000001203d794?type=video&xsec_token=ABHLcmpa2YT3GjB7vYyWxNMVklA3Vz-7f1KnHvaUILOZA=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|食物难吃的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词头与释义无误，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "overcooked",
+      "chinese": "煮过头的",
+      "ipa": "ˌoʊvɚˈkʊkt",
+      "image": "vocab/bad-tasting-food/01.webp",
+      "analysis": {
+        "sense": "Cooked too long, so the food turns dry, tough, or mushy and loses its flavor.",
+        "definition": "Prepared with too much cooking time or heat; meat goes dry and chewy, vegetables collapse, and rice turns to mush.",
+        "examples": [
+          "The chicken was so overcooked it was dry and hard to chew.",
+          "Overcooked broccoli turns gray and mushy."
+        ],
+        "forms": [
+          "overcooks",
+          "overcooked",
+          "overcooking"
+        ],
+        "wordFamily": [
+          {
+            "word": "overcook",
+            "pos": "verb",
+            "chinese": "煮过头；烹调过度"
+          },
+          {
+            "word": "undercooked",
+            "pos": "adjective",
+            "chinese": "没煮熟的；夹生的"
+          }
+        ],
+        "synonyms": [
+          "overdone"
+        ],
+        "antonyms": [
+          "undercooked",
+          "perfectly cooked"
+        ],
+        "confusables": [
+          "undercooked"
+        ],
+        "history": "overcooked 是 over-（过度）加 cooked（煮熟的）的透明复合词，字面就是『煮过了头』；英语里 over- 能贴在许多动词前表示过头，如 overeat（吃太多）、oversleep（睡过头）。",
+        "mnemonic": "over 是『过头』，cooked 是『煮熟』：煮过了头，肉就柴了——overcooked。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Overcooked' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "厨房与餐厅里的日常说法，点评菜品时直接说 It's overcooked 就够了，不粗鲁也不正式。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式发音中 over- 的 -er 弱读成 /ɚ/，cook 读短音 /ʊ/。",
+          "evidence": [
+            "美国食谱与餐厅评价里高频出现 overcooked chicken / overcooked fish",
+            "美式读法 ˌoʊvɚˈkʊkt，词尾带 r 化弱音"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌoʊ vɚ ˈkʊkt",
+          "fastIpa": "ˌoʊvɚˈkʊkt",
+          "notes": "重音在 cook 上；over 的 -er 是非重读儿化 /ɚ/，轻轻带过；cooked 读 /kʊkt/ 一个音节，结尾 kt 收干净。"
+        },
+        "usageNotes": "海报标音是简化标音，本卡已按美式重标。overcooked 的反面是 undercooked（没熟）；在餐厅抱怨时 It's overcooked 是最直接的说法。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "unpalatable",
+      "chinese": "难吃的",
+      "ipa": "ʌnˈpælətəbəl",
+      "image": "vocab/bad-tasting-food/02.webp",
+      "analysis": {
+        "sense": "So unpleasant in taste that you can barely eat it; more broadly, hard to accept.",
+        "definition": "Having a very unpleasant flavor that makes food almost impossible to eat; figuratively, an idea or fact that is difficult to accept or swallow.",
+        "examples": [
+          "The sauce was so salty it made the whole dish unpalatable.",
+          "The medicine left an unpalatable taste in his mouth."
+        ],
+        "forms": [
+          "unpalatably"
+        ],
+        "wordFamily": [
+          {
+            "word": "palate",
+            "pos": "noun",
+            "chinese": "味觉；上颚"
+          },
+          {
+            "word": "palatable",
+            "pos": "adjective",
+            "chinese": "可口的；可接受的"
+          },
+          {
+            "word": "unpalatability",
+            "pos": "noun",
+            "chinese": "难吃；不可接受"
+          }
+        ],
+        "synonyms": [
+          "unsavory",
+          "disgusting"
+        ],
+        "antonyms": [
+          "palatable",
+          "delicious",
+          "tasty"
+        ],
+        "confusables": [
+          "palatable"
+        ],
+        "history": "源自 palate（上颚，引申为味觉）加否定前缀 un- 和后缀 -able，字面是『不合味觉的』；palate 来自拉丁语 palatum（口腔顶部），味觉的比喻由此而来。",
+        "mnemonic": "un-（不）+ palate（味觉）：入口就跟味觉打架的，就是 unpalatable。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Unpalatable' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "语气偏正式，多见于评论、书面表达和餐厅差评；日常口语里美国人更常说 gross、awful 或 inedible。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报把重读音节标成长音 [pee]，实际读短促的 /pæ/，本卡已重标。",
+          "evidence": [
+            "美国餐厅评论里形容菜品难吃的高级说法 unpalatable",
+            "美式读法 ʌnˈpælətəbəl，重音在 pal 上"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌn ˈpæ lə tə bəl",
+          "fastIpa": "ʌnˈpælətəbəl",
+          "notes": "重音在第二音节 pal，读 /pæ/ 嘴巴张开；后面的 -latable 全部弱化，别逐个音节读满。"
+        },
+        "usageNotes": "unpalatable 有两层：字面『难吃到吃不下』和比喻『难以接受』，如 an unpalatable truth（难以接受的事实）。语气比 awful 重、比 gross 文雅。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "tasteless",
+      "chinese": "没味道的",
+      "ipa": "ˈteɪstləs",
+      "image": "vocab/bad-tasting-food/03.webp",
+      "analysis": {
+        "sense": "Having almost no flavor at all; also, lacking good judgment or style.",
+        "definition": "Food with little or no taste — bland and unseasoned; about remarks or design, it means crude, offensive, or showing poor judgment.",
+        "examples": [
+          "The soup was completely tasteless — it needed salt and herbs.",
+          "The chicken was dry and tasteless."
+        ],
+        "forms": [
+          "tastelessly",
+          "tastelessness"
+        ],
+        "wordFamily": [
+          {
+            "word": "taste",
+            "pos": "noun",
+            "chinese": "味道；品味"
+          },
+          {
+            "word": "tasty",
+            "pos": "adjective",
+            "chinese": "美味的"
+          },
+          {
+            "word": "tasteful",
+            "pos": "adjective",
+            "chinese": "有品味的"
+          }
+        ],
+        "synonyms": [
+          "bland",
+          "flavorless",
+          "unseasoned"
+        ],
+        "antonyms": [
+          "tasty",
+          "flavorful",
+          "well-seasoned"
+        ],
+        "confusables": [
+          "tasteful"
+        ],
+        "history": "taste 加否定后缀 -less 构成，字面『没有味道』；taste 本身来自拉丁语 taxare（触摸、估量），经古法语进入英语，先有『品尝』后有『品味』，所以 tasteless 的两义同源。",
+        "mnemonic": "taste（味道）+ -less（没有）：一口下去什么味都没有，就是 tasteless。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Tasteless' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；说食物时是平实的『没味』，说玩笑和设计时则是『没品』，靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音是简化拼读式标音，本卡按标准美式 ˈteɪstləs 收录。",
+          "evidence": [
+            "美国人形容没调味的食物最直接的说法就是 tasteless",
+            "tasteless joke（没品的玩笑）是美式日常高频搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈteɪst ləs",
+          "fastIpa": "ˈteɪstləs",
+          "notes": "两音节；-less 弱读 /ləs/，别读成『莱斯』。"
+        },
+        "usageNotes": "本主题取『没味道』义。tasteless 的另一义是『没品味的』（a tasteless joke）；别和 tasteful（有品味的，正面）搞反：-less 是没有，-ful 是充满。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "bland",
+      "chinese": "淡而无味的",
+      "ipa": "blænd",
+      "image": "vocab/bad-tasting-food/04.webp",
+      "analysis": {
+        "sense": "Mild and unexciting in flavor — not spicy, not salty, not much of anything.",
+        "definition": "Food that lacks strong flavor, seasoning, or character; by extension, anything dull and uninteresting.",
+        "examples": [
+          "The hospital food was bland and underseasoned.",
+          "Add some chili — this sauce is too bland."
+        ],
+        "forms": [
+          "blander",
+          "blandest",
+          "blandly"
+        ],
+        "wordFamily": [
+          {
+            "word": "blandness",
+            "pos": "noun",
+            "chinese": "淡而无味；乏味"
+          }
+        ],
+        "synonyms": [
+          "tasteless",
+          "flavorless",
+          "dull"
+        ],
+        "antonyms": [
+          "flavorful",
+          "spicy",
+          "zesty"
+        ],
+        "confusables": [
+          "blend"
+        ],
+        "history": "源自拉丁语 blandus（温和的、讨好的），本义是『温和悦人』；进入英语后先指态度温和，后专指味道平淡到无聊——温和过头，就成了没味。",
+        "mnemonic": "bland 和 blend 只差一个字母：什么都 blend 在一起、谁也不突出，结果就是 bland 没味。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Bland' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，是『没味』里最温和的说法，不带恶心感；医生说的清淡饮食就是 a bland diet。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音 [bleend] 把 /æ/ 标成长音 e，是明显错误，本卡已重标。",
+          "evidence": [
+            "美国医疗饮食建议里的 bland diet（清淡饮食）",
+            "美国人日常吐槽没调味食物时常用 bland"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blænd",
+          "fastIpa": "blænd",
+          "notes": "单音节；a 读 /æ/，嘴巴张大，别按海报标音读成 /iː/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [bleend] 错误：a 读 /æ/ 不是 /iː/。bland 常与清淡饮食（a bland diet）连用，是本组『没味』词里最不带攻击性的一档。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "disgusting",
+      "chinese": "令人作呕的",
+      "ipa": "dɪsˈɡʌstɪŋ",
+      "image": "vocab/bad-tasting-food/05.webp",
+      "analysis": {
+        "sense": "So unpleasant in taste, smell, or appearance that it makes you feel sick.",
+        "definition": "Extremely unpleasant and revolting, especially food, smells, or sights that turn your stomach; also used for shocking behavior.",
+        "examples": [
+          "This milk smells disgusting — don't drink it.",
+          "The burger was so greasy and cold, it was disgusting."
+        ],
+        "forms": [
+          "disgustingly"
+        ],
+        "wordFamily": [
+          {
+            "word": "disgust",
+            "pos": "noun",
+            "chinese": "厌恶；作呕"
+          },
+          {
+            "word": "disgusted",
+            "pos": "adjective",
+            "chinese": "感到恶心的"
+          }
+        ],
+        "synonyms": [
+          "revolting",
+          "gross",
+          "repulsive"
+        ],
+        "antonyms": [
+          "delicious",
+          "appetizing",
+          "pleasant"
+        ],
+        "confusables": [
+          "disgusted"
+        ],
+        "history": "源自拉丁语 dis-（否定）加 gustus（味觉），经法语进入英语，字面是『违背味觉的』；与 gusto（兴致、津津有味）正好同根反义。",
+        "mnemonic": "dis-（坏）+ gust（味觉）：跟味觉对着干、吃一口就想吐的，就是 disgusting。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Disgusting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频，语气很重；当面说厨师的菜 disgusting 相当不留情面，抱怨行为（disgusting behavior）时也很常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音用 q 代替 /ɡ/ 且尾音失真，本卡按标准美式重标。",
+          "evidence": [
+            "美国日常口语里形容变质食物的标准重话 disgusting",
+            "短语 That's disgusting 是美式影视里的高频台词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪs ˈɡʌs tɪŋ",
+          "fastIpa": "dɪsˈɡʌstɪŋ",
+          "notes": "重音在第二音节；g 读浊音 /ɡ/，不要读成海报标音里的 q；-ting 读 /tɪŋ/，鼻音收尾。"
+        },
+        "usageNotes": "注意 -ing 与 -ed 的分工：食物 is disgusting（令人恶心），人 feels disgusted（感到恶心）。disgusting 是本主题里语气很重的一档。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "horrible",
+      "chinese": "糟糕的",
+      "ipa": "ˈhɔrəbəl",
+      "image": "vocab/bad-tasting-food/06.webp",
+      "analysis": {
+        "sense": "Very bad indeed — in this food context, tasting awful; in general, causing shock or fear.",
+        "definition": "Extremely unpleasant or bad in quality; said of food it means the taste is terrible, and more broadly it describes anything dreadful or shocking.",
+        "examples": [
+          "The fish tasted horrible — I couldn't finish it.",
+          "That was a horrible meal from start to finish."
+        ],
+        "forms": [
+          "horribly"
+        ],
+        "wordFamily": [
+          {
+            "word": "horror",
+            "pos": "noun",
+            "chinese": "恐怖"
+          },
+          {
+            "word": "horrific",
+            "pos": "adjective",
+            "chinese": "骇人的"
+          },
+          {
+            "word": "horribly",
+            "pos": "adverb",
+            "chinese": "糟糕地；非常"
+          }
+        ],
+        "synonyms": [
+          "awful",
+          "terrible",
+          "dreadful"
+        ],
+        "antonyms": [
+          "wonderful",
+          "delicious",
+          "lovely"
+        ],
+        "confusables": [
+          "horrific"
+        ],
+        "history": "源自拉丁语 horribilis（令人毛发竖立的），来自 horrere（颤抖、毛发直立）；本义是吓得汗毛竖起来，后弱化为日常口语里万能的『糟糕透顶』。",
+        "mnemonic": "horrible 和 horror 同根：吃到汗毛都要竖起来，就是 horrible。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Horrible' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语里的万能差评词，语气比 terrible 随意；正式写作里形容食物更常用 awful 或 dreadful。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音把中间音节压没了，美式读三音节且带 r 音，本卡已重标。",
+          "evidence": [
+            "美国人日常差评高频句 That was horrible",
+            "美式读法 ˈhɔrəbəl，hor- 带明显的 r 音"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhɔ rə bəl",
+          "fastIpa": "ˈhɔrəbəl",
+          "notes": "三音节，重音在第一音节；hor- 带 r 音 /hɔr/，中间弱读 /ə/，别读成两音节。"
+        },
+        "usageNotes": "海报 gloss『糟糕的』在本主题里就是『难吃极了』。horrible 是万能差评词：horrible food / weather / traffic 都行；形容恐怖场面则更常用 horrific。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "awful",
+      "chinese": "难吃的",
+      "ipa": "ˈɔfəl",
+      "image": "vocab/bad-tasting-food/07.webp",
+      "analysis": {
+        "sense": "Very bad or unpleasant — here, food that tastes terrible.",
+        "definition": "Extremely bad in quality or taste; also used as an intensifier in American speech, as in 'an awful lot.'",
+        "examples": [
+          "This coffee tastes awful — it's bitter and burnt.",
+          "We had an awful dinner at that place last night."
+        ],
+        "forms": [
+          "awfully"
+        ],
+        "wordFamily": [
+          {
+            "word": "awe",
+            "pos": "noun",
+            "chinese": "敬畏"
+          },
+          {
+            "word": "awesome",
+            "pos": "adjective",
+            "chinese": "极好的（口语）"
+          }
+        ],
+        "synonyms": [
+          "horrible",
+          "terrible",
+          "dreadful"
+        ],
+        "antonyms": [
+          "great",
+          "delicious",
+          "wonderful"
+        ],
+        "confusables": [
+          "awesome"
+        ],
+        "history": "由 awe（敬畏）加 -ful 构成，最初是『令人敬畏的』；19 世纪起在口语里弱化为『糟糕的』，而它的亲戚 awesome 却沿另一条路变成了『极好的』，成了一对同根反义词。",
+        "mnemonic": "awful 里有个 awe：原本是敬畏到发抖，现在是难吃到发抖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Awful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频的万能差评词；awfully 在口语里还常作程度副词，相当于 very。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；作程度副词的 awfully（an awful lot）在美式口语里尤其常见。海报标音把词尾 -ful 误写成 t，本卡已重标。",
+          "evidence": [
+            "美式口语高频句 an awful lot / awfully good",
+            "美国人形容难吃的食物最顺口的差评词之一 awful"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔ fəl",
+          "fastIpa": "ˈɔfəl",
+          "notes": "两音节；aw 读 /ɔ/，-ful 弱读 /fəl/，结尾是 l 不是 t。"
+        },
+        "usageNotes": "⚠️ 海报标音词尾误作 t，awful 结尾是 /fəl/。gloss『难吃的』是本主题语境义；awful 本身是万能差评词，其他方面的坏也用它。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "nasty",
+      "chinese": "恶心的",
+      "ipa": "ˈnæsti",
+      "image": "vocab/bad-tasting-food/08.webp",
+      "analysis": {
+        "sense": "Very unpleasant — food that tastes or smells bad, and more broadly anything dirty, mean, or dangerous.",
+        "definition": "Disgusting in taste, smell, or appearance; also used for unkind behavior, bad weather, and serious injuries or illnesses.",
+        "examples": [
+          "There's a nasty taste in this water.",
+          "The leftovers had a nasty smell, so we threw them out."
+        ],
+        "forms": [
+          "nastier",
+          "nastiest",
+          "nastily"
+        ],
+        "wordFamily": [
+          {
+            "word": "nastiness",
+            "pos": "noun",
+            "chinese": "恶心；恶毒"
+          }
+        ],
+        "synonyms": [
+          "disgusting",
+          "gross",
+          "foul"
+        ],
+        "antonyms": [
+          "pleasant",
+          "lovely",
+          "tasty"
+        ],
+        "confusables": [
+          "tasty"
+        ],
+        "history": "来源不确定，可能来自荷兰语 nestig（脏的）或法语 nastif；14 世纪进入英语时就指『脏污不堪』，后扩展到味道、气味、脾气和伤势，是英语里覆盖面最广的贬义词之一。",
+        "mnemonic": "nasty 和 tasty 只差一个字母：t 掉了，美味就变恶心——拼写时千万别写错。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Nasty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频，语气直接；a nasty taste / smell 是形容食物变质怪味最顺口的搭配之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音把 /æ/ 写成了 aɪ，本卡按美式 ˈnæsti 收录。",
+          "evidence": [
+            "美国人形容怪味、臭味最顺口的词之一就是 nasty",
+            "a nasty cold / a nasty cut 是美式日常高频搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈnæs ti",
+          "fastIpa": "ˈnæsti",
+          "notes": "重音在第一音节；a 读短促的 /æ/，不是海报标音里的 /aɪ/。"
+        },
+        "usageNotes": "nasty 的地盘很大：怪味（nasty taste）、臭味、坏天气、恶毒的话、严重的伤（a nasty cut）都能用；在本主题里就是『恶心的（味道）』。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "repulsive",
+      "chinese": "令人反感的",
+      "ipa": "rɪˈpʌlsɪv",
+      "image": "vocab/bad-tasting-food/09.webp",
+      "analysis": {
+        "sense": "Causing a strong feeling of disgust; pushing people away by being deeply unpleasant.",
+        "definition": "Extremely unpleasant in a way that makes you want to turn away; used for appearances, smells, and above all for behavior and character that provoke disgust and rejection.",
+        "examples": [
+          "Most people find the smell of rotten eggs repulsive.",
+          "His repulsive behavior at dinner embarrassed the whole table."
+        ],
+        "forms": [
+          "repulsively",
+          "repulsiveness"
+        ],
+        "wordFamily": [
+          {
+            "word": "repel",
+            "pos": "verb",
+            "chinese": "击退；使厌恶"
+          },
+          {
+            "word": "repulsion",
+            "pos": "noun",
+            "chinese": "厌恶；排斥力"
+          }
+        ],
+        "synonyms": [
+          "revolting",
+          "disgusting",
+          "offensive"
+        ],
+        "antonyms": [
+          "attractive",
+          "appealing",
+          "charming"
+        ],
+        "confusables": [
+          "repellent",
+          "impulsive"
+        ],
+        "history": "源自拉丁语 repellere（推回、击退），由 re-（回）加 pellere（推）构成；物理上的『推开』引申为心理上的『厌恶推开』，物理学里的 repulsion（斥力）与它同源。",
+        "mnemonic": "re-（往回）+ pulse（推）：repulsive 就像磁铁同极相斥，人还没靠近就被『推』走了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Repulsive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "语气强但比 revolting 略正式，书面口语皆可；更多用于行为、性格、气味，形容长相时是非常严厉的评判。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；本主题海报标音缺了首音节且尾音失真，本卡按标准美式读法订正为 rɪˈpʌlsɪv。",
+          "evidence": [
+            "美国评论与日常用语中形容行为令人厌恶的标准词",
+            "物理学术语 repulsion（斥力）与日常义同源，美国学生课堂里会遇到"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈpʌl sɪv",
+          "fastIpa": "rɪˈpʌlsɪv",
+          "notes": "重音在第二音节；-pul- 读短音 /ʌ/，词尾 -sive 读 /sɪv/ 不要拉长。"
+        },
+        "usageNotes": "repulsive 形容食物时分量很重：不只是难吃，而是气味或样子令人反感、想躲开。它与 revolting 的区别是：repulsive 偏性质上的厌恶，revolting 偏生理上的作呕。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "distasteful",
+      "chinese": "不合口味的",
+      "ipa": "dɪsˈteɪstfəl",
+      "image": "vocab/bad-tasting-food/10.webp",
+      "analysis": {
+        "sense": "Unpleasant to your taste or feelings; food or remarks that you find offensive or off-putting.",
+        "definition": "Causing dislike because it goes against your taste — literally a flavor you don't enjoy, and more commonly, behavior or remarks considered offensive or in poor taste.",
+        "examples": [
+          "The bitter, metallic flavor was distasteful to most of the kids.",
+          "He made a distasteful joke at the dinner table."
+        ],
+        "forms": [
+          "distastefully"
+        ],
+        "wordFamily": [
+          {
+            "word": "distaste",
+            "pos": "noun",
+            "chinese": "厌恶；不喜欢"
+          },
+          {
+            "word": "taste",
+            "pos": "noun",
+            "chinese": "味道；品味"
+          }
+        ],
+        "synonyms": [
+          "unpleasant",
+          "offensive",
+          "unsavory"
+        ],
+        "antonyms": [
+          "pleasant",
+          "appealing",
+          "tasteful"
+        ],
+        "confusables": [
+          "tasteful"
+        ],
+        "history": "dis-（否定）加 taste 派生：先有 distaste（不喜欢、厌恶），再派生出 distasteful；字面是『让味觉和品味都不舒服』，言行义后来居上成了常用义。",
+        "mnemonic": "dis- + taste：跟 taste 对着干的味道和言行，就是 distasteful。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Distasteful' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "语气比 gross 文雅，多见于评论与较正式的表达；日常抱怨食物难吃时美国人更常说 gross 或 awful。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音把 -ful 的弱读音节压成了 [fl]，本卡按 dɪsˈteɪstfəl 收录。",
+          "evidence": [
+            "美国评论里 distasteful remarks（令人反感的言论）是常见搭配",
+            "美式读法中 taste 读 /teɪst/ 双元音滑到位"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪs ˈteɪst fəl",
+          "fastIpa": "dɪsˈteɪstfəl",
+          "notes": "重音在 taste 上；词尾 -ful 读 /fəl/，中间有个弱读的 /ə/，别读成 [fl] 一带而过。"
+        },
+        "usageNotes": "海报 gloss『不合口味的』抓住了字面义；distasteful 在真实语境里更多形容言行『令人反感、没品味』，纯说食物味道时反而少见，知道即可。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "unappetizing",
+      "chinese": "引不起食欲的",
+      "ipa": "ʌnˈæpəˌtaɪzɪŋ",
+      "image": "vocab/bad-tasting-food/11.webp",
+      "analysis": {
+        "sense": "Food that looks or smells so unappealing that it takes away your desire to eat it.",
+        "definition": "Not appetizing — food whose appearance, smell, or texture makes you not want to eat it, whatever it might actually taste like.",
+        "examples": [
+          "The gray, watery stew looked totally unappetizing.",
+          "Cold fries are soggy and unappetizing."
+        ],
+        "forms": [
+          "unappetizingly"
+        ],
+        "wordFamily": [
+          {
+            "word": "appetite",
+            "pos": "noun",
+            "chinese": "食欲"
+          },
+          {
+            "word": "appetizing",
+            "pos": "adjective",
+            "chinese": "开胃的；诱人的"
+          },
+          {
+            "word": "appetizer",
+            "pos": "noun",
+            "chinese": "开胃菜；前菜"
+          }
+        ],
+        "synonyms": [
+          "unappealing",
+          "off-putting",
+          "unsavory"
+        ],
+        "antonyms": [
+          "appetizing",
+          "mouthwatering",
+          "tempting"
+        ],
+        "confusables": [
+          "appetizing"
+        ],
+        "history": "un- 加 appetizing（开胃的），而 appetizing 来自 appetite（食欲），源头是拉丁语 appetere（渴望、追求）；字面就是『勾不起渴望』。",
+        "mnemonic": "un-（不）+ appetizing（开胃的）：看一眼食欲就没了，就是 unappetizing。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Unappetizing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，是评价食物卖相时最标准的说法；语气客观，不带作呕感。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "拼写用 -izing 是美式（英式多写 unappetising）；词本身美英都用，本卡按美式拼写与读法收录。",
+          "evidence": [
+            "美式菜单与评论里 unappetizing 是形容卖相差的标准词",
+            "美式拼写 -ize 对比英式 -ise"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌn ˈæ pə ˌtaɪ zɪŋ",
+          "fastIpa": "ʌnˈæpəˌtaɪzɪŋ",
+          "notes": "重音在 ap-；-tizing 读 /taɪzɪŋ/，z 音要浊化，别读成 s。"
+        },
+        "usageNotes": "unappetizing 批的是卖相和气味『引不起食欲』，还没入口；真吃到嘴里难吃，用 awful / disgusting 更准。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "inedible",
+      "chinese": "不能吃的",
+      "ipa": "ɪnˈɛdəbəl",
+      "image": "vocab/bad-tasting-food/12.webp",
+      "analysis": {
+        "sense": "Not fit or safe to eat — something that cannot be eaten at all.",
+        "definition": "Impossible or unsafe to eat, either because it is not food, it has spoiled, or it is cooked so badly that eating it is out of the question.",
+        "examples": [
+          "The chicken was so burnt it was basically inedible.",
+          "These mushrooms are inedible — they're poisonous."
+        ],
+        "forms": [
+          "inedibility"
+        ],
+        "wordFamily": [
+          {
+            "word": "edible",
+            "pos": "adjective",
+            "chinese": "可食用的"
+          },
+          {
+            "word": "edibility",
+            "pos": "noun",
+            "chinese": "可食性"
+          }
+        ],
+        "synonyms": [
+          "uneatable",
+          "unfit to eat"
+        ],
+        "antonyms": [
+          "edible",
+          "safe to eat"
+        ],
+        "confusables": [
+          "edible"
+        ],
+        "history": "in-（否定）加 edible（可食用的），edible 来自拉丁语 edere（吃）；字面就是『吃不得』——不是难吃，而是根本不能进嘴。",
+        "mnemonic": "in-（不）+ edible（可食用的）：inedible 不是难吃的问题，是压根不能吃。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Inedible' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，食品安全语境里的标准词；夸张抱怨厨艺时也会说 This is inedible!"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音是简化标音，本卡按标准美式 ɪnˈɛdəbəl 重标。",
+          "evidence": [
+            "美国食品安全语境里 inedible 是标准词，如 inedible parts（不可食部分）",
+            "美国人夸张抱怨食物时常说 This is inedible"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈɛ də bəl",
+          "fastIpa": "ɪnˈɛdəbəl",
+          "notes": "重音在第二音节 ed-，读 /ɛ/；三处元音都短促，别拖长。"
+        },
+        "usageNotes": "inedible 与 unpalatable 别混：inedible 是『不能吃』（有毒、变质、根本不是食物），unpalatable 是『难吃到吃不下』，程度和性质都不同。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "yucky",
+      "chinese": "恶心的",
+      "ipa": "ˈjʌki",
+      "image": "vocab/bad-tasting-food/13.webp",
+      "analysis": {
+        "sense": "Informal and a little childish: disgusting, especially food that tastes, looks, or feels gross.",
+        "definition": "A playful, informal word for something unpleasant to eat, touch, or look at — the word kids reach for when food is gross.",
+        "examples": [
+          "The slimy texture made the pudding taste yucky.",
+          "I'm not eating that — it looks yucky."
+        ],
+        "forms": [
+          "yuckier",
+          "yuckiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "yuck",
+            "pos": "interjection",
+            "chinese": "呸；恶心"
+          },
+          {
+            "word": "yuck",
+            "pos": "noun",
+            "chinese": "令人作呕的东西"
+          }
+        ],
+        "synonyms": [
+          "gross",
+          "icky",
+          "disgusting"
+        ],
+        "antonyms": [
+          "yummy",
+          "delicious",
+          "tasty"
+        ],
+        "confusables": [
+          "yummy"
+        ],
+        "history": "来自感叹词 yuck（恶心时发出的声音），20 世纪美国口语里先有 yuck，后派生出形容词 yucky；是拟声式的嫌弃声变成了词。",
+        "mnemonic": "yucky 来自你吃到怪味时脱口而出的 yuck：先有那声嫌弃，才有这个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Yucky' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "儿童和家庭口语味很浓，带点俏皮；正式差评里不会用 yucky，美国人跟孩子说话时最常用。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "yuck / yucky 是地道的美式口语创造，美国儿童节目和家庭对话里极常见，后传到其他英语地区。",
+          "evidence": [
+            "美国孩子拒绝食物时的经典台词就是 Yuck! / That's yucky",
+            "反义词 yummy 同为美式儿童口语高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈjʌ ki",
+          "fastIpa": "ˈjʌki",
+          "notes": "两音节；y 读 /j/，u 读短音 /ʌ/；海报标音把词尾 i 误写成 l，本卡按 ˈjʌki 收录。"
+        },
+        "usageNotes": "⚠️ 海报标音词尾失真，正确读法是 /ˈjʌki/。yucky 的反义词是同样孩子气的 yummy（好吃的），一对一起记最牢。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "gross",
+      "chinese": "恶心的",
+      "ipa": "ɡroʊs",
+      "image": "vocab/bad-tasting-food/14.webp",
+      "analysis": {
+        "sense": "Disgusting — food, smells, or sights that make you want to turn away; classic American casual speech.",
+        "definition": "Extremely unpleasant to taste, smell, see, or touch; in casual American English the default word for 'that's disgusting,' especially among kids.",
+        "examples": [
+          "Gross! There's a hair in my soup.",
+          "The fish had a gross, slimy texture."
+        ],
+        "forms": [
+          "grosser",
+          "grossest",
+          "grossly"
+        ],
+        "wordFamily": [
+          {
+            "word": "gross out",
+            "pos": "phrasal verb",
+            "chinese": "使作呕；恶心到"
+          },
+          {
+            "word": "grossness",
+            "pos": "noun",
+            "chinese": "粗俗；恶心"
+          }
+        ],
+        "synonyms": [
+          "disgusting",
+          "yucky",
+          "nasty"
+        ],
+        "antonyms": [
+          "pleasant",
+          "delicious",
+          "appealing"
+        ],
+        "confusables": [
+          "gloss"
+        ],
+        "history": "源自拉丁语 grossus（粗的、厚的），经法语进入英语，本义是『粗大』；财务义（总收入）和数量义（一罗＝144）都从『大』来，20 世纪美国口语又从『粗鄙』滑向『恶心』，成了今天最常用的义。",
+        "mnemonic": "gross 的口语义就记一个画面：美国小孩看到恶心食物的第一反应——Gross! 说出口就是这个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Gross' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语的招牌差评词，单独一个 Gross! 就能完成评价；正式场合和写作里改用 disgusting。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "『恶心』这个口语义是美国英语的招牌用法，尤见于儿童与青少年口语，如今全球都懂，但在美国最日常。",
+          "evidence": [
+            "美国影视里孩子对食物的经典反应 Gross!",
+            "动词短语 gross out（恶心到某人）是美式口语特产"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɡroʊs",
+          "fastIpa": "ɡroʊs",
+          "notes": "单音节；o 读双元音 /oʊ/，从 /o/ 滑向 /ʊ/；海报标音首元音写偏了，应是 /oʊ/ 不是 /e/。"
+        },
+        "usageNotes": "gross 在工资和账单里是『总的』（gross pay 毛收入），别看到就想到恶心；在本主题里它就是最口语的『恶心』，单说一个 Gross! 就能完成差评。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "moldy",
+      "chinese": "发霉的",
+      "ipa": "ˈmoʊldi",
+      "image": "vocab/bad-tasting-food/15.webp",
+      "analysis": {
+        "sense": "Covered with mold — the green, white, or black fuzzy growth that appears on old bread, cheese, and fruit.",
+        "definition": "Having mold growing on it; moldy food shows visible fuzzy patches and usually smells musty, and most of it should be thrown away whole.",
+        "examples": [
+          "The bread is moldy — throw the whole loaf out.",
+          "Moldy cheese smells strong and sour."
+        ],
+        "forms": [
+          "moldier",
+          "moldiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "mold",
+            "pos": "noun",
+            "chinese": "霉菌；模具"
+          },
+          {
+            "word": "mold",
+            "pos": "verb",
+            "chinese": "发霉；塑造"
+          }
+        ],
+        "synonyms": [
+          "mildewed"
+        ],
+        "antonyms": [
+          "fresh",
+          "clean"
+        ],
+        "confusables": [
+          "mildly"
+        ],
+        "history": "mold（霉菌）与 mold（泥土、松土）同源，都来自古英语 molde（土）；模具义的 mold 则源自拉丁语 modulus（模子），是同形异源词——发霉义的 moldy 专指长霉这一件事。",
+        "mnemonic": "mold 是霉菌本体：食物表面被 mold 占领，就是 moldy 发霉了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Moldy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，食品安全内容里是标准说法。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "拼写是明确的美式：美国写 mold / moldy，英国写 mould / mouldy；本卡按美式拼写收录。海报标音字符失真严重，本卡已重标。",
+          "evidence": [
+            "美式拼写 moldy 对比英式 mouldy",
+            "美国人形容发霉面包的标准说法 moldy bread"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmoʊl di",
+          "fastIpa": "ˈmoʊldi",
+          "notes": "两音节；o 读双元音 /oʊ/，别按海报标音读成 /e/；-dy 读 /di/。"
+        },
+        "usageNotes": "⚠️ 海报标音是全帖失真最大的一条，与真实读法 ˈmoʊldi 几乎对不上，以本卡为准。moldy 专指长霉，别和 stale（不新鲜但没长霉）混用。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "stale",
+      "chinese": "不新鲜的",
+      "ipa": "steɪl",
+      "image": "vocab/bad-tasting-food/16.webp",
+      "analysis": {
+        "sense": "Food, especially bread, that is no longer fresh and has become dry, hard, or flat-tasting from sitting out.",
+        "definition": "No longer fresh — bread and baked goods that have dried out, chips that have gone soft, or drinks that have lost their fizz.",
+        "examples": [
+          "This bread is stale — let's toast it instead.",
+          "The chips went stale after the bag was left open."
+        ],
+        "forms": [
+          "staler",
+          "stalest"
+        ],
+        "wordFamily": [
+          {
+            "word": "staleness",
+            "pos": "noun",
+            "chinese": "不新鲜；陈腐"
+          }
+        ],
+        "synonyms": [
+          "old",
+          "day-old",
+          "hard"
+        ],
+        "antonyms": [
+          "fresh",
+          "crisp"
+        ],
+        "confusables": [
+          "state"
+        ],
+        "history": "源自中古英语 stale，可能来自古法语 estal（停留、静止的位置）：放着不动、放久了的东西，自然就 stale 了——词源本身就是『放陈了』。",
+        "mnemonic": "stale 和 stay 是邻居感觉：面包在柜台上 stay 太久，就 stale 了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Stale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语常用；对象主要是面包、薯片、啤酒等『走气、变陈』的食物，不是腐烂发臭。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音与标准美式读法一致，是全帖少数标对的词。",
+          "evidence": [
+            "美国人形容隔夜面包和薯片最常用的词就是 stale",
+            "stale air（不流通的空气）也是美式日常搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "steɪl",
+          "fastIpa": "steɪl",
+          "notes": "单音节；a 读双元音 /eɪ/，滑到位再收 l。"
+        },
+        "usageNotes": "stale 的对象通常是面包、薯片、饼干这类『放久变干变软』的食物；肉类变质用 spoiled / rancid，别混。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "rancid",
+      "chinese": "酸败的；腐臭的",
+      "ipa": "ˈrænsɪd",
+      "image": "vocab/bad-tasting-food/17.webp",
+      "analysis": {
+        "sense": "Oils, butter, and nuts that have oxidized and developed a sharp, stale, unpleasant smell and taste — the specific spoilage of fats.",
+        "definition": "Describes fatty foods that have gone bad through oxidation: rancid oil, butter, or nuts smell sharp and paint-like and taste bitter and stale.",
+        "examples": [
+          "The olive oil smells rancid — don't cook with it.",
+          "Rancid nuts ruined the whole batch of cookies."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "rancidity",
+            "pos": "noun",
+            "chinese": "酸败；哈喇味"
+          }
+        ],
+        "synonyms": [
+          "oxidized",
+          "stale",
+          "spoiled"
+        ],
+        "antonyms": [
+          "fresh",
+          "clean-tasting"
+        ],
+        "confusables": [
+          "rapid"
+        ],
+        "history": "源自拉丁语 rancidus（发臭的、酸败的），来自 rancere（变臭）；它从一开始就专指油脂变坏的那种刺鼻哈喇味，是食品科学沿用至今的专词。",
+        "mnemonic": "rancid 专攻油脂：油、坚果放久了冒出的『哈喇味』，就是 rancid 的名片味道。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Rancid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语与食品专业都用；日常说食用油、坚果坏了，rancid 是最准确的词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音把 /æ/ 标成长音 e，本卡按 ˈrænsɪd 收录。",
+          "evidence": [
+            "美国食品安全科普里 rancid oil / rancid butter 是固定说法",
+            "美式读法中 ran- 读 /ræn/，嘴巴张开"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈræn sɪd",
+          "fastIpa": "ˈrænsɪd",
+          "notes": "重音在第一音节；a 读 /æ/ 嘴巴张开，不是海报标音里的长音 e。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『腐臭的』太宽：rancid 专指油脂酸败（黄油、坚果、油），肉蛋腐烂多用 rotten / spoiled，本卡 gloss 已订正为『酸败的；腐臭的』。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "soggy",
+      "chinese": "湿软的",
+      "ipa": "ˈsɑɡi",
+      "image": "vocab/bad-tasting-food/18.webp",
+      "analysis": {
+        "sense": "Food that has soaked up too much water and gone soft and limp — fries that lost their crunch, cereal drowned in milk, bread gone wet.",
+        "definition": "Wet and soft in an unpleasant way because of absorbed liquid; soggy food has lost the crisp or firm texture it should have.",
+        "examples": [
+          "The fries got soggy on the way home.",
+          "Nobody likes soggy cereal."
+        ],
+        "forms": [
+          "soggier",
+          "soggiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "sog",
+            "pos": "verb",
+            "chinese": "浸透"
+          }
+        ],
+        "synonyms": [
+          "mushy",
+          "waterlogged",
+          "limp"
+        ],
+        "antonyms": [
+          "crisp",
+          "crunchy",
+          "dry"
+        ],
+        "confusables": [
+          "doggy"
+        ],
+        "history": "soggy 来自 sog（浸透、湿透），可能源自斯堪的纳维亚语表示『下沉、浸水』的词；食物吸饱了水往下沉、变软塌，就是 soggy 的画面。",
+        "mnemonic": "sog 是『泡透』：薯条在汤汁里泡透、塌下来，就是 soggy 受潮了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Soggy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，形容食物受潮变软是美国人最自然的说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音的元音不准，美式读 /ɑ/，本卡按 ˈsɑɡi 收录。",
+          "evidence": [
+            "美国人吐槽外卖薯条和麦片最常用的词就是 soggy",
+            "美式读法中 so- 读 /sɑ/，嘴巴张开"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɑ ɡi",
+          "fastIpa": "ˈsɑɡi",
+          "notes": "两音节，重音在第一音节；o 读 /ɑ/ 嘴巴张开，别读成 /ʊ/。"
+        },
+        "usageNotes": "soggy 的反义词是 crispy / crunchy：该脆的东西湿软了才叫 soggy。它和 stale 常结伴出现，但 stale 强调放久，soggy 强调吸水。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "burnt",
+      "chinese": "烧焦的",
+      "ipa": "bɝnt",
+      "image": "vocab/bad-tasting-food/19.webp",
+      "analysis": {
+        "sense": "Food that has been burned by too much heat, with a blackened, bitter surface — the adjective form Americans use for toast and scorched flavors.",
+        "definition": "Damaged or blackened by too much heat or fire, especially food cooked too long until its surface chars; burnt is the adjective form, while burned is the usual American verb form.",
+        "examples": [
+          "The toast is burnt on the bottom and tastes bitter.",
+          "Burnt ends are the caramelized, crispy cubes cut from a smoked brisket."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "burn",
+            "pos": "verb",
+            "chinese": "燃烧；烧焦"
+          },
+          {
+            "word": "burned",
+            "pos": "adjective",
+            "chinese": "烧焦的（美式动词形式亦用此形）"
+          },
+          {
+            "word": "sunburn",
+            "pos": "noun",
+            "chinese": "晒伤"
+          }
+        ],
+        "synonyms": [
+          "scorched",
+          "charred"
+        ],
+        "antonyms": [
+          "raw",
+          "undercooked"
+        ],
+        "confusables": [],
+        "history": "burned 是 burn 的过去式和过去分词：burn 来自古英语两个原本不同的动词（不及物的 byrnan 与及物的 bærnan），又受古诺斯语 brenna 影响；更深层的来源未定论。burnt 是更古老的过去分词形式，16 世纪后在动词位置上逐渐被规则化的 burned 取代。",
+        "mnemonic": "burnt 是 burn 更古老的过去分词：吐司边缘焦黑发苦的那股味，就是 burnt 的味道。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bad-tasting food showing the English word 'Burnt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "厨房里的日常词；美式里 burnt 主要作形容词贴在食物前（burnt toast），说『我把吐司烧糊了』这个动作则多用 burned。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "关键差异在动词与形容词的分工：美式英语动词过去式/过去分词多用 burned（I burned the toast），burnt 在美式里主要作形容词（burnt toast、burnt orange）；英式英语里 burnt 作动词形式也很常见。整体属英美共享词，只是偏好不同，故标 shared。海报标音 [ba:nt] 是英式读法，本卡按美式 bɝnt 收录。",
+          "evidence": [
+            "Merriam-Webster 指出 burned 在美式英语中更常见，burnt 多作形容词",
+            "美式固定搭配 burnt ends（焦香烤肉块）、burnt orange（焦橙色）保留 burnt"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɝnt",
+          "fastIpa": "bɝnt",
+          "notes": "单音节；ɝ 是重读儿化元音，舌尖卷起一次到位；词尾 -nt 收干净，不要加元音。海报标音是英式读法（无 r 音、长 a），美式要读出 r 音。"
+        },
+        "usageNotes": "记住美式分工：动词用 burned（I burned the toast），形容食物状态时 burnt 和 burned 都行，burnt 更像状态标签（burnt toast）。《味道与质地》主题里有一张 burned 卡，讲的是同一个烧焦义，两张卡配合看，动词与形容词的用法就分清了。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1469 @@
+{
+  "id": "food-texture",
+  "accent": "indigo",
+  "theme": "食物口感",
+  "themeEn": "Food Texture",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6abc6dbd00000000150087f7?type=video&xsec_token=ABQL_FnboaISjZjaBRq_ZUcemIAeOU5yN72g0jqlR1I1A=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|食物口感的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处字符失真、个别释义汉字错置，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "dry",
+      "chinese": "干的",
+      "ipa": "draɪ",
+      "image": "vocab/food-texture/01.webp",
+      "analysis": {
+        "sense": "Food that lacks moisture or juice — sometimes pleasantly crisp, more often tough, stale, or hard to swallow.",
+        "definition": "Containing little or no moisture or juice; of cake, meat or bread, not moist or juicy, often in a disappointing way.",
+        "examples": [
+          "The chicken came out dry, so we added extra sauce.",
+          "This cake is a little dry — it needs more butter."
+        ],
+        "forms": [
+          "drier",
+          "driest"
+        ],
+        "wordFamily": [
+          {
+            "word": "dry",
+            "pos": "verb",
+            "chinese": "弄干；晾干"
+          },
+          {
+            "word": "dryness",
+            "pos": "noun",
+            "chinese": "干燥；干巴巴"
+          }
+        ],
+        "synonyms": [
+          "dried-out",
+          "parched"
+        ],
+        "antonyms": [
+          "moist",
+          "juicy"
+        ],
+        "confusables": [],
+        "history": "源自古英语 dryge（干的、无水的），与 drought（干旱）同源；本义就是『没有水』，用在食物上专指缺少水分和汁水，蛋糕发干、肉烤老了都用它。",
+        "mnemonic": "dry 和 drought 同根：干旱的土地没有一滴水，dry 的食物也一样干巴巴。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Dry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "餐桌上最直接的评价词；说肉或蛋糕 dry 是明确的差评，说酒 dry 则是中性的『不甜』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国食谱里 dry 与 moist 是固定反义对，葡萄酒的 dry（不甜）义两地也都用。",
+          "evidence": [
+            "美国菜单和食谱里 dry 与 moist 成对出现",
+            "葡萄酒语境 dry（不甜）英美通用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "draɪ",
+          "fastIpa": "draɪ",
+          "notes": "单音节；aɪ 双元音从 a 滑到 ɪ，一口气读完，别拖成长音。"
+        },
+        "usageNotes": "⚠️ dry 在食物上有两副面孔：说肉、蛋糕是差评（干巴巴）；说葡萄酒 dry 是『不甜』，是中性术语。本主题取口感义，与 moist 正相对。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "moist",
+      "chinese": "湿润的",
+      "ipa": "mɔɪst",
+      "image": "vocab/food-texture/02.webp",
+      "analysis": {
+        "sense": "Pleasantly wet in a soft way — food that is juicy-soft and not dry, especially cakes and roasted meats.",
+        "definition": "Slightly wet in an appealing way; of food, soft and juicy rather than dry, without being soggy or dripping.",
+        "examples": [
+          "The banana bread stayed moist for three days.",
+          "A moist turkey is the goal of every Thanksgiving cook."
+        ],
+        "forms": [
+          "moister",
+          "moistest"
+        ],
+        "wordFamily": [
+          {
+            "word": "moisture",
+            "pos": "noun",
+            "chinese": "水分；湿气"
+          },
+          {
+            "word": "moisten",
+            "pos": "verb",
+            "chinese": "使湿润"
+          }
+        ],
+        "synonyms": [
+          "damp"
+        ],
+        "antonyms": [
+          "dry",
+          "dried-out"
+        ],
+        "confusables": [
+          "soggy"
+        ],
+        "history": "源自古法语 moiste（湿润的），可能与拉丁语 mucidus（黏湿的）有关；14 世纪进入英语后一直专指『恰到好处的湿』，与中性的 wet、过湿的 soggy 相对。",
+        "mnemonic": "moist 里 oi 的滑润感：蛋糕咬下去润润的、软软的，就是 moist。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Moist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "食谱和食品包装高频词；夸蛋糕和烤肉时用 moist 最贴切，是烘焙食谱里的标准褒义词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国感恩节火鸡和烘焙文化里 moist 是出现频率最高的口感褒义词之一。",
+          "evidence": [
+            "美国食谱常用 moist cake / moist turkey",
+            "感恩节火鸡讨论里 moist 是关键词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mɔɪst",
+          "fastIpa": "mɔɪst",
+          "notes": "单音节；ɔɪ 双元音要滑开，结尾 st 收干净，别吞掉 t。"
+        },
+        "usageNotes": "moist 是褒义的『湿润』：程度刚好。再湿一档变 soggy（湿软塌），说食物时别混。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "crispy",
+      "chinese": "酥脆的",
+      "ipa": "ˈkrɪspi",
+      "image": "vocab/food-texture/03.webp",
+      "analysis": {
+        "sense": "Thin and brittle, breaking with a light crunch when bitten — the thin, shattering kind of crisp.",
+        "definition": "Pleasantly thin, dry and easily broken, making a sharp cracking sound when bitten, like fried chicken skin or a thin cracker.",
+        "examples": [
+          "The fried chicken skin is golden and crispy.",
+          "Bake the fries a little longer so they get crispy."
+        ],
+        "forms": [
+          "crispier",
+          "crispiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "crisp",
+            "pos": "adjective",
+            "chinese": "酥脆的；清脆的"
+          },
+          {
+            "word": "crispiness",
+            "pos": "noun",
+            "chinese": "酥脆度"
+          },
+          {
+            "word": "crisp up",
+            "pos": "phrasal verb",
+            "chinese": "烤/炸到酥脆"
+          }
+        ],
+        "synonyms": [
+          "crisp",
+          "crunchy"
+        ],
+        "antonyms": [
+          "soggy",
+          "soft"
+        ],
+        "confusables": [
+          "crunchy"
+        ],
+        "history": "crispy 是 crisp 加 -y：crisp 来自古英语 crisp『卷曲的』，源自拉丁语 crispus『卷曲的、起皱的』——最早形容头发和布料的卷曲，后来转指『干而易碎』，19 世纪起在食物语境里定型为『酥脆』，crispy 随之成为菜单上的常用形。",
+        "mnemonic": "crispy 是薄脆：一咬『咔』地碎成片——想象薯片在嘴里裂开的画面。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Crispy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "菜单和食品包装上的高频词，KFC 式的 crispy chicken 就是美国人最熟悉的搭配；日常聊天夸口感也用它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；注意名词分工是英美差异：薯片在美式叫 chips、英式叫 crisps，但形容词 crispy 两边完全一致。",
+          "evidence": [
+            "美式菜单 crispy fried chicken 全球通用",
+            "英式名词 crisps ≠ 美式 chips，但 crispy 本身无差异"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkrɪs pi",
+          "fastIpa": "ˈkrɪspi",
+          "notes": "重音在第一音节；ɪ 短促；中间 sp 连读不要加元音读成『克斯比』。"
+        },
+        "usageNotes": "crispy vs crunchy 是本主题的经典易混对：crispy = 薄、轻、易碎（薯片、炸鸡皮、天妇罗面衣），crunchy = 厚、硬、耐嚼（坚果、生胡萝卜、厚薯片）。说『脆』之前先问一句：是一咬就碎，还是要使劲嚼？ ⚠️ 海报 IPA 印作 ['knspi]，字符失真，已按标准美式 ˈkrɪspi 重标。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "juicy",
+      "chinese": "多汁的",
+      "ipa": "ˈdʒusi",
+      "image": "vocab/food-texture/04.webp",
+      "analysis": {
+        "sense": "Full of juice; fruit or meat that releases lots of flavorful liquid when you bite or cut into it.",
+        "definition": "Containing plenty of juice; food, especially fruit and meat, that is moist and flavorful inside, the opposite of dry.",
+        "examples": [
+          "These oranges are sweet and juicy.",
+          "A juicy burger is hard to beat."
+        ],
+        "forms": [
+          "juicier",
+          "juiciest"
+        ],
+        "wordFamily": [
+          {
+            "word": "juice",
+            "pos": "noun",
+            "chinese": "果汁；汁水"
+          },
+          {
+            "word": "juiciness",
+            "pos": "noun",
+            "chinese": "多汁程度"
+          }
+        ],
+        "synonyms": [
+          "succulent",
+          "moist"
+        ],
+        "antonyms": [
+          "dry",
+          "tough"
+        ],
+        "confusables": [
+          "succulent"
+        ],
+        "history": "由 juice（汁液，源自拉丁语 jus，汤汁、酱汁）加 -y 构成；juice 在中古英语里先指肉汁，后扩展到水果的汁水，juicy 随之成为『汁水丰富』的标准形容词。",
+        "mnemonic": "juicy = juice（汁）+ y：一咬汁水四溅，就是多汁。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Juicy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语高频；除食物外还有俚语义『劲爆的（消息、八卦）』（juicy gossip），靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国烧烤文化里 juicy burger / juicy steak 是最经典的搭配。",
+          "evidence": [
+            "美国烧烤语境 juicy burger / juicy steak",
+            "引申义 juicy details（劲爆细节）源自美国口语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʒu si",
+          "fastIpa": "ˈdʒusi",
+          "notes": "重音在第一音节；美式标音不写长音符号，海报的 [dʒu:si] 已按美式习惯去掉长音号。"
+        },
+        "usageNotes": "juicy 是褒义的『水多』；同样水多但寡淡难吃是 watery（贬义），夸水果和牛排只用 juicy。juicy 与 succulent 都表多汁：juicy 更口语、侧重汁水多，succulent 更讲究、兼指肉质鲜嫩。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "tender",
+      "chinese": "嫩的",
+      "ipa": "ˈtɛndɚ",
+      "image": "vocab/food-texture/05.webp",
+      "analysis": {
+        "sense": "Soft and easy to chew or cut — used for meat and vegetables cooked just right, the opposite of tough.",
+        "definition": "Soft, delicate, and easy to bite through; meat or vegetables that are cooked well and give way easily, not chewy or tough.",
+        "examples": [
+          "The chicken was so tender it fell apart with a fork.",
+          "Cook the greens until just tender."
+        ],
+        "forms": [
+          "tenderer",
+          "tenderest"
+        ],
+        "wordFamily": [
+          {
+            "word": "tenderness",
+            "pos": "noun",
+            "chinese": "嫩度；柔软"
+          },
+          {
+            "word": "tenderize",
+            "pos": "verb",
+            "chinese": "使（肉）变嫩"
+          }
+        ],
+        "synonyms": [
+          "soft",
+          "delicate"
+        ],
+        "antonyms": [
+          "tough",
+          "chewy"
+        ],
+        "confusables": [
+          "tendon"
+        ],
+        "history": "源自拉丁语 tener（柔软的、娇嫩的），经古法语 tendre 进入英语；本义就是『软而娇嫩』，用于食物指肉质软嫩，用于人则引申为温柔、年幼。",
+        "mnemonic": "tender 的画面是叉子一碰就散的肉：软到不用刀切，就是嫩。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Tender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语与菜单高频；cook until tender（煮到软嫩）是美国食谱里出现率最高的指令之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法词尾儿化 /dɚ/，菜单词 tenderloin（里脊）用的就是此义。",
+          "evidence": [
+            "美式菜单 tenderloin（里脊）用的就是此义",
+            "快餐连锁的 chicken tenders 是美国日常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtɛn dɚ",
+          "fastIpa": "ˈtɛndɚ",
+          "notes": "重音在第一音节；词尾 -der 美式读儿化弱音 /dɚ/。海报 IPA 直接照抄了英文拼写 [tender]，不是音标，已重标。"
+        },
+        "usageNotes": "⚠️ tender 与《形容疼痛》主题的 tender 不同义：那条是『一碰就痛的触痛』（医学义），本条是食物的『嫩』；同根『娇嫩』，靠语境区分。注意别和 tendon（肌腱，名词）混，拼写相近。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "chewy",
+      "chinese": "有嚼劲的",
+      "ipa": "ˈtʃui",
+      "image": "vocab/food-texture/06.webp",
+      "analysis": {
+        "sense": "Food that takes real chewing — firm and elastic, so your jaw works before you can swallow.",
+        "definition": "Needing to be chewed a lot before swallowing; firm, springy and resistant, like bagels, gummies or well-made noodles.",
+        "examples": [
+          "I love chewy noodles with a good bite to them.",
+          "The cookies came out soft and chewy in the middle."
+        ],
+        "forms": [
+          "chewier",
+          "chewiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "chew",
+            "pos": "verb",
+            "chinese": "咀嚼"
+          },
+          {
+            "word": "chewiness",
+            "pos": "noun",
+            "chinese": "嚼劲"
+          }
+        ],
+        "synonyms": [
+          "springy",
+          "elastic"
+        ],
+        "antonyms": [
+          "mushy",
+          "tender"
+        ],
+        "confusables": [
+          "tough"
+        ],
+        "history": "chew 源自古英语 ceowan（咀嚼），是日耳曼语老词；chewy 是 chew 加 -y，形容食物『需要动下巴嚼上好一阵』，是美国软糖和烘焙文化带火的词。",
+        "mnemonic": "chewy 里藏着 chew（嚼）：下巴要一直动的食物，就是 chewy。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Chewy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "软糖、贝果、珍珠都用 chewy 描述；美国人夸面条有嚼劲就说 nice and chewy。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国软糖包装和奶茶点单里 chewy 是固定说法。",
+          "evidence": [
+            "美国软糖包装常见 chewy candy",
+            "珍珠奶茶在美国点单时 chewy boba 是固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃu i",
+          "fastIpa": "ˈtʃui",
+          "notes": "重音在第一音节；tʃ 是『吃』的近似音，u 拉满但不拖拍。海报 IPA 带长音号，已按美式 ˈtʃui 收录。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 印作『有嚼动的』，不通，已订正为『有嚼劲的』。chewy 多为褒义（有嚼头），嚼不动、咽不下是 tough，别混。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "crunchy",
+      "chinese": "松脆的",
+      "ipa": "ˈkrʌntʃi",
+      "image": "vocab/food-texture/07.webp",
+      "analysis": {
+        "sense": "Firm and thick, making a loud crunch and needing real chewing — the hearty kind of crisp.",
+        "definition": "Firm and thick enough to make a loud crunching noise when chewed, like raw carrots, nuts or a fresh apple.",
+        "examples": [
+          "I love the crunchy texture of a fresh apple.",
+          "These granola bars are nice and crunchy."
+        ],
+        "forms": [
+          "crunchier",
+          "crunchiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "crunch",
+            "pos": "verb/noun",
+            "chinese": "嘎吱嚼；咯吱声"
+          },
+          {
+            "word": "crunchiness",
+            "pos": "noun",
+            "chinese": "脆嚼感"
+          }
+        ],
+        "synonyms": [
+          "crisp",
+          "crispy"
+        ],
+        "antonyms": [
+          "soggy",
+          "mushy"
+        ],
+        "confusables": [
+          "crispy"
+        ],
+        "history": "crunchy 是 crunch 加 -y：crunch 是 19 世纪出现的拟声词，模仿牙齿咬碎硬物时『咯吱咯吱』的声音（由更早的 craunch 变体而来，属于英语里典型的声音造词）。crunchy 的食物义随早餐麦片和零食工业在 20 世纪流行开来。",
+        "mnemonic": "crunch 是牙齿碾碎硬物的拟声：嘴里『咯吱咯吱』响个不停，就是 crunchy。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Crunchy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "形容零食、水果蔬菜口感的日常词；美式俚语里 crunchy 还能形容『崇尚自然生活的（嬉皮风）』，说食物时不涉及此义。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；crunchy peanut butter（带颗粒的花生酱）是英美超市共用标签，与 creamy 相对。",
+          "evidence": [
+            "美式超市固定对子：crunchy vs creamy peanut butter",
+            "英式英语同样用 crunchy 形容坚果和生蔬菜"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkrʌn tʃi",
+          "fastIpa": "ˈkrʌntʃi",
+          "notes": "重音在第一音节；ʌ 是短促的『啊』音；tʃ 是『吃』的近似音，crunch 的 -nch 连读不要拆开。"
+        },
+        "usageNotes": "与 crispy 互为易混（见 crispy 条）：crunchy 强调『厚、硬、响、耐嚼』——生胡萝卜、坚果、苹果、厚切薯片；crispy 强调『薄、轻、碎』。中文『脆生生的』正对应 crunchy 的生脆感。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "creamy",
+      "chinese": "奶油般的",
+      "ipa": "ˈkrimi",
+      "image": "vocab/food-texture/08.webp",
+      "analysis": {
+        "sense": "Smooth, soft, and rich like cream — used for soups, sauces, desserts, and drinks with a silky texture.",
+        "definition": "Having the smooth, thick, soft texture or taste of cream; food that feels silky and rich in the mouth, whether or not it contains actual cream.",
+        "examples": [
+          "The creamy soup went perfectly with the crusty bread.",
+          "This avocado dressing is creamy without any dairy."
+        ],
+        "forms": [
+          "creamier",
+          "creamiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "cream",
+            "pos": "noun",
+            "chinese": "奶油；乳脂"
+          },
+          {
+            "word": "creaminess",
+            "pos": "noun",
+            "chinese": "绵密顺滑的程度"
+          }
+        ],
+        "synonyms": [
+          "smooth",
+          "silky",
+          "rich"
+        ],
+        "antonyms": [
+          "watery",
+          "thin",
+          "grainy"
+        ],
+        "confusables": [
+          "dreamy"
+        ],
+        "history": "由 cream（奶油，源自古法语 cresme，再往上是拉丁语 chrisma 圣油）加 -y 构成；字面就是『像奶油一样的』，19 世纪起广泛用于形容汤与酱汁的质地。",
+        "mnemonic": "creamy = cream（奶油）+ y：像奶油一样顺滑绵密，就是 creamy。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Creamy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语与菜单高频；形容汤、酱、冰淇淋、咖啡口感时最常用，不限于真的加了奶油。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；creamy vs crunchy 的花生酱分档在英美超市都通用。",
+          "evidence": [
+            "美国超市花生酱标签 creamy vs crunchy",
+            "菜单上的 creamy soup / creamy pasta"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkri mi",
+          "fastIpa": "ˈkrimi",
+          "notes": "重音在第一音节；美式不写长音号，海报的 [kri:mi] 已按美式习惯收为 ˈkrimi。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 误印『奶油股的』，应为『奶油般的』，本卡已订正。creamy 夸的是质地绵密顺滑，不一定真加了奶油——牛油果、腰果酱打出来的酱也可以很 creamy。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "fluffy",
+      "chinese": "蓬松的",
+      "ipa": "ˈflʌfi",
+      "image": "vocab/food-texture/09.webp",
+      "analysis": {
+        "sense": "Light, soft and full of air — food that feels pillowy rather than dense or heavy.",
+        "definition": "Soft and airy in texture, like whipped egg whites, fresh pancakes or mashed potatoes beaten until light.",
+        "examples": [
+          "The pancakes came out tall and fluffy.",
+          "Whip the potatoes until they're fluffy."
+        ],
+        "forms": [
+          "fluffier",
+          "fluffiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "fluff",
+            "pos": "noun",
+            "chinese": "绒毛；蓬松物"
+          },
+          {
+            "word": "fluffiness",
+            "pos": "noun",
+            "chinese": "蓬松度"
+          }
+        ],
+        "synonyms": [
+          "airy",
+          "light"
+        ],
+        "antonyms": [
+          "dense",
+          "heavy"
+        ],
+        "confusables": [
+          "puffy"
+        ],
+        "history": "fluff 本是『绒毛、软毛团』；fluffy 先形容绒毛蓬松，19 世纪后转到食物上，专指『打进空气、轻得像云』的质地。",
+        "mnemonic": "fluff 是绒毛团：食物像绒毛一样轻软蓬松，就是 fluffy。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Fluffy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "烘焙和早餐语境高频（fluffy pancakes / fluffy eggs），夸质地轻盈时用它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式早餐店菜单和家庭食谱里 fluffy pancakes 是经典搭配。",
+          "evidence": [
+            "美式早餐店菜单的 fluffy pancakes",
+            "打发蛋白的食谱说法 beat until fluffy"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈflʌ fi",
+          "fastIpa": "ˈflʌfi",
+          "notes": "重音在第一音节；ʌ 是短促的『啊』。海报 IPA 把第二个 f 误写成 t（['flʌti]），已订正为 ˈflʌfi。"
+        },
+        "usageNotes": "fluffy 强调『含气、轻盈』，和 soft 不同：舒芙蕾、松饼是 fluffy，布丁再软也只是 soft 或 creamy。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "greasy",
+      "chinese": "油腻的",
+      "ipa": "ˈɡrisi",
+      "image": "vocab/food-texture/10.webp",
+      "analysis": {
+        "sense": "Covered in or full of grease; about a person, unpleasantly smooth and insincere, like a pushy salesman.",
+        "definition": "Covered with grease or oil, or containing a lot of it; used about a person, it means smooth-talking and insincere in a way that feels unpleasantly slick.",
+        "examples": [
+          "A greasy guy at the bar kept trying to buy her drinks.",
+          "The pizza was so greasy it soaked through the box."
+        ],
+        "forms": [
+          "greasier",
+          "greasiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "grease",
+            "pos": "noun/verb",
+            "chinese": "油脂；涂油"
+          },
+          {
+            "word": "greasiness",
+            "pos": "noun",
+            "chinese": "油腻"
+          }
+        ],
+        "synonyms": [
+          "oily",
+          "slimy",
+          "slick"
+        ],
+        "antonyms": [
+          "dry",
+          "genuine",
+          "upfront"
+        ],
+        "confusables": [
+          "easy"
+        ],
+        "history": "由 grease（油脂，源自古法语 graisse、拉丁语 crassus『肥厚的』）加 -y 构成；油脂的滑腻感引申到人身上，就是油滑、不真诚。",
+        "mnemonic": "greasy 的人满身 grease（油）：头发油、话也油，滑得让人想躲。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Greasy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，本义说食物和头发油腻；形容人时是明确的贬义，指油滑讨好。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国快餐语境 greasy food 是高频搭配，形容人的用法两地都懂。",
+          "evidence": [
+            "日常搭配 greasy food / greasy hair",
+            "形容人 a greasy salesman"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡri si",
+          "fastIpa": "ˈɡrisi",
+          "notes": "重音在第一音节；美式多读 /ˈɡrisi/，也有人读 /ˈɡrizi/，两种都被接受，卡面取前者。"
+        },
+        "usageNotes": "本主题取食物义：greasy 说食物油大、吃起来腻（greasy fries / greasy pizza）。它在《形容猥琐》主题里还延伸到形容人油滑——中文网络说的『油腻中年』和 greasy guy 的画面高度重合：外形油、言行更油。注意它和 slimy 的分工：greasy 偏外形和油滑感，slimy 偏谄媚恶心。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "spicy",
+      "chinese": "辛辣的",
+      "ipa": "ˈspaɪsi",
+      "image": "vocab/food-texture/11.webp",
+      "analysis": {
+        "sense": "Hot and pungent from chili peppers or strong spices, producing a burning sensation.",
+        "definition": "Having a hot, burning flavor from chili peppers or strong spices.",
+        "examples": [
+          "Careful — that sauce is really spicy.",
+          "I love spicy food, but this soup is too hot even for me."
+        ],
+        "forms": [
+          "spicier",
+          "spiciest"
+        ],
+        "wordFamily": [
+          {
+            "word": "spice",
+            "pos": "noun",
+            "chinese": "香辛料"
+          },
+          {
+            "word": "spice up",
+            "pos": "phrasal verb",
+            "chinese": "给……增添风味/趣味"
+          },
+          {
+            "word": "spiciness",
+            "pos": "noun",
+            "chinese": "辣度"
+          }
+        ],
+        "synonyms": [
+          "hot",
+          "fiery"
+        ],
+        "antonyms": [
+          "mild",
+          "bland"
+        ],
+        "confusables": [
+          "hot"
+        ],
+        "history": "spicy 是 spice 加 -y，16 世纪已见记载；spice 经古法语 espice 来自拉丁语 species『种类、外观』——中世纪时香料按『种类』论价进口，species 先专指『香料这一类货物』，再缩成 spice。spicy 的『辣』义是后来从『加了香辛料的』发展出来的。",
+        "mnemonic": "spice 是香料，spicy 就是『香料拉满』：舌头冒火之前，先闻到香料味。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Spicy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "点餐和评价食物的高频词，美国人问辣度就问 How spicy is it?；网络俚语里还有『劲爆、带劲』的引申义。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "『辣』义英美通用；美式餐饮里 hot 与 spicy 常混用，但菜单标辣度等级时多用 spicy 或直接标辣椒图标。",
+          "evidence": [
+            "美国菜单常用 mild / medium / hot 标辣度，spicy 是总称",
+            "英式英语同样用 spicy，无变体"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspaɪ si",
+          "fastIpa": "ˈspaɪsi",
+          "notes": "重音在第一音节；aɪ 双元音要滑开；词尾 -cy 读 si，不要读成『斯派克西』。"
+        },
+        "usageNotes": "和 hot 的分工：hot 还能指温度烫口，spicy 只指辣味和辛香。说『这道菜辣』用 spicy 最稳；辣椒素带来的灼烧感不是味觉而是痛觉，可以顺带一提，但词条义项仍按辣味处理。 ⚠️ 海报 IPA 印作 ['sparsi]（aɪ 误写成 ar），已按标准美式 ˈspaɪsi 重标。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "sweet",
+      "chinese": "甜的",
+      "ipa": "swit",
+      "image": "vocab/food-texture/12.webp",
+      "analysis": {
+        "sense": "The taste of sugar or honey — food or drink that tastes sugary-sweet.",
+        "definition": "Having the pleasant taste of sugar or honey; not bitter, sour, salty or spicy.",
+        "examples": [
+          "This mango is so sweet it almost tastes like candy.",
+          "Would you like your iced tea sweet or unsweetened?"
+        ],
+        "forms": [
+          "sweeter",
+          "sweetest"
+        ],
+        "wordFamily": [
+          {
+            "word": "sweetness",
+            "pos": "noun",
+            "chinese": "甜味；甜美"
+          },
+          {
+            "word": "sweeten",
+            "pos": "verb",
+            "chinese": "使变甜；加糖"
+          },
+          {
+            "word": "sweetener",
+            "pos": "noun",
+            "chinese": "甜味剂；代糖"
+          }
+        ],
+        "synonyms": [
+          "sugary",
+          "honeyed"
+        ],
+        "antonyms": [
+          "bitter",
+          "sour"
+        ],
+        "confusables": [
+          "sweat"
+        ],
+        "history": "sweet 来自古英语 swete『令人愉悦的、甜的』，源自原始日耳曼语 *swotja-，再往上是印欧语根 *swad-『甜的、令人愉快的』，与梵语 svadus、希腊语 hedys（愉悦）同源；它一开始就不只指味觉，还兼指一切让人舒服的感觉。",
+        "mnemonic": "sweet 里的 ee 是两颗糖豆：舌尖先碰到长长的甜——读 swit，一口到底。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Sweet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "点餐、评价食物时最基础的五味词之一，口语和菜单上都天天见；夸人『贴心、可爱』也是这个词的引申用法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美拼写、发音（去掉英式长音符号后）和用法完全一致，是两边共有的古老基础词。",
+          "evidence": [
+            "英美菜单都写 sweet tea / sweet potato，无地区变体",
+            "英式转写 /swiːt/ 的长音符号只是标法差异，美式标作 /swit/"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "swit",
+          "fastIpa": "swit",
+          "notes": "单音节，长音 i 一滑到底；不要按英式转写的 ː 拖长，美式标音不写长音符号。"
+        },
+        "usageNotes": "搭配：sweet tea（美式南方甜冰茶）、sweet tooth（爱吃甜食）、sweet and sour（糖醋味）。⚠️ 海报 IPA 印作 [switt]，末尾多了一个 t，已按标准美式 swit 收录。注意别和 sweat（汗，读 swɛt）混，拼写只差一个字母。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "sour",
+      "chinese": "酸的",
+      "ipa": "ˈsaʊɚ",
+      "image": "vocab/food-texture/13.webp",
+      "analysis": {
+        "sense": "A sharp, acidic taste like lemon or vinegar; also, of food or milk, gone bad through fermentation.",
+        "definition": "Having a sharp, acidic taste like lemon juice or vinegar; also, of food or milk, having gone bad through fermentation.",
+        "examples": [
+          "These grapes are still sour — they are not ripe yet.",
+          "The milk smells sour, so I poured it down the sink."
+        ],
+        "forms": [
+          "sourer",
+          "sourest"
+        ],
+        "wordFamily": [
+          {
+            "word": "sourness",
+            "pos": "noun",
+            "chinese": "酸味"
+          },
+          {
+            "word": "sour cream",
+            "pos": "noun",
+            "chinese": "酸奶油"
+          }
+        ],
+        "synonyms": [
+          "tart",
+          "acidic"
+        ],
+        "antonyms": [
+          "sweet"
+        ],
+        "confusables": [
+          "tart"
+        ],
+        "history": "sour 来自古英语 sur『尖酸的、发酵的』，源自原始日耳曼语 *sura-，印欧语根 *suro- 本义就兼含『酸的、咸的、苦的』；同根词还有立陶宛语 suras『咸的』和酸菜 sauerkraut 里的 sauer。后来它又引申出『脾气坏、脸色难看』，如 sour face。",
+        "mnemonic": "咬一口柠檬，嘴型先张大 aʊ 再收圆——sour 的双元音就是被酸到的表情。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Sour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "五味基础词，口语里还常说食物『馊了』（gone sour）和态度『酸溜溜』；正式写作里描述味道多用 acidic 或 tart 细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用，无拼写差异；美式发音带卷舌 r，词尾读 ɚ。",
+          "evidence": [
+            "美式读 ˈsaʊɚ，词尾 r 要卷舌",
+            "sour cream、sweet and sour 都是英美共用搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsaʊ ɚ",
+          "fastIpa": "ˈsaʊɚ",
+          "notes": "aʊ 是双元音，从 a 滑到 ʊ；词尾 ɚ 是卷舌的弱读音节，美式发音不要吞掉 r。"
+        },
+        "usageNotes": "sour 有两副面孔：天然的酸（柠檬、酸奶）是中性偏褒义，牛奶 gone sour 则是变质发馊。⚠️ 海报 IPA 印作 ['saper]，字符严重失真，已按标准美式 ˈsaʊɚ 重标。与 tart 的区别：tart 是清爽明快的酸（多为褒义，常形容水果），sour 是酸的泛称，也可指食物变质发酸。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "bitter",
+      "chinese": "苦的",
+      "ipa": "ˈbɪtɚ",
+      "image": "vocab/food-texture/14.webp",
+      "analysis": {
+        "sense": "A sharp, unpleasant taste like black coffee or bitter melon.",
+        "definition": "Having a sharp, unpleasant taste like black coffee or dark chocolate without sugar; the opposite of sweet.",
+        "examples": [
+          "Black coffee tastes bitter without any sugar.",
+          "The medicine left a bitter taste in my mouth."
+        ],
+        "forms": [
+          "bitterer",
+          "bitterest"
+        ],
+        "wordFamily": [
+          {
+            "word": "bitterness",
+            "pos": "noun",
+            "chinese": "苦味；怨恨"
+          },
+          {
+            "word": "bitterly",
+            "pos": "adverb",
+            "chinese": "苦涩地；激烈地"
+          }
+        ],
+        "synonyms": [
+          "acrid"
+        ],
+        "antonyms": [
+          "sweet",
+          "honeyed"
+        ],
+        "confusables": [
+          "sour"
+        ],
+        "history": "bitter 来自古英语 biter『咬人的、刺痛的』，与 bite（咬）同源，源自原始日耳曼语 *bitras——苦味像被什么东西『咬』了一下舌头，这个通感就是它的词源本义。后来它引申出『痛苦的、充满怨恨的』，如 a bitter divorce。",
+        "mnemonic": "苦味像被 bite（咬）了一口舌头：bitter 和 bite 本是一家人。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Bitter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "五味基础词，口语和书面都常用；形容经历和情绪时带明显的负面色彩。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用、无差异；美式口语里中间的 t 常弱化成闪音，听起来接近 ˈbɪdər，但标音仍写 t。",
+          "evidence": [
+            "英美都说 bitter coffee / a bitter taste",
+            "美式连读中 t 的闪音化是发音现象，不是拼写差异"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɪ tɚ",
+          "fastIpa": "ˈbɪtɚ",
+          "notes": "重音在第一音节；ɪ 是短促的『衣』音，不要读成长音 i；词尾 ɚ 卷舌弱读。"
+        },
+        "usageNotes": "最常被混的是 bitter 与 sour：bitter 是咖啡、药片式的苦，sour 是柠檬、醋式的酸，中文『酸苦』在英语里必须拆开说。搭配：bitter taste、bitter melon（苦瓜）。 海报 IPA 把词尾弱读音节写作 a（['bɪtar]），已按美式 ˈbɪtɚ 收录。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "salty",
+      "chinese": "咸的",
+      "ipa": "ˈsɔlti",
+      "image": "vocab/food-texture/15.webp",
+      "analysis": {
+        "sense": "Tasting of salt.",
+        "definition": "Tasting of salt or containing a lot of salt.",
+        "examples": [
+          "The fries are way too salty — I need a glass of water.",
+          "She likes her popcorn salty with extra butter."
+        ],
+        "forms": [
+          "saltier",
+          "saltiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "salt",
+            "pos": "noun",
+            "chinese": "盐"
+          },
+          {
+            "word": "saltiness",
+            "pos": "noun",
+            "chinese": "咸味"
+          },
+          {
+            "word": "salted",
+            "pos": "adjective",
+            "chinese": "加盐的；盐腌的"
+          }
+        ],
+        "synonyms": [
+          "briny"
+        ],
+        "antonyms": [
+          "bland",
+          "unsalted"
+        ],
+        "confusables": [
+          "savory"
+        ],
+        "history": "salty 就是 salt 加形容词后缀 -y：salt 来自古英语 sealt，源自原始日耳曼语 *saltom，与拉丁语 sal 同源（salary『薪水』、salad『沙拉』都和盐有关：古罗马士兵有买盐的津贴，沙拉本义是『加了盐的菜』）。salty 的字面义在 15 世纪中叶已见记载。",
+        "mnemonic": "salt 加个 y 尾巴：往菜里撒把盐，咸味立刻『立起来』——salty。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Salty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "餐桌上的日常词；但要注意它还有一个美式俚语义『输了不服气、气鼓鼓的』，说食物时靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "字面的『咸』义英美完全通用；它的俚语义『不服气』源自美国（1930 年代见于美国黑人报刊），但本主题只取食物义。",
+          "evidence": [
+            "英美都说 too salty 形容菜太咸",
+            "俚语义 He's salty 是美式用法，不属本卡义项"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɔl ti",
+          "fastIpa": "ˈsɔlti",
+          "notes": "重音在第一音节；ɔ 是开口的『奥』音，美式里后面紧跟 l，不要读成英式带长音的 sɔːlti。"
+        },
+        "usageNotes": "海报转写 /ˈsɔːlti/ 带英式长音符号，本卡规范为美式 ˈsɔlti。区分 salty（咸，味觉）和 savory（咸香/不甜，风味类别）：甜点之外的菜都可以叫 savory，但只有盐多的才叫 salty。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "savory",
+      "chinese": "咸香的",
+      "ipa": "ˈseɪvɚi",
+      "image": "vocab/food-texture/16.webp",
+      "analysis": {
+        "sense": "Salty or spicy rather than sweet, with a rich, mouth-watering taste — the flavor of roasted meat, cheese, and well-seasoned dishes.",
+        "definition": "Having a pleasantly salty, rich, umami-like taste instead of sweetness; used for main dishes, snacks, and baked goods that are seasoned rather than sugary.",
+        "examples": [
+          "I prefer savory snacks like cheese and nuts over sweet ones.",
+          "The savory sauce made the whole dish come alive."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "savor",
+            "pos": "verb",
+            "chinese": "细细品味"
+          },
+          {
+            "word": "savor",
+            "pos": "noun",
+            "chinese": "滋味；风味"
+          }
+        ],
+        "synonyms": [
+          "flavorful",
+          "umami-rich",
+          "piquant"
+        ],
+        "antonyms": [
+          "sweet",
+          "sugary",
+          "bland"
+        ],
+        "confusables": [
+          "savvy"
+        ],
+        "history": "源自拉丁语 sapor（味道、滋味），经古法语进入英语；sapor 本是『能尝出来的味道』，savory 后来专门定型为与甜相对的咸鲜香。",
+        "mnemonic": "savory 和 savor（细品）同根：值得慢慢细品的咸鲜味，就是 savory。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Savory' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；点餐时 savory 是与 sweet 对举的类别词（savory crepes 咸味可丽饼、savory pies）。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "本词用美式拼写 savory 收录；英式拼 savoury（多一个 u），词义读音相同。",
+          "evidence": [
+            "美国菜单一律写 savory（如 savory pie）",
+            "英式写作 savoury，美式写作 savory"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈseɪ vɚ i",
+          "fastIpa": "ˈseɪvɚi",
+          "notes": "重音在第一音节；中间 v 别丢，词尾弱读 ɚi。海报 IPA 印作 ['seɪven]，尾部字符失真，已重标。"
+        },
+        "usageNotes": "savory ≠ salty：salty 只说盐多，savory 说整体咸香醇厚、好吃。甜点之外的菜大多可称 savory，但只有盐重的才称 salty。注意别和 savvy（精明的、懂行的）混，读音相近但意思完全不同。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "tangy",
+      "chinese": "酸香浓烈的",
+      "ipa": "ˈtæŋi",
+      "image": "vocab/food-texture/17.webp",
+      "analysis": {
+        "sense": "Having a sharp, pleasantly sour or citrusy bite — a lively flavor that wakes up your taste buds.",
+        "definition": "Sharply and pleasantly sour, citrusy, or zesty in taste; a bright, mouth-watering tang, like pickles, citrus, or fermented foods.",
+        "examples": [
+          "The barbecue sauce is sweet with a tangy finish.",
+          "I love the tangy taste of Greek yogurt."
+        ],
+        "forms": [
+          "tangier",
+          "tangiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "tang",
+            "pos": "noun",
+            "chinese": "浓烈的气味；酸香的刺激感"
+          }
+        ],
+        "synonyms": [
+          "zesty",
+          "sharp",
+          "citrusy"
+        ],
+        "antonyms": [
+          "bland",
+          "mild",
+          "flat"
+        ],
+        "confusables": [
+          "tingly"
+        ],
+        "history": "来自 tang（强烈的味道或气味，可能源自古诺斯语 tangi，尖点），本指舌尖上那股尖锐的刺激；tangy 就是『带一股鲜明酸香冲劲』的味道。",
+        "mnemonic": "tangy 里有 tang（尖锐的刺激味）：像咬一口腌黄瓜，酸香直冲舌尖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Tangy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语与美食评论高频；形容酸奶、泡菜、柑橘、烧烤酱那种酸而带劲的味道最贴切。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国烧烤酱的经典描述 sweet and tangy 用的就是此义。",
+          "evidence": [
+            "美国烧烤酱常用 sweet and tangy 描述",
+            "英美菜单都用 tangy dressing"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtæ ŋi",
+          "fastIpa": "ˈtæŋi",
+          "notes": "重音在第一音节；æ 是大口『哎』音，ŋ 是鼻音收尾，不要读成 n 加 g。海报 IPA 印作 ['tesni]，多处失真，已重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『味道浓烈的』太宽：tangy 的核心是带酸味的浓烈（柠檬、醋、发酵味），不辣不咸的浓重不算 tangy，本卡 gloss 订正为『酸香浓烈的』。注意别和 tingly 混：tingly 是刺麻的口感刺激，tangy 是酸香的味道刺激。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "zesty",
+      "chinese": "风味浓郁的",
+      "ipa": "ˈzɛsti",
+      "image": "vocab/food-texture/18.webp",
+      "analysis": {
+        "sense": "Having a strong, fresh, exciting flavor — sharp and lively, like citrus peel, herbs, or a well-spiced sauce.",
+        "definition": "Full of strong, lively flavor; pleasantly sharp and fresh-tasting, the way lemon zest, spices, or salsa wake a dish up.",
+        "examples": [
+          "The salad dressing is zesty with lemon and garlic.",
+          "Try the zesty salsa — it has a real kick."
+        ],
+        "forms": [
+          "zestier",
+          "zestiest"
+        ],
+        "wordFamily": [
+          {
+            "word": "zest",
+            "pos": "noun",
+            "chinese": "柑橘皮屑；热情"
+          },
+          {
+            "word": "zestful",
+            "pos": "adjective",
+            "chinese": "兴致勃勃的"
+          }
+        ],
+        "synonyms": [
+          "tangy",
+          "flavorful",
+          "piquant"
+        ],
+        "antonyms": [
+          "bland",
+          "dull",
+          "flat"
+        ],
+        "confusables": [
+          "tangy"
+        ],
+        "history": "zest 本指柠檬、橙子的外皮（来自法语 zeste，柑橘皮），厨师削皮屑入菜增香；zesty 由此引申为『味道浓烈鲜活』，再扩展到形容人精力充沛。",
+        "mnemonic": "zesty 来自 zest（柑橘皮屑）：撒一把柠檬皮屑，整道菜立刻鲜活浓烈起来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Zesty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语与食品广告高频，语气活泼；形容酱汁、沙拉、腌料的浓烈鲜香最常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国快餐菜单常用 zesty 描述酱料，英国同样使用，无拼写差异。",
+          "evidence": [
+            "美国快餐菜单常用 zesty 描述酱料",
+            "英式英语同样用 zesty，无变体"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈzɛs ti",
+          "fastIpa": "ˈzɛsti",
+          "notes": "重音在第一音节；ɛ 是短『哎』音。海报把 ɛ 写成 e，已按标准美式 ˈzɛsti 收录。"
+        },
+        "usageNotes": "zesty 与 tangy 互为近义：zesty 强调鲜活、辛香、带劲，tangy 强调酸味的扎口感；柠檬蒜香酱两者都可用。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "mild",
+      "chinese": "温和的；清淡的",
+      "ipa": "maɪld",
+      "image": "vocab/food-texture/19.webp",
+      "analysis": {
+        "sense": "Gentle in flavor — not hot, strong, or sharp; light and smooth-tasting.",
+        "definition": "Gentle and not strong in flavor; not spicy, bitter or harsh, especially of sauces, cheese and curries.",
+        "examples": [
+          "The salsa comes in mild, medium and hot.",
+          "This cheese is mild, so even the kids like it."
+        ],
+        "forms": [
+          "milder",
+          "mildest"
+        ],
+        "wordFamily": [
+          {
+            "word": "mildly",
+            "pos": "adverb",
+            "chinese": "温和地；轻微地"
+          },
+          {
+            "word": "mildness",
+            "pos": "noun",
+            "chinese": "温和；清淡"
+          }
+        ],
+        "synonyms": [
+          "gentle",
+          "light"
+        ],
+        "antonyms": [
+          "spicy",
+          "hot",
+          "strong"
+        ],
+        "confusables": [
+          "bland"
+        ],
+        "history": "mild 来自古英语 milde『温和的、仁慈的』，源自原始日耳曼语 *meldijaz，本义形容人的性情和天气——『温和不极端』，后来才扩展到味道：不辣、不冲、刺激性低。它的同源词遍布日耳曼语族，如德语 mild。",
+        "mnemonic": "mild 里有个温柔的 i：像微风（mild weather）一样，味道也轻轻的、不冲人。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Mild' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "菜单辣度分级（mild / medium / hot）里的标准词，日常和正式场合都自然；形容天气、性格时同样通用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；美国菜单的辣度三级 mild-medium-hot 是全美连锁餐饮的固定标法，英国咖喱店也同样用 mild。",
+          "evidence": [
+            "美国 Taco Bell 等连锁的酱料分级就是 mild 起步",
+            "无拼写或发音上的英美差异"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "maɪld",
+          "fastIpa": "maɪld",
+          "notes": "单音节；aɪ 双元音后紧跟 ld 两个辅音，尾音 d 要轻收，不要加元音读成『麦尔德』。"
+        },
+        "usageNotes": "mild 与 bland 的分工：mild 是中性的『温和清淡』，可以是夸奖；bland 是『淡而无味』，多为批评。本帖 gloss 作『温和的』，取其不辣、不刺激义；菜单辣度语境里 mild 就是最低的一档（微辣/不辣）。《形容疼痛》主题另有 mild 的疼痛分级义（轻微的疼痛），与本条的味道义不同，两条不要互相替换。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "rich",
+      "chinese": "浓郁的",
+      "ipa": "rɪtʃ",
+      "image": "vocab/food-texture/20.webp",
+      "analysis": {
+        "sense": "Having a strong, deep, satisfying flavor and texture — food with plenty of fat, cream, or seasoning that feels indulgent.",
+        "definition": "Strong and full in flavor, often creamy or fatty in a satisfying way; used for sauces, desserts, coffee, and cheese that taste deep and indulgent.",
+        "examples": [
+          "The chocolate cake is rich and moist.",
+          "This sauce is too rich for me — a little goes a long way."
+        ],
+        "forms": [
+          "richer",
+          "richest"
+        ],
+        "wordFamily": [
+          {
+            "word": "richness",
+            "pos": "noun",
+            "chinese": "浓郁；丰富"
+          },
+          {
+            "word": "richly",
+            "pos": "adverb",
+            "chinese": "浓郁地；充分地"
+          }
+        ],
+        "synonyms": [
+          "flavorful",
+          "creamy",
+          "full-bodied"
+        ],
+        "antonyms": [
+          "bland",
+          "watery",
+          "light"
+        ],
+        "confusables": [
+          "thick"
+        ],
+        "history": "源自古英语 rice（强大的、有权势的），与德语 reich 同源；本义是『有权有势』，后引申为『丰盛、充足』，再到食物的味道浓厚、油脂丰润。",
+        "mnemonic": "rich 本是『有钱』：味道像富人一样『料足、丰厚』，就是浓郁。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Rich' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；夸酱汁、甜点、咖啡、奶酪时高频。注意它带『容易腻』的潜台词，too rich 就是有点腻了。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国菜单上 rich chocolate / rich sauce 是最常见的搭配之一。",
+          "evidence": [
+            "美国菜单常用 rich chocolate / rich sauce",
+            "英美用法一致，无变体"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪtʃ",
+          "fastIpa": "rɪtʃ",
+          "notes": "单音节；ɪ 短促，结尾 tʃ 是『吃』的近似音。海报 IPA 只印出 [ntʃ]，缺了开头的 rɪ，已重标。"
+        },
+        "usageNotes": "⚠️ 海报 IPA 严重残缺（[ntʃ]）。rich 说食物是『浓、重、足』，吃多了容易腻；它和 creamy 的区别是 rich 管味道浓度，creamy 管质地。别和 thick 混：thick 说稠度，rich 说风味浓度。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "buttery",
+      "chinese": "黄油般的",
+      "ipa": "ˈbʌtɚi",
+      "image": "vocab/food-texture/21.webp",
+      "analysis": {
+        "sense": "Tasting or feeling like butter — smooth, rich and slightly creamy, melting in the mouth.",
+        "definition": "Having the smooth, rich flavor or soft texture of butter; of pastry, sauces or wine, silky and melt-in-the-mouth.",
+        "examples": [
+          "The croissant is flaky and buttery.",
+          "She made a buttery sauce for the lobster."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "butter",
+            "pos": "noun",
+            "chinese": "黄油"
+          }
+        ],
+        "synonyms": [
+          "creamy",
+          "smooth"
+        ],
+        "antonyms": [
+          "dry"
+        ],
+        "confusables": [
+          "buttered"
+        ],
+        "history": "butter 源自拉丁语 butyrum、希腊语 boutyron（黄油）；buttery 是 butter 加 -y，19 世纪起在食评里固定为『黄油般顺滑浓香』，还被借去形容酒体的顺滑。",
+        "mnemonic": "buttery = butter（黄油）+ y：入口像黄油一样化开，就是 buttery。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Buttery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "烘焙和海鲜食评高频（buttery croissant / buttery lobster），语气是明确的夸奖。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式菜单 buttery mashed potatoes 是家常搭配。",
+          "evidence": [
+            "美式菜单 buttery mashed potatoes 是家常搭配",
+            "英美用法一致"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌ tɚ i",
+          "fastIpa": "ˈbʌtɚi",
+          "notes": "重音在第一音节；中间 t 在美式口语里常读成闪音，听着像 d；词尾弱读 ɚi。海报 IPA 用 a 代替 ɚ，已重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 误印『黄油股的』，应为『黄油般的』，本卡已订正。buttery 可以真有黄油（可颂），也可以只是口感像黄油（牛油果、白葡萄酒的 buttery 质地）。注意别和 buttered 混：buttered 是『涂了黄油的』（强调动作结果），buttery 是『带黄油香气与口感的』。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "oily",
+      "chinese": "油滑的",
+      "ipa": "ˈɔɪli",
+      "image": "vocab/food-texture/22.webp",
+      "analysis": {
+        "sense": "Covered in or containing too much oil — food that leaves a slick, greasy film in your mouth.",
+        "definition": "Having a lot of oil on the surface or soaked in; of food, slick and fatty in a way that often feels heavy or unpleasant.",
+        "examples": [
+          "The stir-fry came out too oily for my taste.",
+          "Oily fish like salmon are rich in omega-3s."
+        ],
+        "forms": [
+          "oilier",
+          "oiliest"
+        ],
+        "wordFamily": [
+          {
+            "word": "oil",
+            "pos": "noun",
+            "chinese": "油"
+          },
+          {
+            "word": "oiliness",
+            "pos": "noun",
+            "chinese": "油腻程度"
+          }
+        ],
+        "synonyms": [
+          "greasy",
+          "fatty"
+        ],
+        "antonyms": [
+          "dry",
+          "light"
+        ],
+        "confusables": [
+          "greasy"
+        ],
+        "history": "oil 源自拉丁语 oleum（橄榄油），经古法语 oile 进入英语；oily 是 oil 加 -y，本义就是『沾满油、油滑的』，用在食物上多带一点『油过头』的保留态度。",
+        "mnemonic": "oily = oil（油）+ y：表面浮着一层油、滑溜溜的，就是 oily。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Oily' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "点评菜品油大时常用；oily fish（多油鱼类）则是中性的营养学说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国营养语境的 oily fish 是固定术语。",
+          "evidence": [
+            "美国营养语境的 oily fish 是固定术语",
+            "英美都说 too oily 批评菜油大"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔɪ li",
+          "fastIpa": "ˈɔɪli",
+          "notes": "重音在第一音节；ɔɪ 双元音从『奥』滑到『衣』。海报 IPA 首音节符号不规范，已重标。"
+        },
+        "usageNotes": "oily 与同主题 greasy 的分工：oily 偏表面浮油、滑，语气较轻；greasy 偏油浸透、吃起来腻，贬义更重。本帖 gloss『油滑的』取表面油滑义。"
+      }
+    },
+    {
+      "id": "23",
+      "word": "watery",
+      "chinese": "水汪汪的；稀淡的",
+      "ipa": "ˈwɔtɚi",
+      "image": "vocab/food-texture/23.webp",
+      "analysis": {
+        "sense": "Containing too much water — thin, weak and lacking flavor or body.",
+        "definition": "Too liquid and diluted; of soup, sauce or fruit, having excess water so the taste is weak and the texture thin.",
+        "examples": [
+          "The soup was watery and had almost no flavor.",
+          "These strawberries look big but taste watery."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "water",
+            "pos": "noun",
+            "chinese": "水"
+          },
+          {
+            "word": "wateriness",
+            "pos": "noun",
+            "chinese": "稀薄；水分过多"
+          }
+        ],
+        "synonyms": [
+          "thin",
+          "diluted"
+        ],
+        "antonyms": [
+          "thick",
+          "rich"
+        ],
+        "confusables": [
+          "juicy"
+        ],
+        "history": "water 源自古英语 wæter，与 wet 同属印欧语 *wed-（水）一族；watery 是 water 加 -y，字面『像水一样』——食物像水，就是稀、淡、没身子。",
+        "mnemonic": "watery = water（水）+ y：汤喝起来像水一样稀，就是 watery。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about food texture showing the English word 'Watery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "差评高频词：汤、酱、水果太稀太淡都用它；语气明确偏贬义。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国食评里 watery soup / watery sauce 是标准差评说法。",
+          "evidence": [
+            "美国食评常用 watery soup / watery sauce 作差评",
+            "英美用法一致"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɔ tɚ i",
+          "fastIpa": "ˈwɔtɚi",
+          "notes": "重音在第一音节；美式 t 常读闪音，词尾 ɚi 弱读带儿化。海报 IPA 用旧式写法，已按美式 ˈwɔtɚi 重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『水汪汪的』在中文里多形容眼睛；说食物 watery 是『稀、淡、没味』，是贬义，与褒义的 juicy（汁水丰盈好吃）正相反。"
+      }
+    }
+  ]
+}

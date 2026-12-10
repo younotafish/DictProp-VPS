@@ -1,0 +1,1158 @@
+{
+  "id": "seasonings",
+  "accent": "amber",
+  "theme": "常见调料",
+  "themeEn": "Seasonings",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af90adf000000000902252f?type=video&xsec_token=ABOdTfp2C-xDbz3mzKAlNnru7Eb0fmnAfyos7TjLcmiuc=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|常见调料的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层有个别字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "fish sauce",
+      "chinese": "鱼露",
+      "ipa": "fɪʃ sɔs",
+      "image": "vocab/seasonings/01.webp",
+      "analysis": {
+        "sense": "A thin, salty, amber-colored sauce made from fermented fish, used to add savory depth to Southeast Asian cooking.",
+        "definition": "A pungent, salty liquid made by fermenting small fish with salt; a staple seasoning in Thai and Vietnamese cooking, used the way soy sauce is used in Chinese cooking.",
+        "examples": [
+          "A splash of fish sauce makes the soup taste much richer.",
+          "Thai cooks season pad thai with fish sauce and lime juice."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "fish",
+            "pos": "noun",
+            "chinese": "鱼"
+          },
+          {
+            "word": "sauce",
+            "pos": "noun",
+            "chinese": "酱汁；调味汁"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "soy sauce",
+          "oyster sauce"
+        ],
+        "history": "鱼露在东南亚有上千年历史，泰语叫 nam pla、越南语叫 nuoc mam；英语 fish sauce 是直译名，随泰国菜、越南粉在美国流行而成为美国超市亚洲货架的固定词。",
+        "mnemonic": "fish sauce 就是『鱼做的酱油』：闻着冲、入菜鲜，记住 fish（鱼）+ sauce（汁）即可。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Fish sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与烹饪词；美国超市和泰餐馆菜单上都直接写 fish sauce，不用翻译腔。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；随东南亚菜系在美国普及，fish sauce 已是美国厨房的常用词。",
+          "evidence": [
+            "美国泰餐馆菜单上的 fish sauce",
+            "美国超市亚洲调料区的 fish sauce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fɪʃ sɔs",
+          "fastIpa": "fɪʃ sɔs",
+          "notes": "fish 读 /fɪʃ/，尾音是『嘘』一样的 /ʃ/；sauce 读 /sɔs/，一个音节收干净。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [fii sɔ:s] 把 fish 的 /ʃ/ 完全漏掉，已按美式 fɪʃ sɔs 重标。鱼露味咸鲜、用量宜少；它和酱油（soy sauce）都是咸味底味，但原料是鱼、不是大豆，别混用概念。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "ketchup",
+      "chinese": "番茄酱",
+      "ipa": "ˈkɛtʃəp",
+      "image": "vocab/seasonings/02.webp",
+      "analysis": {
+        "sense": "A thick, sweet-and-tangy red sauce made from tomatoes, eaten with fries, burgers, and hot dogs.",
+        "definition": "A smooth, cooked tomato sauce sweetened and seasoned with vinegar and spices; in the US it is the default table sauce for fries and burgers.",
+        "examples": [
+          "She put ketchup on her fries.",
+          "Do you want ketchup or mustard on your hot dog?"
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ketchup bottle",
+            "pos": "noun",
+            "chinese": "番茄酱瓶"
+          }
+        ],
+        "synonyms": [
+          "tomato ketchup"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "tomato sauce"
+        ],
+        "history": "源自闽南语『鲑汁』（kê-chiap，一种鱼酱汁）的音译，经马来语、英语转手；18 世纪英国人做过蘑菇版、核桃版，19 世纪美国人改用番茄，才变成今天的红色番茄酱。",
+        "mnemonic": "ketchup 的祖先其实是福建鱼汁，漂洋过海到美国才『红』成番茄酱——记住这条旅行路线就不会忘。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Ketchup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；美国快餐语境里单说 ketchup 人人都懂指番茄酱。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英同词；番茄版 ketchup 是在美国定型的，如今是美式快餐的标志调料。",
+          "evidence": [
+            "美国快餐店的 ketchup packets（小包番茄酱）",
+            "Heinz ketchup 是美国国民品牌"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɛ tʃəp",
+          "fastIpa": "ˈkɛtʃəp",
+          "notes": "重音在第一音节；tch 读 /tʃ/，尾音 -up 弱化成 /əp/，别读成『阿普』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['ketʃap] 把尾元音写成 a，已按美式 ˈkɛtʃəp 重标。注意与 tomato sauce 区分：美国人口中的 tomato sauce 多指罐装烹饪用番茄汁酱，餐桌上挤着吃的才是 ketchup。老式拼写 catsup 如今在美国已少用。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "mayo",
+      "chinese": "蛋黄酱",
+      "ipa": "ˈmeɪoʊ",
+      "image": "vocab/seasonings/03.webp",
+      "analysis": {
+        "sense": "The everyday short form of mayonnaise — the thick, creamy white sauce made from egg yolk and oil.",
+        "definition": "Informal abbreviation of mayonnaise: a thick white emulsion of egg yolk, oil, and vinegar or lemon juice, spread on sandwiches and used in salads and dips.",
+        "examples": [
+          "I always add extra mayo to my sandwich.",
+          "Mix the tuna with a little mayo and celery."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "mayonnaise",
+            "pos": "noun",
+            "chinese": "蛋黄酱（全称）"
+          }
+        ],
+        "synonyms": [
+          "mayonnaise (full form)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "aioli"
+        ],
+        "history": "mayo 是 mayonnaise 的口语缩略形，20 世纪在美国日常口语里固定下来；mayonnaise 本身源自法语，词源一说与西班牙梅诺卡岛的马翁（Mahón）有关。",
+        "mnemonic": "mayo 就是 mayonnaise 的『小名』：正式场合报全名，点三明治时喊小名。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Mayo' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语缩略词，点餐、食谱视频里极常见；正式书面语和食品标签上多写全称 mayonnaise。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "缩略形 mayo 在美国口语里最常用，英美都能懂；美国三明治文化是它的主场。",
+          "evidence": [
+            "美国熟食店点餐常说 extra mayo",
+            "美国食谱标题里的 homemade mayo"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmeɪ oʊ",
+          "fastIpa": "ˈmeɪoʊ",
+          "notes": "两音节：may 读 /meɪ/，o 读 /oʊ/ 双元音滑到位，别读成单个『哦』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['meɪoo] 把尾音写成 oo，已按美式 ˈmeɪoʊ 重标。mayo 与全称 mayonnaise 是同一个词的长短两形（本主题海报两形都印了）：口语、点餐用 mayo，标签、正式文本用 mayonnaise。别和 aioli 混：aioli 多了蒜味。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "soy sauce",
+      "chinese": "酱油",
+      "ipa": "ˌsɔɪ ˈsɔs",
+      "image": "vocab/seasonings/04.webp",
+      "analysis": {
+        "sense": "A dark, salty sauce made from fermented soybeans, used in East Asian cooking and as a table seasoning.",
+        "definition": "A thin, dark-brown liquid fermented from soybeans (often with wheat), used to add saltiness and umami to stir-fries, marinades, and dipping sauces.",
+        "examples": [
+          "Add two tablespoons of soy sauce to the stir-fry.",
+          "She dipped the sushi in soy sauce."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "soybean",
+            "pos": "noun",
+            "chinese": "大豆；黄豆"
+          },
+          {
+            "word": "light soy sauce",
+            "pos": "noun",
+            "chinese": "生抽"
+          },
+          {
+            "word": "dark soy sauce",
+            "pos": "noun",
+            "chinese": "老抽"
+          }
+        ],
+        "synonyms": [
+          "shoyu (Japanese)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "fish sauce",
+          "tamari"
+        ],
+        "history": "soy 来自日语『酱油』（shōyu）的音译，17 世纪随贸易进入英语；sauce 是后加的说明词。酱油原产中国、经日本传到西方，所以英语借的是日语音。",
+        "mnemonic": "soy sauce 的 soy 是日语『酱油』的半截音译：记住『酱油去日本转了一圈才进英语』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Soy sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与烹饪通用词；美国中餐、日餐语境里出现频率极高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市里 Kikkoman 等品牌让 soy sauce 成为家庭常备调料。",
+          "evidence": [
+            "美国超市货架的 soy sauce",
+            "美式中餐外卖常配 soy sauce 小包"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌsɔɪ ˈsɔs",
+          "fastIpa": "ˌsɔɪ ˈsɔs",
+          "notes": "soy 读 /sɔɪ/，是『嗷伊』连读的双元音，不是 /sɔr/；sauce 读 /sɔs/。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [sɔr sɔ:s] 把 soy 的双元音 /ɔɪ/ 误写成 ɔr，已按美式 sɔɪ sɔs 重标。美式语境里 light/dark soy sauce 对应生抽/老抽；tamari 是日式无麸质版，味道近但不是同一个词。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "curry paste",
+      "chinese": "咖喱酱",
+      "ipa": "ˈkɝi peɪst",
+      "image": "vocab/seasonings/05.webp",
+      "analysis": {
+        "sense": "A thick, concentrated blend of chilies, herbs, and spices pounded into a paste, used as the base of Thai and other curries.",
+        "definition": "A moist, concentrated seasoning paste — chilies, lemongrass, garlic, and spices ground together — that is fried in oil or coconut milk to start a curry; stronger and fresher-tasting than dry curry powder.",
+        "examples": [
+          "Fry the curry paste in coconut milk until it smells fragrant.",
+          "One spoon of red curry paste is enough for this pot."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "curry",
+            "pos": "noun",
+            "chinese": "咖喱"
+          },
+          {
+            "word": "curry powder",
+            "pos": "noun",
+            "chinese": "咖喱粉"
+          },
+          {
+            "word": "paste",
+            "pos": "noun",
+            "chinese": "酱；膏状物"
+          }
+        ],
+        "synonyms": [
+          "curry sauce base"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "curry powder"
+        ],
+        "history": "curry 源自泰米尔语 kari（酱汁、配菜），经葡萄牙语、英语传播；paste 是『膏、酱』。咖喱酱（湿膏）与咖喱粉（干粉）是两种形态，泰式咖喱多用前者。",
+        "mnemonic": "paste 是『膏』：curry paste 是湿的咖喱膏，curry powder 是干的咖喱粉，一湿一干记一对。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Curry paste' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与食谱词；美国超市里 Thai red/green curry paste 是固定品类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；泰式咖喱在美国的流行让 curry paste 成为超市常规词。",
+          "evidence": [
+            "美国超市的 Thai Kitchen red curry paste",
+            "美式食谱里的 tablespoons of curry paste"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɝi peɪst",
+          "fastIpa": "ˈkɝi peɪst",
+          "notes": "curry 重音在第一音节，读 /ˈkɝi/ 带儿化音；paste 读 /peɪst/，别读成『帕斯特』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['ka:ri perst] 两词都失真（curry 无儿化、paste 元音误写 er），已按美式 ˈkɝi peɪst 重标。下厨时注意：curry paste 是浓缩膏，通常先下锅炒香，不能和 curry powder 按同一用量互换。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "mayonnaise",
+      "chinese": "蛋黄酱",
+      "ipa": "ˌmeɪəˈneɪz",
+      "image": "vocab/seasonings/06.webp",
+      "analysis": {
+        "sense": "A thick, creamy white sauce made by whisking egg yolks with oil and a little vinegar or lemon juice.",
+        "definition": "A stable emulsion of egg yolk and oil, seasoned with vinegar or lemon juice and salt; used as a sandwich spread, salad dressing base, and dip base.",
+        "examples": [
+          "Spread mayonnaise on both slices of bread.",
+          "Potato salad is usually made with mayonnaise."
+        ],
+        "forms": [
+          "mayonnaises"
+        ],
+        "wordFamily": [
+          {
+            "word": "mayo",
+            "pos": "noun",
+            "chinese": "蛋黄酱（口语缩略形）"
+          }
+        ],
+        "synonyms": [
+          "mayo (short form)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "aioli"
+        ],
+        "history": "源自法语 mayonnaise，词源有争议：一说来自西班牙梅诺卡岛港口马翁（Mahón），1756 年法军攻占该岛后把这种酱带回法国；一说来自古法语 moyeu（蛋黄）。",
+        "mnemonic": "mayonnaise 记『蛋黄加油打成的白酱』：名字再长，核心就是蛋黄（yolk）+ 油的乳化。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Mayonnaise' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，食品标签、食谱和正式文本用全称；日常口语里美国人更常说缩略形 mayo。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英同词；美国人日常多用短形 mayo，全称 mayonnaise 多见于标签与食谱。",
+          "evidence": [
+            "美国食品标签上的 mayonnaise",
+            "Hellmann's mayonnaise 是美国国民品牌"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌmeɪ ə ˈneɪz",
+          "fastIpa": "ˌmeɪəˈneɪz",
+          "notes": "主重音在第三音节 -naise /neɪz/，第一音节 may- 带次重音 /ˌmeɪ/，中间 ə 弱读带过。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['meranerz] 与标准读法相差很大，已按美式 ˌmeɪəˈneɪz 重标。本词是全称，口语缩略形是 mayo（本主题海报两形并列）：写标签、食谱用 mayonnaise，点餐聊天用 mayo。aioli 是加了蒜的近亲，不是同一物。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "vinegar",
+      "chinese": "醋",
+      "ipa": "ˈvɪnəɡɚ",
+      "image": "vocab/seasonings/07.webp",
+      "analysis": {
+        "sense": "A sour liquid made by fermenting alcohol, used to add acidity to dressings, marinades, and pickles.",
+        "definition": "An acidic liquid produced when alcohol ferments further into acetic acid; common types include white vinegar, apple cider vinegar, and balsamic vinegar, used in cooking, pickling, and cleaning.",
+        "examples": [
+          "Add a splash of vinegar to the salad dressing.",
+          "She pickled the onions in vinegar and sugar."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "vinaigrette",
+            "pos": "noun",
+            "chinese": "油醋汁"
+          },
+          {
+            "word": "apple cider vinegar",
+            "pos": "noun",
+            "chinese": "苹果醋"
+          },
+          {
+            "word": "balsamic vinegar",
+            "pos": "noun",
+            "chinese": "巴萨米克醋（意大利香醋）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "vinaigrette"
+        ],
+        "history": "源自古法语 vin aigre，字面是『酸掉的酒』（vin 酒 + aigre 酸）；酒继续发酵变酸成醋，词源本身就是制醋原理。",
+        "mnemonic": "vinegar = vin（酒）+ aigre（酸）：酒酸了，就是醋。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Vinegar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语通用词；厨房、腌渍和家务清洁语境都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法词尾带儿化音 /ɚ/，本卡按美式收录。",
+          "evidence": [
+            "美国食谱里的 apple cider vinegar",
+            "美国家庭用 white vinegar 做腌菜和清洁"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvɪ nə ɡɚ",
+          "fastIpa": "ˈvɪnəɡɚ",
+          "notes": "重音在第一音节；中间 n 别读成 m，词尾 -gar 美式读 /ɡɚ/ 带儿化音。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['vɪmger] 把 n 误写成 m、词尾也未标儿化，已按美式 ˈvɪnəɡɚ 重标。vinaigrette 是用醋调的油醋汁（成品沙拉汁），不是醋本身，别混。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "wasabi",
+      "chinese": "山葵（日式芥末）",
+      "ipa": "wəˈsɑbi",
+      "image": "vocab/seasonings/08.webp",
+      "analysis": {
+        "sense": "A hot, green Japanese paste made from a pungent root, served with sushi and sashimi.",
+        "definition": "A bright-green, intensely pungent paste grated from the wasabi root (Japanese horseradish), served in small amounts with sushi; its heat hits the nose rather than the tongue.",
+        "examples": [
+          "Mix a little wasabi into the soy sauce.",
+          "This wasabi is so strong it made my eyes water."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "horseradish",
+            "pos": "noun",
+            "chinese": "辣根"
+          }
+        ],
+        "synonyms": [
+          "Japanese horseradish paste"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "horseradish"
+        ],
+        "history": "直接来自日语『山葵』（wasabi）的音译；山葵是日本溪流边的植物，其根茎磨成绿泥。英语借词保留日语读音的大致面貌，重音落在第二音节。",
+        "mnemonic": "wasabi 是日语原词搬家：wa-sa-bi 三拍，辣味直冲鼻子，和寿司是固定搭档。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Wasabi' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，美国寿司店语境里人人会用；超市里多为管装 wasabi paste。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用日语借词；美国寿司文化普及后 wasabi 已是日常词。",
+          "evidence": [
+            "美国寿司店的 wasabi and ginger",
+            "美国超市管装 wasabi paste"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wə ˈsɑ bi",
+          "fastIpa": "wəˈsɑbi",
+          "notes": "重音在第二音节 /sɑ/；首音节弱读 /wə/，别读成『瓦』的重音。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [we'sa:bi] 首元音与长音标注不准，已按美式 wəˈsɑbi 重标。提醒：美国多数寿司店的『wasabi』其实是辣根（horseradish）加绿色素调的仿制品，真山葵很贵；两者别当成同一个词。注意它与黄芥末（mustard）不是一回事：wasabi 是山葵，mustard 是芥菜籽做的酱。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "oil",
+      "chinese": "食用油",
+      "ipa": "ɔɪl",
+      "image": "vocab/seasonings/09.webp",
+      "analysis": {
+        "sense": "A liquid fat used in cooking — for frying, dressing salads, and keeping food from sticking.",
+        "definition": "In the kitchen, any liquid fat pressed or extracted from plants (or rendered from animals) used for frying, sautéing, baking, and dressings, such as vegetable oil or olive oil.",
+        "examples": [
+          "Heat the oil before you add the vegetables.",
+          "This salad needs a little olive oil."
+        ],
+        "forms": [
+          "oils",
+          "oiled",
+          "oiling"
+        ],
+        "wordFamily": [
+          {
+            "word": "olive oil",
+            "pos": "noun",
+            "chinese": "橄榄油"
+          },
+          {
+            "word": "vegetable oil",
+            "pos": "noun",
+            "chinese": "植物油"
+          },
+          {
+            "word": "oily",
+            "pos": "adjective",
+            "chinese": "油腻的"
+          }
+        ],
+        "synonyms": [
+          "cooking fat (liquid)"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 oleum（橄榄油），与 olive 同源；最早专指橄榄油，后扩展为一切油脂，工业革命后又添了石油义。本主题取厨房里的食用油义。",
+        "mnemonic": "oil 和 olive 同根：从橄榄里榨出的第一滴油，就是这个词的老家。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Oil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；本卡是烹饪义，点餐和食谱里默认指食用油。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；发音 /ɔɪl/ 两地相同，海报标音与标准美式基本一致。",
+          "evidence": [
+            "美国食谱里的 vegetable oil",
+            "美国超市的 cooking oil 货架"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɔɪl",
+          "fastIpa": "ɔɪl",
+          "notes": "一个音节：/ɔɪ/ 双元音滑向 /l/ 收尾，别拆成两个音节读。"
+        },
+        "usageNotes": "海报 gloss 只写『油』，本卡按本主题的厨房语境订正为『食用油』。oil 还有石油义（如 oil prices），看语境区分；具体油种要说全名：olive oil、sesame oil（芝麻油）。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "teriyaki sauce",
+      "chinese": "照烧酱",
+      "ipa": "ˌtɛriˈjɑki sɔs",
+      "image": "vocab/seasonings/10.webp",
+      "analysis": {
+        "sense": "A sweet, glossy Japanese glaze made from soy sauce, mirin, and sugar, brushed on grilled meat and fish.",
+        "definition": "A thick, sweet-savory sauce of soy sauce, mirin (or sake), and sugar, used as a marinade and glaze that gives grilled foods a shiny finish.",
+        "examples": [
+          "Brush teriyaki sauce on the chicken while it grills.",
+          "Salmon with teriyaki sauce is my favorite weeknight dinner."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "teriyaki",
+            "pos": "noun/adjective",
+            "chinese": "照烧（做法/口味）"
+          },
+          {
+            "word": "glaze",
+            "pos": "noun",
+            "chinese": "亮面酱汁；糖浆层"
+          }
+        ],
+        "synonyms": [
+          "teriyaki glaze"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "soy sauce"
+        ],
+        "history": "teriyaki 来自日语『照り焼き』：teri 是『光泽』（酱汁刷出的亮面），yaki 是『烤』。照烧酱在美国被瓶装化、甜味加重，成为美式日餐的标志口味。",
+        "mnemonic": "teri 是『亮』、yaki 是『烤』：刷出亮面的烤物酱，就是 teriyaki sauce。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Teriyaki sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国日餐馆和超市里 teriyaki 是固定口味词，可单用作名词/形容词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "日语借词，美英通用；在美国尤其高频，teriyaki chicken 是美式快餐常见菜。",
+          "evidence": [
+            "美国快餐的 teriyaki chicken bowl",
+            "美国超市瓶装 teriyaki sauce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌtɛ ri ˈjɑ ki sɔs",
+          "fastIpa": "ˌtɛriˈjɑki sɔs",
+          "notes": "主重音在 -ya- /jɑ/；te 读 /tɛ/ 不是 /te/，ki 读 /ki/ 短促收尾。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [,teri'ja:ki sɔ:s] 首元音与长音标注不准，已按美式 ˌtɛriˈjɑki sɔs 重标。teriyaki sauce 以酱油为底但加了糖和味醂、质地稠亮，别与纯 soy sauce 混为一谈。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "honey",
+      "chinese": "蜂蜜",
+      "ipa": "ˈhʌni",
+      "image": "vocab/seasonings/11.webp",
+      "analysis": {
+        "sense": "A thick, sweet, golden liquid made by bees, used to sweeten tea, toast, and sauces.",
+        "definition": "A natural sweetener produced by bees from flower nectar; in the kitchen it sweetens drinks and glazes, and in a seasoning lineup it often stands next to syrups and sauces.",
+        "examples": [
+          "Stir a spoon of honey into your tea.",
+          "She drizzled honey over the fried chicken."
+        ],
+        "forms": [
+          "honeys"
+        ],
+        "wordFamily": [
+          {
+            "word": "honeybee",
+            "pos": "noun",
+            "chinese": "蜜蜂"
+          },
+          {
+            "word": "honeycomb",
+            "pos": "noun",
+            "chinese": "蜂巢"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "molasses"
+        ],
+        "history": "源自古英语 hunig，与德语 Honig 同源，是日耳曼语的老词；蜜蜂酿蜜的历史比英语还长。honey 后来还引申出『亲爱的』这一称呼义。",
+        "mnemonic": "honey 记『蜜蜂的金子』：甜、稠、金黄，茶里放一勺就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Honey' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；本卡取食材义。honey 作称呼语（亲爱的）是另一常见用法，靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；海报标音 ['hʌni] 与标准美式一致。",
+          "evidence": [
+            "美国茶饮里的 honey and lemon",
+            "美国超市的 honey bear（小熊瓶蜂蜜）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhʌ ni",
+          "fastIpa": "ˈhʌni",
+          "notes": "重音在第一音节；hu 读 /hʌ/，嘴型放松，别读成『哈尼』的重读双音。"
+        },
+        "usageNotes": "本主题里 honey 是甜味调料担当：淋、蘸、调味都行。注意它与 molasses（糖蜜）颜色像但来源不同：honey 来自蜜蜂，molasses 是制糖副产品。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "barbecue sauce",
+      "chinese": "烧烤酱",
+      "ipa": "ˈbɑrbɪˌkju sɔs",
+      "image": "vocab/seasonings/12.webp",
+      "analysis": {
+        "sense": "A thick, sweet-and-smoky sauce brushed on grilled meat or served on the side for dipping.",
+        "definition": "A cooked sauce — usually tomato-based with vinegar, sugar, and spices — brushed on ribs, chicken, and pulled pork during or after grilling; often shortened to BBQ sauce.",
+        "examples": [
+          "He brushed barbecue sauce on the ribs at the end.",
+          "These wings come with barbecue sauce on the side."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "barbecue",
+            "pos": "noun/verb",
+            "chinese": "烧烤；烤（肉）"
+          },
+          {
+            "word": "BBQ sauce",
+            "pos": "noun",
+            "chinese": "烧烤酱（缩略写法）"
+          }
+        ],
+        "synonyms": [
+          "BBQ sauce"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "steak sauce"
+        ],
+        "history": "barbecue 源自加勒比原住民语 barbacoa（烤肉的木架），经西班牙语进入英语；烧烤酱则是美国南方烧烤文化的产物，以番茄、醋、糖为底，各州配方不同。",
+        "mnemonic": "barbecue sauce 是美国烧烤的『最后一刷』：刷在排骨上闪闪发亮的那层甜辣酱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Barbecue sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；菜单和超市里更常写缩略形 BBQ sauce，读作字母 B-B-Q。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，但烧烤酱文化以美国为中心：Kansas City、Memphis 等地的配方之争是美国饮食常识。",
+          "evidence": [
+            "美国超市的 Sweet Baby Ray's BBQ sauce",
+            "美式烧烤店菜单的 ribs with barbecue sauce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɑr bɪ ˌkju sɔs",
+          "fastIpa": "ˈbɑrbɪˌkju sɔs",
+          "notes": "barbecue 三个音节（ˈbɑrbɪˌkju），主重音在第一音节，bar 带 r 音读 /bɑr/；cue 读 /kju/，别读成『奎』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['bɔ:rbɪkiu: sɔ:s] 首元音与 cue 的读法都失真，已按美式 ˈbɑrbɪˌkju sɔs 重标。steak sauce（如 A.1.）是牛排专用、味更冲，别和通用的 barbecue sauce 混用概念。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "syrup",
+      "chinese": "糖浆",
+      "ipa": "ˈsɪrəp",
+      "image": "vocab/seasonings/13.webp",
+      "analysis": {
+        "sense": "A thick, sweet liquid made from sugar, poured over pancakes and waffles or stirred into drinks as a sweetener.",
+        "definition": "A thick sweet liquid made from sugar — poured on pancakes as maple syrup, or used as the base of liquid medicines like cough syrup.",
+        "examples": [
+          "He poured maple syrup all over his pancakes.",
+          "Add a little syrup to sweeten the iced tea."
+        ],
+        "forms": [
+          "syrups"
+        ],
+        "wordFamily": [
+          {
+            "word": "syrupy",
+            "pos": "adjective",
+            "chinese": "糖浆般黏稠的；过分煽情的"
+          },
+          {
+            "word": "cough syrup",
+            "pos": "noun",
+            "chinese": "止咳糖浆"
+          },
+          {
+            "word": "maple syrup",
+            "pos": "noun",
+            "chinese": "枫糖浆"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "molasses"
+        ],
+        "history": "源自阿拉伯语 sharab（饮料、糖浆），经拉丁语 sirupus 和古法语进入英语；词源本身就是『甜饮料』——从中东的甜饮到美式煎饼的枫糖浆，再到药水基底，一条甜味线串下来。",
+        "mnemonic": "syrup 的祖先是阿拉伯语的『甜饮料』：凡是黏稠香甜的液体，都归它管。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Syrup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；在本主题的调料语境里默认指餐桌甜味糖浆（如 maple syrup 枫糖浆），在药房语境里则指 cough syrup（止咳糖浆）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英同词；美式发音以 /ˈsɪrəp/ 为主（也有人读 /ˈsɝəp/），拼写 syrup 两地相同。",
+          "evidence": [
+            "美国早餐的 maple syrup",
+            "药店货架上的 cough syrup"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɪ rəp",
+          "fastIpa": "ˈsɪrəp",
+          "notes": "重音在第一音节；syr- 读 /sɪr/，末音节读 /əp/，别按海报的 ['sɪrep] 把尾音读成 /rep/。"
+        },
+        "usageNotes": "本主题取餐桌义：淋煎饼、华夫饼的甜味糖浆。同一个词在感冒、药房语境里指止咳糖浆（cough syrup），核心都是『黏稠的甜液』，靠语境区分即可。与 molasses（糖蜜）区分：molasses 是制糖时剩下的深色副产品，味更重、带苦，常用于烘焙，不是餐桌上淋煎饼的那种糖浆。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "chili sauce",
+      "chinese": "辣椒酱",
+      "ipa": "ˈtʃɪli sɔs",
+      "image": "vocab/seasonings/14.webp",
+      "analysis": {
+        "sense": "A spicy sauce made from chili peppers, ranging from sweet-and-mild to fiery, used as a condiment and cooking ingredient.",
+        "definition": "A sauce whose main ingredient is chili peppers, often with vinegar, garlic, and a little sugar; thicker and more spoonable than thin hot sauce, and used for dipping, marinating, and cooking.",
+        "examples": [
+          "Dip the spring rolls in sweet chili sauce.",
+          "This chili sauce adds heat without covering up the flavor."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "chili",
+            "pos": "noun",
+            "chinese": "辣椒"
+          },
+          {
+            "word": "chili pepper",
+            "pos": "noun",
+            "chinese": "辣椒（植株/果实）"
+          },
+          {
+            "word": "hot sauce",
+            "pos": "noun",
+            "chinese": "辣酱（稀汁型）"
+          }
+        ],
+        "synonyms": [
+          "chilli sauce (British spelling)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "hot sauce"
+        ],
+        "history": "chili 源自纳瓦特尔语（墨西哥原住民语）chilli（辣椒），经西班牙语进入英语；美式拼写去掉了一个 l 作 chili，英式保留 chilli。辣椒酱随墨西哥菜、泰式甜辣酱一起进入美国厨房。",
+        "mnemonic": "chili 是墨西哥来的辣椒原名：美式拼写少一个 l，记住『美国辣椒比较瘦』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Chili sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国超市里 sweet chili sauce（泰式甜辣酱）是固定品类。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "本词用美式拼写 chili（单 l）；英式拼作 chilli。美国标签、菜单上一致用 chili。",
+          "evidence": [
+            "美国超市的 sweet chili sauce 标签拼写为 chili",
+            "Sriracha 辣椒酱在美国标签上用 chili"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɪ li sɔs",
+          "fastIpa": "ˈtʃɪli sɔs",
+          "notes": "chili 读 /ˈtʃɪli/：开头是 /tʃ/ 的『吃』音，重音在第一音节；sauce 读 /sɔs/。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['thli sɔ:s] 把 chili 的 /tʃɪ/ 几乎写没了，已按美式 ˈtʃɪli sɔs 重标。与 hot sauce 区分：chili sauce 通常更稠、带甜味或蒜味（如泰式甜辣酱），hot sauce 多是稀汁型纯辣酱（如 Tabasco）。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "jam",
+      "chinese": "果酱",
+      "ipa": "dʒæm",
+      "image": "vocab/seasonings/15.webp",
+      "analysis": {
+        "sense": "A sweet spread made by cooking crushed fruit with sugar, eaten on toast and in sandwiches.",
+        "definition": "A thick, spreadable preserve made from whole or crushed fruit cooked with sugar — pieces of fruit remain in it, unlike clear jelly made from juice only.",
+        "examples": [
+          "She spread strawberry jam on her toast.",
+          "Peanut butter and jam is a classic sandwich filling."
+        ],
+        "forms": [
+          "jams",
+          "jammed",
+          "jamming"
+        ],
+        "wordFamily": [
+          {
+            "word": "jelly",
+            "pos": "noun",
+            "chinese": "果汁果酱（透明无果粒）"
+          },
+          {
+            "word": "preserves",
+            "pos": "noun",
+            "chinese": "果酱（果粒较完整）"
+          },
+          {
+            "word": "marmalade",
+            "pos": "noun",
+            "chinese": "柑橘果酱"
+          }
+        ],
+        "synonyms": [
+          "fruit preserves"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "jelly",
+          "preserves"
+        ],
+        "history": "jam（果酱）一词 18 世纪出现，可能来自 jam（挤压、塞紧）的动词义：水果被压碎、塞进罐子。动词 jam 的『卡住、堵塞』（traffic jam）是同词的另一条义线。",
+        "mnemonic": "jam 是『压进罐子的水果』：果肉压碎熬稠，涂面包的那一层就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Jam' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词；本卡取果酱义。jam 作动词还有『卡住』义（traffic jam 交通堵塞），靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英同词；但注意美式 jelly 与英式用法的差别（见 usageNotes）。",
+          "evidence": [
+            "美国超市的 strawberry jam",
+            "美式童谣与菜单里的 PB&J（花生酱果酱三明治）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dʒæm",
+          "fastIpa": "dʒæm",
+          "notes": "一个音节：/dʒ/ 开头一气呵成读 /dʒæm/，中间只有一个元音 /æ/，别读成两个音节。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [dʒaæm] 多写了一个 a，已按美式 dʒæm 重标。美式三分法要记牢：jam 是果肉熬的（有果粒），jelly 是纯果汁熬的（透明无粒），preserves 果粒最完整；英国人把这几类统称 jam，美国超市标签分得很清。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "oyster sauce",
+      "chinese": "蚝油",
+      "ipa": "ˈɔɪstɚ sɔs",
+      "image": "vocab/seasonings/16.webp",
+      "analysis": {
+        "sense": "A thick, dark, savory sauce made from oyster extract, used to deepen flavor in stir-fries and marinades.",
+        "definition": "A glossy, dark-brown sauce made by cooking down oyster juices with salt and sugar; a Cantonese kitchen staple that adds rich umami to stir-fried vegetables, noodles, and meats.",
+        "examples": [
+          "Add a spoon of oyster sauce to the broccoli stir-fry.",
+          "Oyster sauce makes the marinade taste deeper and richer."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "oyster",
+            "pos": "noun",
+            "chinese": "牡蛎；蚝"
+          },
+          {
+            "word": "stir-fry sauce",
+            "pos": "noun",
+            "chinese": "炒菜酱汁（泛称）"
+          }
+        ],
+        "synonyms": [
+          "oyster-flavored sauce"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "hoisin sauce"
+        ],
+        "history": "蚝油是 19 世纪末广东珠海市南水镇的李锦裳熬蚝汤偶然熬浓而发明的，李锦记由此创立；英语 oyster sauce 是直译名，随粤菜移民进入美国中餐馆后定型。",
+        "mnemonic": "oyster sauce 是『熬干的蚝汤』：蚝（oyster）的鲜味全浓缩在一瓶黑亮酱里。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Oyster sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与烹饪词；美国中餐外卖和超市亚洲区都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 oyster 词尾带儿化音 /ɚ/，本卡按美式收录。",
+          "evidence": [
+            "美国超市李锦记 oyster sauce",
+            "美式中餐的 beef with oyster sauce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔɪ stɚ sɔs",
+          "fastIpa": "ˈɔɪstɚ sɔs",
+          "notes": "oyster 两音节，重音在第一音节；-ter 美式读 /tɚ/ 儿化弱读，别读成『特尔』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA ['ɔɪster sɔ:s] 未标儿化音，已按美式 ˈɔɪstɚ sɔs 重标。与 hoisin sauce（海鲜酱）区分：蚝油真有蚝汁、味咸鲜；海鲜酱是大豆发酵的甜酱，名字里有『海鲜』却不含海鲜。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "relish",
+      "chinese": "腌菜调味酱",
+      "ipa": "ˈrɛlɪʃ",
+      "image": "vocab/seasonings/17.webp",
+      "analysis": {
+        "sense": "A chopped, pickled vegetable sauce — usually sweet pickle relish — spooned onto hot dogs and burgers.",
+        "definition": "A condiment made of finely chopped pickled vegetables (in the US, typically pickled cucumber with sugar and vinegar), served cold as a topping for hot dogs, burgers, and sandwiches.",
+        "examples": [
+          "He put pickle relish and mustard on his hot dog.",
+          "Tuna salad often has a little sweet relish in it."
+        ],
+        "forms": [
+          "relishes",
+          "relished",
+          "relishing"
+        ],
+        "wordFamily": [
+          {
+            "word": "pickle relish",
+            "pos": "noun",
+            "chinese": "酸黄瓜调味酱"
+          },
+          {
+            "word": "relish tray",
+            "pos": "noun",
+            "chinese": "腌菜拼盘"
+          }
+        ],
+        "synonyms": [
+          "pickle relish"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "chutney"
+        ],
+        "history": "源自古法语 reles（剩余物、余味），本义是饭后留下的余味，后引申为开胃的小菜与调味酱；动词 relish（津津有味地享受）与它同源——都是『回味』。",
+        "mnemonic": "relish 是『让热狗有回味』的那一勺酸黄瓜碎：名词是酱，动词是回味无穷。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Relish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国热狗、汉堡语境里 relish 默认指酸黄瓜调味酱（pickle relish）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英同词；甜酸黄瓜版 relish 是美式快餐的固定配料。",
+          "evidence": [
+            "美国棒球场热狗的 relish 配料台",
+            "美国超市 Heinz pickle relish"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛ lɪʃ",
+          "fastIpa": "ˈrɛlɪʃ",
+          "notes": "重音在第一音节；尾音是 /ʃ/ 的『嘘』音，别读成 /l/ 收尾。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『酸辣酱』不准确：relish 是把腌黄瓜等蔬菜切碎调成的酸甜调味酱，并不辣，本卡已订正为『腌菜调味酱』；海报 IPA ['relɪl] 尾音误写成 l，已按美式 ˈrɛlɪʃ 重标。relish 作动词还有『享受、品味』义（relish the moment），与名词同源。与 chutney 区分：chutney 是印度风、水果基底、常带香料与辣味。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "hoisin sauce",
+      "chinese": "海鲜酱",
+      "ipa": "ˈhɔɪsɪn sɔs",
+      "image": "vocab/seasonings/18.webp",
+      "analysis": {
+        "sense": "A thick, sweet-and-salty Chinese sauce made from fermented soybeans, brushed on Peking duck and mu shu pork.",
+        "definition": "A dark, thick, sweet-salty sauce made from fermented soybean paste with garlic, vinegar, and spices; used as a glaze, marinade, and table dip in Cantonese cooking, famously with Peking duck and spring rolls.",
+        "examples": [
+          "Spread hoisin sauce on the pancake before wrapping the duck.",
+          "Hoisin sauce works as a barbecue-style glaze for ribs."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "hoisin",
+            "pos": "noun",
+            "chinese": "海鲜酱（单用形）"
+          },
+          {
+            "word": "Peking duck sauce",
+            "pos": "noun",
+            "chinese": "北京烤鸭酱（美式叫法）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "oyster sauce"
+        ],
+        "history": "hoisin 是粤语『海鲜』（hoi sin）的音译——名字虽带海鲜，酱本身是大豆发酵做的，不含任何海鲜成分；原是蘸海鲜用的酱，名字便留了下来。",
+        "mnemonic": "hoisin 是粤语『海鲜』的音译空降英语：名字念得出，成分里却没有海鲜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Hoisin sauce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语与烹饪词；美国中餐馆里吃烤鸭、木须肉时必见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用粤语借词；发音按英语化读法 /ˈhɔɪsɪn/，不按粤语原音。",
+          "evidence": [
+            "美国中餐馆的 mu shu pork with hoisin sauce",
+            "美国超市李锦记 hoisin sauce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhɔɪ sɪn sɔs",
+          "fastIpa": "ˈhɔɪsɪn sɔs",
+          "notes": "hoisin 两音节，重音在第一音节 /hɔɪ/；sin 读 /sɪn/ 短促，别拖长。"
+        },
+        "usageNotes": "海报标音与标准美式基本一致（仅长音符号差别），已按规范重标为 ˈhɔɪsɪn sɔs。最大的坑在名字：海鲜酱不含海鲜，主料是发酵大豆，味甜咸；与真有蚝汁、味咸鲜的 oyster sauce（蚝油）正好相反，别被中文名带偏。英文菜单上有时也叫 sweet bean sauce，但与中式甜面酱不是同一物。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "pesto",
+      "chinese": "罗勒香蒜酱",
+      "ipa": "ˈpɛstoʊ",
+      "image": "vocab/seasonings/19.webp",
+      "analysis": {
+        "sense": "A bright-green Italian sauce of basil, garlic, pine nuts, Parmesan, and olive oil, tossed with pasta.",
+        "definition": "An uncooked sauce from Genoa, Italy, made by crushing fresh basil leaves with garlic, pine nuts, Parmesan cheese, and olive oil; most often tossed with pasta or spread on sandwiches.",
+        "examples": [
+          "Toss the hot pasta with pesto and a little pasta water.",
+          "This sandwich has pesto instead of mayo."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "pesto pasta",
+            "pos": "noun",
+            "chinese": "青酱意面"
+          },
+          {
+            "word": "basil",
+            "pos": "noun",
+            "chinese": "罗勒"
+          }
+        ],
+        "synonyms": [
+          "basil sauce",
+          "green sauce"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "chimichurri"
+        ],
+        "history": "源自意大利语 pesto，来自 pestare（捣碎），与 pestle（捣药杵）同根：传统做法就是用研钵把罗勒、蒜和松子一点点捣成酱。",
+        "mnemonic": "pesto 的灵魂是『捣』：罗勒蒜松子在研钵里捣成绿酱，动作就是词源。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Pesto' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国意餐馆和超市里 pesto 是固定品类，常直接说 pesto pasta。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "意大利语借词，美英通用；美式读法尾音 /oʊ/ 收尾。",
+          "evidence": [
+            "美国超市罐装 pesto",
+            "美国意餐馆菜单的 chicken pesto sandwich"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɛs toʊ",
+          "fastIpa": "ˈpɛstoʊ",
+          "notes": "重音在第一音节；pe 读 /pɛ/ 嘴巴打开，尾音 to 读 /toʊ/ 双元音。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『香蒜酱』只说对一半：pesto 的主角是罗勒（basil），本卡订正为『罗勒香蒜酱』；海报 IPA ['pestoʊ] 首元音偏 e，已按美式 ˈpɛstoʊ 重标。与 chimichurri 区分：chimichurri 是阿根廷的欧芹蒜油汁、质地稀，pesto 是罗勒加坚果奶酪、质地稠。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "tahini",
+      "chinese": "芝麻酱",
+      "ipa": "təˈhini",
+      "image": "vocab/seasonings/20.webp",
+      "analysis": {
+        "sense": "A smooth, nutty paste made from ground sesame seeds, essential in hummus and Middle Eastern sauces.",
+        "definition": "A creamy paste of hulled, lightly toasted sesame seeds ground with a little oil; a key ingredient in hummus and baba ghanoush, and whisked with lemon and garlic into a sauce for falafel and salads.",
+        "examples": [
+          "Whisk tahini with lemon juice and garlic to make the sauce.",
+          "Good hummus needs plenty of tahini."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sesame",
+            "pos": "noun",
+            "chinese": "芝麻"
+          },
+          {
+            "word": "hummus",
+            "pos": "noun",
+            "chinese": "鹰嘴豆泥"
+          }
+        ],
+        "synonyms": [
+          "sesame paste"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "hummus"
+        ],
+        "history": "源自阿拉伯语 tahina（طحينة），来自 tahan（磨碎）；芝麻磨成酱随中东饮食进入英语，在美国随 hummus 的流行而普及。",
+        "mnemonic": "tahini 的词根是『磨』：芝麻磨到出油成酱，就是 tahini。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about seasonings showing the English word 'Tahini' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国超市和中东餐馆里 tahini 是固定词，hummus 爱好者都认识它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "阿拉伯语借词，美英通用；美式读法首音节弱读 /tə/。",
+          "evidence": [
+            "美国超市的 tahini 罐（常在花生酱附近）",
+            "美式食谱 hummus 配方里的 tahini"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tə ˈhi ni",
+          "fastIpa": "təˈhini",
+          "notes": "重音在第二音节 /hi/；首音节弱读 /tə/，别按海报的 te 读成『忒』。"
+        },
+        "usageNotes": "⚠️ 海报 IPA [te'hi:ni] 首音节未弱化，已按美式 təˈhini 重标。与 hummus 区分：tahini 是纯芝麻酱（原料），hummus 是鹰嘴豆加 tahini 打成的成品泥——tahini 是 hummus 的配料，不是同一个东西。中式芝麻酱（如麻酱）原料做法相近，英语里一般也借 tahini 或 sesame paste 指称。"
+      }
+    }
+  ]
+}
