@@ -1,17 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import {
-  ArrowLeft,
-  ArrowRight,
-  Bookmark,
-  BookmarkCheck,
-  Check,
-  CheckCircle2,
-  ExternalLink,
-  Play,
-  Search,
-  Trash2,
-  X,
-} from 'lucide-react';
+import { ArrowLeft, ArrowRight, Bookmark, BookmarkCheck, ExternalLink, Footprints, Play, Trash2 } from 'lucide-react';
 import { Virtuoso } from 'react-virtuoso';
 import type { ReviewRating, StoredItem } from '../../types';
 import { HighlightedSentence } from '../../components/HighlightedSentence';
@@ -25,32 +13,35 @@ import { buildRedNoteStudyItems, createRedNoteProgressItem } from '../../service
 import { summarizeCatalogProgress, type CatalogProgressIndex } from '../../services/catalogProgress';
 import { catalogProgressItemId } from '../../services/catalogProgressIdentity';
 import { buildCatalogQueue, studyButtonLabel } from '../../services/catalogQueue';
+import { collectionActivity, noteCollectionOpened, resumeLine, endCrossCollectionRun, type CollectionVisit } from '../../services/catalogPlace';
 import type { SentenceReviewFilter } from '../../services/sentenceOrdering';
-import { REVIEW_FILTER_LABELS, sentenceReviewState, type SentenceReviewState } from '../../services/sentenceReviewState';
+import { sentenceReviewState, type SentenceReviewState } from '../../services/sentenceReviewState';
 import { useLatest } from '../../hooks/useStableValue';
 import { useListClock } from '../../hooks/useNow';
 import { collectionStyle } from './realLifeStyle';
 import { filterRedNoteSentences, type RedNoteListScope } from './rednoteFilter';
-import { useRedNoteLineDelete } from './useRedNoteLineDelete';
+import { useGuardedDelete } from './useGuardedDelete';
 import { createSpeechSlot } from './speechSlot';
 import { useReadingEscape } from './useReadingEscape';
 import { useEdgeSwipeBack } from './useEdgeSwipeBack';
+import {
+  EmptyFilteredList, MarkReviewedButton, ReviewFilterBar, ReviewStatePill, RowDeleteButton, RowIconButton,
+} from './catalogListParts';
 
 const sentenceKey = (_index: number, sentence: RedNoteSentence) => sentence.id;
-const listComponents = { Footer: () => <div className="h-[calc(6rem+env(safe-area-inset-bottom))]" /> };
-/** Every state's pill has one width, so a row's pill doesn't change size when its state changes. */
-const STATE_PILL = 'flex min-w-[4.5rem] shrink-0 items-center justify-center rounded-full px-2 py-0.5 text-[10px]';
 
 interface RedNoteSentenceRowProps {
   sentence: RedNoteSentence;
   saved: boolean;
   /** Favorited into the Sentences tab: the row's bookmark is filled. */
   favorite: boolean;
-  /** Where the line stands in review, at the list's clock: its pill, and Reviewed until it's memorized. */
+  /** Where the line stands in review, at the list's clock: its pill, and Got it until it's memorized. */
   state: SentenceReviewState;
   masteryPercent: number;
+  /** The line the learner picks up at (services/catalogPlace): the row says so. */
+  resumeHere: boolean;
   onOpen: (sentence: RedNoteSentence) => void;
-  /** Reviewed: records a review of the line. The list guards it, so one press reviews one row. */
+  /** Got it: records a review of the line. The list guards it, so one press reviews one row. */
   onMarkReviewed: (sentence: RedNoteSentence) => void;
   /** Favorites the line into the Sentences tab, or takes its favorite away. */
   onToggleFavorite: (sentence: RedNoteSentence) => void;
@@ -63,9 +54,9 @@ interface RedNoteSentenceRowProps {
 }
 
 /**
- * One line of an episode, as the card's front: the real frame on the left, the complete sentence and its IPA on
- * the right. Opening it opens the sentence lesson, where the card flips to its SentenceAnalysisView — the same
- * flow as a Real Life line.
+ * One line of an episode, as the card's front: the real frame on the left; the complete sentence, its IPA and
+ * who says it on the right; and along the bottom its review pill and its actions (Got it, hear it, favorite it
+ * into Sentences, delete it). Opening it opens the sentence lesson, where the card flips to its analysis.
  */
 export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
   sentence,
@@ -73,6 +64,7 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
   favorite,
   state,
   masteryPercent,
+  resumeHere,
   onOpen,
   onMarkReviewed,
   onToggleFavorite,
@@ -88,7 +80,9 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
         tabIndex={0}
         onClick={() => onOpen(sentence)}
         onKeyDown={activateOnEnterOrSpace(() => onOpen(sentence))}
-        className="group cursor-pointer rounded-2xl border border-slate-200 bg-white p-3 shadow-sm transition-all hover:border-indigo-200 hover:shadow-md sm:p-3.5"
+        className={`group cursor-pointer rounded-2xl border bg-white p-3 shadow-sm transition-all hover:shadow-md sm:p-3.5 ${
+          resumeHere ? 'border-indigo-300 ring-2 ring-indigo-100' : 'border-slate-200 hover:border-indigo-200'
+        }`}
         title="Open the full sentence lesson"
       >
         <div className="flex items-start gap-3">
@@ -104,6 +98,11 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
             </span>
           </div>
           <div className="min-w-0 flex-1">
+            {resumeHere && (
+              <p className="mb-1 flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-indigo-600">
+                <Footprints size={11} /> Pick up here
+              </p>
+            )}
             <p className="text-sm leading-relaxed text-slate-800 sm:text-base">
               <HighlightedSentence
                 text={sentence.markedText}
@@ -119,79 +118,42 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
                 <span lang="zh-CN" className="font-semibold">原字幕：</span>{sentence.sourceText}
               </p>
             )}
-            <div className="mt-2 flex items-center gap-2">
-              {sentence.speaker && (
-                <span lang="zh-CN" className="shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-500">
-                  {sentence.speaker}
-                </span>
-              )}
-              {saved && (
-                <span className="flex shrink-0 items-center gap-1 rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-600">
-                  <BookmarkCheck size={11} /> Saved
-                </span>
-              )}
-              {state === 'memorized' ? (
-                <span className={`${STATE_PILL} gap-1 bg-emerald-50 font-bold text-emerald-700`}>
-                  <CheckCircle2 size={11} /> {masteryPercent}%
-                </span>
-              ) : state === 'due' ? (
-                <span className={`${STATE_PILL} bg-orange-50 font-bold text-orange-600`}>{REVIEW_FILTER_LABELS.due}</span>
-              ) : (
-                <span className={`${STATE_PILL} bg-slate-100 font-semibold text-slate-500`}>{REVIEW_FILTER_LABELS.unreviewed}</span>
-              )}
-              <div className="ml-auto flex shrink-0 items-center gap-2">
-                {state !== 'memorized' && (
-                  <button
-                    type="button"
-                    onClick={event => {
-                      event.stopPropagation();
-                      if (event.detail > 1) return;
-                      onMarkReviewed(sentence);
-                    }}
-                    className="flex min-h-8 items-center gap-1 rounded-lg bg-emerald-50 px-2.5 text-xs font-bold text-emerald-700 transition-colors hover:bg-emerald-100"
-                    title="Mark as reviewed"
-                  >
-                    <Check size={12} /> Reviewed
-                  </button>
+            {(sentence.speaker || (saved && !favorite)) && (
+              <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                {sentence.speaker && (
+                  <span lang="zh-CN" className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-500">
+                    {sentence.speaker}
+                  </span>
                 )}
+                {saved && !favorite && (
+                  <span className="flex items-center gap-1 rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-600">
+                    <BookmarkCheck size={11} /> Saved
+                  </span>
+                )}
+              </div>
+            )}
+            <div className="mt-2 flex items-center gap-1">
+              <ReviewStatePill state={state} masteryPercent={masteryPercent} />
+              <div className="ml-auto flex shrink-0 items-center gap-0.5">
+                {state !== 'memorized' && <MarkReviewedButton onPress={() => onMarkReviewed(sentence)} />}
                 <SentenceSpeakerButton
                   text={sentence.text}
                   audioUrl={sentence.audio ? `/${sentence.audio}` : undefined}
-                  className="rounded-full p-1.5 hover:bg-indigo-50"
-                  iconSize={15}
+                  className="rounded-full p-2 hover:bg-indigo-50"
+                  iconSize={16}
                   stopOnUnmount={false}
                   onPlaybackStart={onPlaybackStart}
                 />
-                <button
-                  type="button"
-                  onClick={event => {
-                    event.stopPropagation();
-                    if (event.detail > 1) return;
-                    onToggleFavorite(sentence);
-                  }}
-                  className={`flex h-8 w-8 items-center justify-center rounded-full transition-colors ${favorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:bg-indigo-50 hover:text-indigo-600'}`}
+                <RowIconButton
+                  label={favorite ? 'Remove from favorites' : 'Favorite this sentence'}
                   title={favorite ? 'Favorited — find it in Sentences' : 'Favorite into Sentences'}
-                  aria-label={favorite ? 'Remove from favorites' : 'Favorite this sentence'}
-                  aria-pressed={favorite}
+                  pressed={favorite}
+                  onPress={() => onToggleFavorite(sentence)}
                 >
                   <Bookmark size={15} fill={favorite ? 'currentColor' : 'none'} />
-                </button>
-                {onDelete && (
-                  <button
-                    type="button"
-                    onClick={event => {
-                      event.stopPropagation();
-                      if (event.detail > 1) return;
-                      onDelete(sentence);
-                    }}
-                    className="flex h-8 w-8 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
-                    title="Delete this line — the undo pill brings it back"
-                    aria-label="Delete this sentence"
-                  >
-                    <Trash2 size={15} />
-                  </button>
-                )}
-                <ArrowRight size={15} className="text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400" />
+                </RowIconButton>
+                {onDelete && <RowDeleteButton noun="sentence" onPress={() => onDelete(sentence)} />}
+                <ArrowRight size={15} className="ml-0.5 hidden text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400 sm:block" />
               </div>
             </div>
           </div>
@@ -206,15 +168,17 @@ interface RedNoteCollectionScreenProps {
   progressIndex: CatalogProgressIndex;
   /** The learner's favorites, by catalog sentence id (rednoteFavorites.ts), from the same items as the progress. */
   favorites: ReadonlyMap<string, StoredItem>;
+  /** This device's last visit to the episode (services/catalogPlace), read as the screen opens. */
+  visit: CollectionVisit | undefined;
   onClose: () => void;
   onOpenSentence: (ordered: StoredItem[], index: number) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   isSentenceSaved: (text: string) => boolean;
   /** Favorites a line into the Sentences tab, or takes its favorite away. */
   onToggleRedNoteFavorite: (sentence: RedNoteSentence) => void;
-  /** Deletes a line from the learner's scenes (its favorite goes with it); the undo pill offers it back. */
+  /** Deletes a line from the learner's scenes (a favorite saved from it stays); the undo pill offers it back. */
   onDeleteSentence: (sentence: RedNoteSentence) => void;
-  /** Deletes the whole episode from the learner's scenes (its lines' favorites go with it). */
+  /** Deletes the whole episode from the learner's scenes (favorites saved from its lines stay). */
   onDeleteCollection: () => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
@@ -223,13 +187,14 @@ interface RedNoteCollectionScreenProps {
 
 /**
  * An episode's lines, narrowed by review state and search, and Study for the search in view. Its parent mounts
- * it afresh for each episode opened, so every episode starts on All with an empty search, counting what's due
- * from the time it opened (useListClock, as the Real Life list does).
+ * it afresh for each episode opened, so every episode starts on All with an empty search, scrolled to the line
+ * the learner picks up at (services/catalogPlace) and counting what's due from the time it opened.
  */
 export function RedNoteCollectionScreen({
   collection,
   progressIndex,
   favorites,
+  visit,
   onClose,
   onOpenSentence,
   onUpdateSRS,
@@ -245,6 +210,17 @@ export function RedNoteCollectionScreen({
   const [query, setQuery] = useState('');
   const scope = useMemo<RedNoteListScope>(() => ({ reviewFilter, query: query.trim() }), [reviewFilter, query]);
   const { now, noteOpened } = useListClock(scope);
+
+  // Where the learner picks up (services/catalogPlace): the row marked "Pick up here". It follows them — a line
+  // shown in a lesson or a Got it on the list moves it on — while the list's first scroll is the place as the
+  // screen opened, so the list doesn't jump under them.
+  const resume = useMemo(() => {
+    const lines = { id: collection.id, lines: collection.sentences };
+    return resumeLine(lines, collectionActivity(lines, visit, progressIndex), progressIndex, now);
+  }, [collection, visit, progressIndex, now]);
+  const [initialTopIndex] = useState(() => Math.max(0, (resume?.index ?? 0) - 1));
+  // Opening the episode is a visit, noted after the place above was read from the previous one.
+  useEffect(() => { noteCollectionOpened('rednote', collection.id); }, [collection.id]);
 
   useReadingEscape(() => (query ? setQuery('') : onClose()));
   // A rightward swipe anywhere goes back the same way (useEdgeSwipeBack): with a search typed, it clears that first.
@@ -269,6 +245,7 @@ export function RedNoteCollectionScreen({
   const studyLabel = studyButtonLabel(studyQueue);
 
   const openSentence = (ordered: readonly RedNoteSentence[], index: number) => {
+    endCrossCollectionRun('rednote');
     onOpenSentence(buildRedNoteStudyItems(ordered, progressIndex, Date.now()), index);
     noteOpened();
   };
@@ -282,7 +259,7 @@ export function RedNoteCollectionScreen({
     const { filtered, openSentence } = latest.current;
     openSentence(filtered, filtered.indexOf(sentence));
   }, [latest]);
-  // One Reviewed per press across the list, as on the Real Life list (its 0.5 s guard).
+  // One Got it per press across the list, as on the Real Life list (its 0.5 s guard).
   const lastListReviewAt = useRef(-Infinity);
   const markReviewed = useCallback((sentence: RedNoteSentence) => {
     if (!acceptListReview(lastListReviewAt, Date.now())) return;
@@ -295,8 +272,10 @@ export function RedNoteCollectionScreen({
   const toggleFavorite = useCallback((sentence: RedNoteSentence) => {
     onToggleRedNoteFavorite(sentence);
   }, [onToggleRedNoteFavorite]);
-  // The list's line Delete, guarded like the line's lesson (useRedNoteLineDelete): one deletion per press.
-  const deleteSentence = useRedNoteLineDelete(onDeleteSentence);
+  // The list's line Delete and the episode's, guarded like the line's lesson (useGuardedDelete): one per press.
+  const deleteSentence = useGuardedDelete(onDeleteSentence);
+  const deleteCollection = useGuardedDelete(onDeleteCollection);
+  const resumeId = resume?.line.id ?? null;
   const renderSentence = useCallback((_index: number, sentence: RedNoteSentence) => {
     const progressItem = progressIndex.get(sentence.id);
     const state = sentenceReviewState(progressItem?.srs, now);
@@ -307,6 +286,7 @@ export function RedNoteCollectionScreen({
         favorite={favorites.has(sentence.id)}
         state={state}
         masteryPercent={progressItem?.srs ? Math.round(SRSAlgorithm.getMasteryLevel(progressItem.srs).percentage) : 0}
+        resumeHere={sentence.id === resumeId}
         onOpen={openFromList}
         onMarkReviewed={markReviewed}
         onToggleFavorite={toggleFavorite}
@@ -316,16 +296,26 @@ export function RedNoteCollectionScreen({
         onOpenCard={onOpenCard}
       />
     );
-  }, [now, progressIndex, favorites, isSentenceSaved, openFromList, markReviewed, toggleFavorite, deleteSentence, speech, findSaved, onOpenCard]);
+  }, [now, progressIndex, favorites, isSentenceSaved, resumeId, openFromList, markReviewed, toggleFavorite, deleteSentence, speech, findSaved, onOpenCard]);
+
+  // The list's foot: room above the tab bar, and the episode's Delete, out of the way of the header's Study.
+  const listComponents = useMemo(() => ({
+    Footer: () => (
+      <div className="mx-auto flex max-w-5xl justify-center px-3 pb-[calc(6rem+env(safe-area-inset-bottom))] pt-6">
+        <button
+          type="button"
+          onClick={() => deleteCollection(undefined)}
+          className="flex min-h-9 items-center gap-1.5 rounded-xl px-3 text-xs font-semibold text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
+        >
+          <Trash2 size={14} /> Delete this episode
+        </button>
+      </div>
+    ),
+  }), [deleteCollection]);
 
   const style = collectionStyle[collection.accent];
   const CollectionIcon = style.icon;
   const shownQuery = scope.query;
-  const emptyScope = [
-    'No',
-    reviewFilter === 'all' ? '' : REVIEW_FILTER_LABELS[reviewFilter].toLowerCase(),
-    'sentences',
-  ].filter(Boolean).join(' ');
 
   return (
     <div className="flex h-full min-h-0 flex-col bg-slate-50" style={{ touchAction: 'pan-y pinch-zoom' }} {...edgeSwipeBack}>
@@ -341,7 +331,7 @@ export function RedNoteCollectionScreen({
             >
               <ArrowLeft size={19} />
             </button>
-            <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl ${style.soft}`}>
+            <span className={`hidden h-10 w-10 shrink-0 items-center justify-center rounded-2xl sm:flex ${style.soft}`}>
               <CollectionIcon size={20} />
             </span>
             <div className="min-w-0 flex-1">
@@ -350,7 +340,7 @@ export function RedNoteCollectionScreen({
                 <span className="shrink-0 text-xs font-medium text-slate-400">{collection.sentences.length}</span>
               </div>
               <p className="truncate text-[11px] text-slate-500 sm:hidden">
-                {progress.masteryScore}% mastery · {progress.reviewed}/{progress.total} reviewed
+                {progress.reviewed}/{progress.total} reviewed · {progress.due} due · {progress.masteryScore}% mastery
               </p>
               <p lang="zh-CN" className="hidden truncate text-[11px] text-slate-500 sm:block sm:text-xs">{collection.description}</p>
             </div>
@@ -359,19 +349,10 @@ export function RedNoteCollectionScreen({
             </span>
             <button
               type="button"
-              onClick={onDeleteCollection}
-              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
-              title="Delete this episode — the undo pill brings it back"
-              aria-label="Delete this episode"
-            >
-              <Trash2 size={17} />
-            </button>
-            <button
-              type="button"
               onClick={startStudy}
               disabled={studyQueue.sentences.length === 0}
               className="flex min-h-10 min-w-[6.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-3 text-xs font-bold text-white transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-300"
-              title={`${studyLabel === 'Practice' ? 'Practice' : 'Study'} ${collection.title}`}
+              title={`${studyLabel === 'Practice' ? 'Practice' : 'Study'} ${collection.title}: due lines first, then new ones`}
             >
               <Play size={14} fill="currentColor" /> <span className="tabular-nums">{studyLabel}</span>
             </button>
@@ -383,56 +364,26 @@ export function RedNoteCollectionScreen({
             <div><p className="text-sm font-bold text-orange-600">{progress.due}</p><p className="text-[10px] text-slate-400">due · {progress.unreviewed} new</p></div>
           </div>
 
-          <div className="relative mt-3">
-            <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
-            <input
-              value={query}
-              onChange={event => setQuery(event.target.value)}
-              placeholder="Search this episode…"
-              aria-label={`Search ${collection.title}`}
-              className="w-full rounded-xl border border-slate-200 bg-slate-50 py-2 pl-9 pr-9 text-sm text-slate-700 outline-none transition-colors placeholder:text-slate-400 focus:border-indigo-300 focus:bg-white"
-              autoComplete="off"
-              autoCapitalize="off"
-            />
-            {query && (
-              <button
-                type="button"
-                onClick={() => setQuery('')}
-                className="absolute right-0.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center text-slate-400 hover:text-slate-600"
-                title="Clear search"
-                aria-label="Clear search"
+          <ReviewFilterBar
+            query={query}
+            onQueryChange={setQuery}
+            placeholder="Search this episode…"
+            searchLabel={`Search ${collection.title}`}
+            reviewFilter={reviewFilter}
+            onReviewFilterChange={setReviewFilter}
+            summary={progress}
+            activeChipClass={style.active}
+            trailing={(
+              <a
+                href={collection.sourceUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="ml-auto inline-flex min-h-8 shrink-0 items-center gap-1 rounded-full bg-rose-50 px-3 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100"
               >
-                <X size={15} />
-              </button>
+                <span lang="zh-CN">小红书原视频</span> <ExternalLink size={11} />
+              </a>
             )}
-          </div>
-
-          <div className="mt-2 flex gap-1.5 overflow-x-auto pb-0.5 no-scrollbar">
-            {([
-              ['all', progress.total],
-              ['unreviewed', progress.unreviewed],
-              ['due', progress.due],
-              ['memorized', progress.memorized],
-            ] as [SentenceReviewFilter, number][]).map(([key, count]) => (
-              <button
-                type="button"
-                key={key}
-                onClick={() => setReviewFilter(key)}
-                aria-pressed={reviewFilter === key}
-                className={`inline-flex min-h-8 shrink-0 items-center gap-1 rounded-full px-3 text-xs font-semibold transition-colors ${reviewFilter === key ? style.active : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}
-              >
-                {REVIEW_FILTER_LABELS[key]} <span className={reviewFilter === key ? 'text-white/70' : 'text-slate-400'}>{count}</span>
-              </button>
-            ))}
-            <a
-              href={collection.sourceUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="ml-auto inline-flex min-h-8 shrink-0 items-center gap-1 rounded-full bg-rose-50 px-3 text-xs font-semibold text-rose-700 transition-colors hover:bg-rose-100"
-            >
-              <span lang="zh-CN">小红书原视频</span> <ExternalLink size={11} />
-            </a>
-          </div>
+          />
 
           {collection.sourceNote && (
             <p lang="zh-CN" className="mt-2 text-[11px] text-slate-400">{collection.sourceNote}</p>
@@ -441,30 +392,22 @@ export function RedNoteCollectionScreen({
       </header>
 
       {filtered.length === 0 ? (
-        <div className="flex flex-1 flex-col items-center justify-center px-6 pb-24 text-center">
-          <Search size={42} className="mb-3 text-slate-200" />
-          <p className="text-sm font-medium text-slate-500">
-            {shownQuery ? `${emptyScope} match “${shownQuery}”` : emptyScope}
-          </p>
-          <div className="mt-1 flex gap-4">
-            {query && (
-              <button type="button" onClick={() => setQuery('')} className="min-h-8 text-xs font-semibold text-indigo-600 hover:text-indigo-700">
-                Clear search
-              </button>
-            )}
-            {reviewFilter !== 'all' && (
-              <button type="button" onClick={() => setReviewFilter('all')} className="min-h-8 text-xs font-semibold text-indigo-600 hover:text-indigo-700">
-                Show all sentences
-              </button>
-            )}
-          </div>
-        </div>
+        <EmptyFilteredList
+          noun="sentences"
+          query={shownQuery}
+          reviewFilter={reviewFilter}
+          onClearQuery={() => setQuery('')}
+          onShowAll={() => setReviewFilter('all')}
+        />
       ) : (
         <Virtuoso
           className="min-h-0 flex-1"
           style={{ touchAction: 'pan-y pinch-zoom' }}
           data={filtered}
           overscan={400}
+          // The place is an index into the whole list: it applies only while the list is the whole list (a
+          // list remounted under a filter or a search, after an empty one, starts at its top).
+          initialTopMostItemIndex={reviewFilter === 'all' && !scope.query ? initialTopIndex : 0}
           onScroll={onScroll}
           components={listComponents}
           computeItemKey={sentenceKey}

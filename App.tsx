@@ -524,6 +524,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
             progressItems={allSentenceItems}
             onToggleCatalogFavorite={handleToggleRedNoteFavoriteSentence}
             onCommitItemChanges={commitItemChanges}
+            onRepairItem={patchLiveItem}
             vocabFavoriteItems={libraryWords}
             onToggleVocabFavorite={handleToggleVocabFavorite}
             onToggleVocabExampleFavorite={handleToggleVocabExampleFavorite}

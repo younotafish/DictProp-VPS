@@ -20,7 +20,6 @@ import { stripSentenceMarkers } from '../../services/sentenceMarkers';
 import { normalizeSentenceIdentity } from '../../services/sentenceIdentity';
 import { endLesson, noteLessonSentence } from '../../services/lessonTrail';
 import { catalogFavoriteKey } from '../../services/catalogFavorites';
-import { redNoteFavoriteItemId } from '../../services/rednoteFavorites';
 import { preloadCards } from './cardReading';
 import { useAutoplayPreloadPlan } from './useAutoplayPreloadPlan';
 import { resolveSentenceUnderReview } from './sentenceUnderReview';
@@ -162,7 +161,13 @@ export function SentenceReviewView({
   // nested in it (an example sentence opened over a word card) from binding or ending the essay's lesson.
   const viewToken = useRef({}).current;
   useEffect(() => {
-    if (currentSentenceSnapshot) noteLessonSentence(viewToken, currentSentenceSnapshot);
+    if (currentSentenceSnapshot) {
+      noteLessonSentence(viewToken, currentSentenceSnapshot);
+      // A catalog line shown is where its collection's list picks up next time. services/catalogPlace hears
+      // it as an event rather than being imported: it rides with the catalog tabs, and a module shared by this
+      // view and them would split into a chunk of its own, over the core-graph budget.
+      window.dispatchEvent(new CustomEvent('dictprop:catalog-line-shown', { detail: currentSentenceSnapshot }));
+    }
     // A new copy of the same sentence (a listen, a review) is still the same place in the lesson.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentSentenceSnapshot?.data.id]);
@@ -193,25 +198,34 @@ export function SentenceReviewView({
   const catalogFavorite = !!catalogSentenceData?.catalogSentenceId && !!catalogFavoriteKind &&
     !!catalogFavoriteIds?.has(catalogFavoriteKey(catalogFavoriteKind, catalogSentenceData.catalogSentenceId));
   // A RedNote line's lesson also offers its Delete (SentenceActionsRow): the line goes out of the learner's
-  // scenes, its favorite with it, under the library's undo offer. The plan is the line's own record flagged
-  // (services/rednoteDeletions.ts's model, built here from the item under review) plus the favorite's id —
-  // the commit ignores the id when no favorite is live. The destructive guard is the delete's own
-  // (useSentenceActions guards the library delete the same way), so a double tap deletes once.
+  // scenes under the library's undo offer; a favorite saved from it stays, as the learner's own sentence. The
+  // plan is the line's own progress record flagged (services/catalogDeletions.ts's model). The record is the run's sentence item, never `currentItem`: that is the sentence's
+  // source word card, and writing it under the record's id would turn the record into a word card, losing
+  // its schedule and hiding nothing. The destructive guard is the delete's own (useSentenceActions guards
+  // the library delete the same way), so a double tap deletes once.
   const lastCatalogDeleteAtRef = useRef(-Infinity);
   const handleDeleteCatalogLine = () => {
-    if (catalogFavoriteKind !== 'rednote' || !catalogSentenceData?.catalogSentenceId || !onCommitItemChanges) return;
+    // The live record, not the run's snapshot: a Got it given in this lesson has moved the live one on (its
+    // schedule and server revision), and writing the snapshot back would undo that review and send the server
+    // a stale revision it refuses, so the deletion would never land.
+    const snapshot = currentSentenceSnapshot;
+    const record = snapshot
+      ? savedSentenceItemsRef.current.find(item => item.data.id === snapshot.data.id && !item.isDeleted) ?? snapshot
+      : null;
+    const recordData = record?.data as SentenceData | undefined;
+    if (catalogFavoriteKind !== 'rednote' || !record || record.type !== 'sentence' || !onCommitItemChanges) return;
+    if (recordData?.catalogKind !== 'rednote' || !recordData.catalogSentenceId) return;
     if (!acceptDestructive(lastCatalogDeleteAtRef, performance.now())) return;
-    const sentenceId = catalogSentenceData.catalogSentenceId;
     onCommitItemChanges({
       upserts: [{
-        ...currentItem,
+        ...record,
         isDeleted: false,
         updatedAt: Date.now(),
-        data: { ...catalogSentenceData, catalogDeleted: true },
+        data: { ...recordData, catalogDeleted: true },
       }],
-      deleteIds: [redNoteFavoriteItemId(sentenceId)],
-      message: `Deleted “${catalogSentenceData.text}”`,
-      detailRecordId: currentItem.data.id,
+      deleteIds: [],
+      message: `Deleted “${stripSentenceMarkers(recordData.text)}”`,
+      detailRecordId: record.data.id,
     });
   };
   // A term looked up from the sentence, or from its analysis, carries the sentence, so the search shows it above the

@@ -34,9 +34,10 @@ test('the word card\'s front offers the word\'s own pronounce button, in the sys
 
 test('the footer teaches the aligned gestures: band taps for the examples, a left swipe for the word, vertical swipes to move', () => {
   const html = render(penneIndex);
-  assert.match(html, /Tap the top half for the examples/);
-  assert.match(html, /swipe ← to hear the word/);
-  assert.match(html, /↑ ↓ for the next word/);
+  assert.match(html, /tap the top half for the examples/);
+  assert.match(html, /←: hear it/);
+  assert.match(html, /swipe ↑ ↓: next word/);
+  assert.match(html, /Double-tap: Got it/);
   // The old teaching — a left swipe opens the analysis — is gone; the analysis keeps its button.
   assert.doesNotMatch(html, /for its analysis/);
   assert.match(html, /Word analysis/);

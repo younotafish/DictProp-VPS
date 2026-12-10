@@ -18,7 +18,10 @@ import {
   visibleRedNoteCollections,
 } from '../../services/rednoteDeletions.ts';
 import { RedNoteSentenceRow } from '../../views/reading/RedNoteCollectionScreen.tsx';
-import { useRedNoteLineDelete } from '../../views/reading/useRedNoteLineDelete.ts';
+import { useGuardedDelete } from '../../views/reading/useGuardedDelete.ts';
+import { MarkReviewedButton, RowDeleteButton, RowIconButton } from '../../views/reading/catalogListParts.tsx';
+
+const HOOKLESS_PARTS = new Set<unknown>([RowDeleteButton, RowIconButton, MarkReviewedButton]);
 
 const analysis = { scene: 'A scene.' } as unknown as SentenceAnalysis;
 
@@ -59,7 +62,7 @@ test('a line deletion with no record yet creates its record, flagged', () => {
   assert.equal(record.isDeleted, undefined);
   // And the flag is what the index reads back.
   const deletions = indexRedNoteDeletions([record]);
-  assert.deepEqual([...deletions.sentences], ['betty-001:01']);
+  assert.deepEqual([...deletions.lines], ['betty-001:01']);
   assert.equal(deletions.collections.size, 0);
 });
 
@@ -75,12 +78,11 @@ test('a line deletion flags the learner’s own record in place, keeping its sch
   assert.equal((own.data as SentenceData).catalogDeleted, undefined);
 });
 
-test('a line deletion names its live favorite for the commit to delete with it', () => {
+test('a line deletion keeps its favorite: the learner’s own sentence stays in Sentences', () => {
   const line = sentence('betty-001', 1);
   const favorite = createRedNoteFavoriteItem(redNoteFavoriteDraft(line), 60);
-  const other = createRedNoteFavoriteItem(redNoteFavoriteDraft(sentence('betty-002', 1)), 60);
-  const plan = planRedNoteSentenceDeletion([favorite, other], line, 100);
-  assert.deepEqual(plan.deleteIds, [favorite.data.id]);
+  const plan = planRedNoteSentenceDeletion([favorite], line, 100);
+  assert.deepEqual(plan.deleteIds, []);
 });
 
 test('an episode tombstone files as a rednote record, never as the learner’s own sentence', () => {
@@ -96,18 +98,15 @@ test('an episode tombstone files as a rednote record, never as the learner’s o
   assert.equal(isRedNoteDeletionRecord(tombstone), true);
   const deletions = indexRedNoteDeletions([tombstone]);
   assert.deepEqual([...deletions.collections], ['betty-001']);
-  assert.equal(deletions.sentences.size, 0);
+  assert.equal(deletions.lines.size, 0);
 });
 
-test('an episode deletion names the tombstone and every live favorite of its lines, and no other’s', () => {
+test('an episode deletion is its tombstone alone: favorites saved from its lines stay', () => {
   const episode = collection('betty-001', 2);
-  const favA = createRedNoteFavoriteItem(redNoteFavoriteDraft(episode.sentences[0] as RedNoteSentence), 60);
-  const favB = createRedNoteFavoriteItem(redNoteFavoriteDraft(episode.sentences[1] as RedNoteSentence), 60);
-  const favOther = createRedNoteFavoriteItem(redNoteFavoriteDraft(sentence('live-001', 1)), 60);
-  const plan = planRedNoteCollectionDeletion([favA, favB, favOther], episode, 100);
+  const plan = planRedNoteCollectionDeletion([], episode, 100);
   assert.equal(plan.upserts.length, 1);
   assert.equal((plan.upserts[0]?.data as SentenceData).catalogCollectionId, 'betty-001');
-  assert.deepEqual(new Set(plan.deleteIds), new Set([favA.data.id, favB.data.id]));
+  assert.deepEqual(plan.deleteIds, []);
 });
 
 test('the visible catalog drops deleted episodes and lines, and keeps the rest by identity', () => {
@@ -154,7 +153,7 @@ test('the undo restore marks a created tombstone deleted, so the removal syncs',
 test('the deletion state survives a JSON round trip, as sync carries it', () => {
   const record = planRedNoteSentenceDeletion([], sentence('betty-001', 1), 100).upserts[0] as StoredItem;
   const carried = JSON.parse(JSON.stringify(record)) as StoredItem;
-  assert.deepEqual([...indexRedNoteDeletions([carried]).sentences], ['betty-001:01']);
+  assert.deepEqual([...indexRedNoteDeletions([carried]).lines], ['betty-001:01']);
 });
 
 /** Runs a hook once, in a server render, and hands back what it returned; refs and callbacks keep working after. */
@@ -177,8 +176,14 @@ function elements<P>(row: unknown, props: P): ReactElement<RowElementProps>[] {
   const walk = (node: unknown) => {
     if (Array.isArray(node)) return node.forEach(walk);
     if (!node || typeof node !== 'object' || !('props' in node)) return;
-    out.push(node as ReactElement<RowElementProps>);
-    walk((node as ReactElement<RowElementProps>).props.children);
+    const element = node as ReactElement<RowElementProps>;
+    out.push(element);
+    // The row's own action buttons (catalogListParts) are hookless components: expand them to their markup.
+    if (typeof element.type === 'function' && HOOKLESS_PARTS.has(element.type)) {
+      walk((element.type as (p: unknown) => unknown)(element.props));
+      return;
+    }
+    walk(element.props.children);
   };
   walk((row as { type: (p: P) => ReactElement }).type(props));
   return out;
@@ -202,12 +207,12 @@ test('a touch double tap across two rows’ Delete buttons deletes one line, and
     commits.push(...plan.upserts.map(item => item.data.id));
     openOffer = line.id;
   };
-  const deleteLine = capture(() => useRedNoteLineDelete(commitDelete));
+  const deleteLine = capture(() => useGuardedDelete(commitDelete));
 
   const episode = collection('betty-001', 2);
   const pressRowDelete = (line: RedNoteSentence) => {
     const row = elements(RedNoteSentenceRow, {
-      sentence: line, saved: false, favorite: false, state: 'unreviewed' as const, masteryPercent: 0,
+      sentence: line, saved: false, favorite: false, state: 'unreviewed' as const, masteryPercent: 0, resumeHere: false,
       onOpen: () => {}, onMarkReviewed: () => {}, onToggleFavorite: () => {}, onDelete: deleteLine,
       onPlaybackStart: () => {},
     });

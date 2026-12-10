@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ArrowRight, Bookmark, CheckCircle2, Volume2, X } from 'lucide-react';
+import { ArrowRight, Bookmark, CheckCircle2, Sparkles, Trash2, Volume2, X } from 'lucide-react';
 import type { ReviewRating } from '../../types';
 import { useEscapeLayer } from '../../components/escapeStack';
 import { vocabWordTouchAction } from '../../components/swipeDirection';
@@ -10,6 +10,8 @@ import {
 } from '../../services/neuralTts';
 import { toggleActionFor } from '../../services/audio/playbackToggle';
 import { SRSAlgorithm } from '../../services/srsAlgorithm';
+import { acceptDestructive } from '../../services/actionGuards';
+import { noteCatalogLineShown } from '../../services/catalogPlace';
 import type { CatalogProgressIndex } from '../../services/catalogProgress';
 import { sentenceReviewState } from '../../services/sentenceReviewState';
 import type { VocabTheme, VocabWord } from '../../services/vocabCatalog';
@@ -44,7 +46,29 @@ interface VocabWordReviewViewProps {
   onToggleExampleFavorite: (word: VocabWord) => void;
   /** Rates the word shown; the caller writes it to the word's catalog progress record, seeding one if needed. */
   onRate: (word: VocabWord, rating: ReviewRating) => void;
+  /** Deletes the word shown from the learner's theme; the caller takes it out of `words`, and the undo pill offers it back. */
+  onDelete?: (word: VocabWord) => void;
   onClose: () => void;
+}
+
+/** What the confirmation after a rating says, by the rating. */
+const RATED_LABEL: Record<ReviewRating, string> = {
+  again: 'Again — it comes back soon',
+  hard: 'Hard',
+  good: 'Remembered!',
+  easy: 'Easy!',
+};
+
+/** When a review scheduled `nextReview` comes back, from `now`, in words: 'in 10 min', 'in 5 h', 'tomorrow', 'in 4 days'. */
+export function nextReviewLabel(nextReview: number, now: number): string {
+  const minutes = Math.max(1, Math.round((nextReview - now) / 60_000));
+  if (minutes < 60) return `in ${minutes} min`;
+  const hours = Math.round(minutes / 60);
+  if (hours < 24) return `in ${hours} h`;
+  const days = Math.round(hours / 24);
+  if (days === 1) return 'tomorrow';
+  if (days < 45) return `in ${days} days`;
+  return `in ${Math.round(days / 30)} months`;
 }
 
 /**
@@ -63,7 +87,8 @@ interface VocabWordReviewViewProps {
  * its Escape layer (z 50) stands above the reading screens' own.
  */
 export function VocabWordReviewView({
-  theme, words, initialIndex, progressIndex, favoriteIds, onToggleFavorite, exampleFavoriteIds, onToggleExampleFavorite, onRate, onClose,
+  theme, words, initialIndex, progressIndex, favoriteIds, onToggleFavorite, exampleFavoriteIds, onToggleExampleFavorite, onRate,
+  onDelete, onClose,
 }: VocabWordReviewViewProps) {
   const [index, setIndex] = useState(() => Math.max(0, Math.min(initialIndex, words.length - 1)));
   const [page, setPage] = useState<'front' | 'back'>('front');
@@ -89,14 +114,47 @@ export function VocabWordReviewView({
   // so one remember per word counts per gesture — the detail views' acceptRemember rule, spelled out here
   // for the same core-graph reason as FRONT_CONTROL_SELECTOR above.
   const lastRememberRef = useRef<{ id: string; at: number } | null>(null);
+  // The confirmation a rating shows for 1.6 s — the native card's "Remembered!" — with when the word comes
+  // back, read from its record once the review has landed in it.
+  const [rated, setRated] = useState<{ wordId: string; rating: ReviewRating; at: number } | null>(null);
+  useEffect(() => {
+    if (!rated) return;
+    const timer = setTimeout(() => setRated(null), 1600);
+    return () => clearTimeout(timer);
+  }, [rated]);
+  const rate = useCallback((target: VocabWord, rating: ReviewRating) => {
+    onRate(target, rating);
+    setRated({ wordId: target.id, rating, at: Date.now() });
+  }, [onRate]);
   const remember = useCallback(() => {
     if (!word) return;
     const now = Date.now();
     const last = lastRememberRef.current;
     if (last && last.id === word.id && now - last.at < 1500) return;
     lastRememberRef.current = { id: word.id, at: now };
-    onRate(word, 'good');
-  }, [word, onRate]);
+    rate(word, 'good');
+  }, [word, rate]);
+  // A rating on the analysis page is the card's verdict: it confirms, and the run moves on to the next word's
+  // front (the last word stays, its confirmation showing).
+  const rateFromAnalysis = useCallback((rating: ReviewRating) => {
+    if (!word) return;
+    rate(word, rating);
+    if (clampedIndex < words.length - 1) goTo(clampedIndex + 1);
+    else setPage('front');
+  }, [word, rate, clampedIndex, words.length, goTo]);
+
+  // Each word shown is where its theme picks up next time (services/catalogPlace).
+  useEffect(() => {
+    if (word) noteCatalogLineShown('vocab', word.themeId, word.id);
+  }, [word]);
+
+  // The header's Delete, under the destructive guard: one deletion per press, so a double tap can't also take
+  // the word that slides into the deleted one's place.
+  const lastDeleteAtRef = useRef(-Infinity);
+  const deleteShown = () => {
+    if (!word || !onDelete || !acceptDestructive(lastDeleteAtRef, performance.now())) return;
+    onDelete(word);
+  };
 
   // Say the word as each card shows, once per word, after the move settles — the native card's rule
   // (pronounceOnCardChange, spelled out in vocabWordReading). A card left within the delay isn't counted
@@ -471,13 +529,23 @@ export function VocabWordReviewView({
           <span className={`mt-3 rounded-full px-2.5 py-1 text-xs font-bold ${REGISTER_PRESENTATION[word.analysis.register.level]}`} lang="zh-CN">
             {word.analysis.register.level}
           </span>
-          <button
-            type="button"
-            onClick={() => setPage('back')}
-            className="mt-8 flex min-h-11 items-center gap-1.5 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white transition-colors hover:bg-slate-700"
-          >
-            Word analysis <ArrowRight size={15} />
-          </button>
+          <div className="mt-8 flex items-center gap-2">
+            <button
+              type="button"
+              onClick={remember}
+              className="flex min-h-11 items-center gap-1.5 rounded-xl bg-emerald-600 px-4 text-sm font-bold text-white transition-colors hover:bg-emerald-700"
+              title="Got it (R, or double-tap the card)"
+            >
+              <CheckCircle2 size={15} /> Got it
+            </button>
+            <button
+              type="button"
+              onClick={() => setPage('back')}
+              className="flex min-h-11 items-center gap-1.5 rounded-xl bg-slate-900 px-4 text-sm font-bold text-white transition-colors hover:bg-slate-700"
+            >
+              Word analysis <ArrowRight size={15} />
+            </button>
+          </div>
         </div>
 
         <footer className="shrink-0 px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-2">
@@ -490,7 +558,19 @@ export function VocabWordReviewView({
             >
               Prev
             </button>
-            <span className="text-center text-[11px] text-slate-400">Tap the top half for the examples · swipe ← to hear the word · ↑ ↓ for the next word</span>
+            <span className="flex flex-col items-center gap-1 text-center text-[11px] leading-snug text-slate-400">
+              <span>Double-tap: Got it · swipe ↑ ↓: next word<span className="hidden sm:inline"> · ←: hear it · →: close · tap the top half for the examples</span></span>
+              {onDelete && (
+                <button
+                  type="button"
+                  onClick={deleteShown}
+                  className="flex min-h-8 items-center gap-1 rounded-lg px-2 font-semibold text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
+                  title="Delete this word — Undo brings it back"
+                >
+                  <Trash2 size={13} /> Delete word
+                </button>
+              )}
+            </span>
             <button
               type="button"
               onClick={() => goTo(clampedIndex + 1)}
@@ -509,12 +589,30 @@ export function VocabWordReviewView({
         total={words.length}
         visible={page === 'back'}
         onBack={() => setPage('front')}
-        onRate={rating => onRate(word, rating)}
+        onRate={rateFromAnalysis}
         exampleFavorite={exampleFavoriteIds.has(word.id)}
         onToggleExampleFavorite={() => onToggleExampleFavorite(word)}
         onTouchStart={onBackTouchStart}
         onTouchEnd={onBackTouchEnd}
       />
+
+      {rated && (() => {
+        const ratedRecord = progressIndex.get(rated.wordId);
+        const landed = ratedRecord?.srs && (ratedRecord.srs.lastReviewDate ?? 0) >= rated.at - 1000;
+        return (
+          <div className="pointer-events-none fixed inset-0 z-[70] flex items-center justify-center" role="status" aria-live="polite">
+            <div className="fade-in flex flex-col items-center gap-1 rounded-2xl bg-white px-6 py-4 shadow-2xl">
+              <div className="flex items-center gap-3">
+                <Sparkles className="h-6 w-6 animate-pulse text-amber-500" />
+                <span className="text-lg font-bold text-slate-800">{RATED_LABEL[rated.rating]}</span>
+              </div>
+              {landed && (
+                <span className="text-sm text-slate-500">Next review {nextReviewLabel(ratedRecord.srs.nextReview, rated.at)}</span>
+              )}
+            </div>
+          </div>
+        );
+      })()}
     </>
   );
 }
