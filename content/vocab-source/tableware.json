@@ -132,11 +132,11 @@
       "ipa": "naɪf",
       "image": "vocab/tableware/03.webp",
       "analysis": {
-        "sense": "A utensil with a sharp blade, used for cutting food at the table or in the kitchen.",
-        "definition": "A tool with a sharp metal blade fixed to a handle, used for cutting; at the table it pairs with the fork, and in the kitchen larger versions chop and slice.",
+        "sense": "A tool with a sharp blade, used for cutting food in the kitchen or materials as a utility tool.",
+        "definition": "A tool with a sharp metal blade fixed to a handle, used for cutting; in the kitchen larger versions chop and slice, and as a tool a utility knife or pocket knife cuts boxes, rope, and other materials.",
         "examples": [
           "Use a sharp knife to slice the bread.",
-          "He put down his knife and fork."
+          "Keep a utility knife in the toolbox for opening boxes."
         ],
         "forms": [
           "knives"
@@ -153,9 +153,7 @@
             "chinese": "小折刀"
           }
         ],
-        "synonyms": [
-          "blade (the sharp part)"
-        ],
+        "synonyms": [],
         "antonyms": [],
         "confusables": [
           "knight"
@@ -165,7 +163,7 @@
         "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about tableware showing the English word 'knife' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
         "register": {
           "level": "日常口语",
-          "explanation": "餐桌与厨房日常词；steak knife、butter knife、chef's knife 按用途细分。"
+          "explanation": "厨房与工具日常词；chef's knife、steak knife 是厨房分类，utility knife（美工刀）、pocket knife（折叠小刀）是工具分类。"
         },
         "americanEnglish": {
           "status": "shared",
@@ -180,7 +178,7 @@
           "fastIpa": "naɪf",
           "notes": "k 不发音；ai 是双元音 /aɪ/，从 /ɑ/ 滑向 /ɪ/。"
         },
-        "usageNotes": "海报标音 [naif] 用 ai 拼双元音，本卡按标准 IPA 重标 naɪf。⚠️ 复数是 knives 不是 knifes。knight（骑士）与 knife 近音，两个词的 k 都不发音。"
+        "usageNotes": "海报标音 [naif] 用 ai 拼双元音，本卡按标准 IPA 重标 naɪf。⚠️ 复数是 knives 不是 knifes。knight（骑士）与 knife 近音，两个词的 k 都不发音。工具语境里 utility knife 是美工刀/工具刀，pocket knife 是折叠小刀。"
       }
     },
     {
@@ -428,19 +426,12 @@
         ],
         "wordFamily": [
           {
-            "word": "platter",
-            "pos": "noun",
-            "chinese": "大浅盘"
-          },
-          {
             "word": "plateful",
             "pos": "noun",
             "chinese": "一盘的量"
           }
         ],
-        "synonyms": [
-          "dish (broader)"
-        ],
+        "synonyms": [],
         "antonyms": [],
         "confusables": [
           "platter"

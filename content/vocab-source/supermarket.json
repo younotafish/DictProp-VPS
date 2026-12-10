@@ -1,0 +1,961 @@
+{
+  "id": "supermarket",
+  "accent": "emerald",
+  "theme": "超市",
+  "themeEn": "At the Supermarket",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af121480000000035031aa9?type=video&xsec_token=AB-IB22yWaplAcODzMAHC389wScT4avREpETbTWv2JEbI=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|超市的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "self-checkout",
+      "chinese": "自助结账",
+      "ipa": "ˌsɛlf ˈtʃɛkˌaʊt",
+      "image": "vocab/supermarket/01.webp",
+      "analysis": {
+        "sense": "A checkout where shoppers scan and pay for their own items at a machine, without a cashier.",
+        "definition": "Self-checkout is the area in a store where customers scan, bag, and pay for their purchases themselves at automated registers.",
+        "examples": [
+          "The self-checkout line moves faster for a few items.",
+          "She scanned her groceries at self-checkout."
+        ],
+        "forms": [
+          "self-checkouts"
+        ],
+        "wordFamily": [
+          {
+            "word": "checkout",
+            "pos": "noun",
+            "chinese": "结账台；结账"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "self-checkout 是 self（自己）加 checkout（结账）的透明组合，20 世纪 90 年代自助收银机普及后在美国零售业定型。",
+        "mnemonic": "self（自己）+ checkout（结账）：自己扫码自己付，就是自助结账。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'self-checkout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国超市日常词，self-checkout lane 指自助结账通道。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市自助区标 Self-Checkout，英式也常用 self-checkout 或 self-service checkout。",
+          "evidence": [
+            "美国超市入口指示牌写 Self-Checkout",
+            "英式超市同样设 self-checkout 区"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌsɛlf ˈtʃɛk ˌaʊt",
+          "fastIpa": "ˌsɛlf ˈtʃɛkˌaʊt",
+          "notes": "主重音在 checkout 的 check 上，self 和 out 带次重音；check 的 /tʃ/ 要读清。"
+        },
+        "usageNotes": "海报标音 [self 'tʃekaʊt] 方向对，本卡按词组重音写 ˌsɛlf ˈtʃɛkˌaʊt。件数少走 self-checkout，件数多或买酒类通常要走人工通道。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "supermarket",
+      "chinese": "超市",
+      "ipa": "ˈsupɚˌmɑrkɪt",
+      "image": "vocab/supermarket/02.webp",
+      "analysis": {
+        "sense": "A large store that sells food and household goods, where shoppers serve themselves from shelves.",
+        "definition": "A supermarket is a large self-service store selling groceries, produce, meat, dairy, and household supplies, organized in aisles.",
+        "examples": [
+          "We do our weekly shopping at the supermarket.",
+          "The supermarket closes at eleven."
+        ],
+        "forms": [
+          "supermarkets"
+        ],
+        "wordFamily": [
+          {
+            "word": "market",
+            "pos": "noun",
+            "chinese": "市场"
+          }
+        ],
+        "synonyms": [
+          "grocery store"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "supermarket 是 super（超级）加 market（市场），20 世纪 30 年代在美国随自助式大卖场兴起而流行，字面就是『超级市场』。",
+        "mnemonic": "super（超级）+ market（市场）：放大版的市场，就是超市。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'supermarket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常词；美国口语里 grocery store 和 supermarket 常互换，前者更口语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常更常说 grocery store，supermarket 偏正式或指大型卖场，英式 supermarket 是日常首选。",
+          "evidence": [
+            "美国连锁超市自称 supermarket",
+            "英式日常就说 go to the supermarket"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsu pɚ ˌmɑr kɪt",
+          "fastIpa": "ˈsupɚˌmɑrkɪt",
+          "notes": "主重音在首音节 su-，market 的 mar 带次重音；第二音节弱读带卷舌 /pɚ/。"
+        },
+        "usageNotes": "海报标音 ['su:pərmɑ:rkɪt] 把元音写成长音，本卡按美式写 ˈsupɚˌmɑrkɪt。在美国跟朋友说去买菜，常说 I'm going to the grocery store。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "cart",
+      "chinese": "购物车",
+      "ipa": "kɑrt",
+      "image": "vocab/supermarket/03.webp",
+      "analysis": {
+        "sense": "A large wheeled basket shoppers push around a supermarket to carry their groceries.",
+        "definition": "A cart, short for shopping cart, is the big wire basket on wheels that shoppers push through a supermarket and load with groceries.",
+        "examples": [
+          "Grab a cart — we're buying a lot today.",
+          "He left his cart in the parking lot."
+        ],
+        "forms": [
+          "carts"
+        ],
+        "wordFamily": [
+          {
+            "word": "shopping cart",
+            "pos": "noun",
+            "chinese": "购物车"
+          },
+          {
+            "word": "cart",
+            "pos": "verb",
+            "chinese": "用车运送"
+          }
+        ],
+        "synonyms": [
+          "shopping cart"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "card"
+        ],
+        "history": "cart 来自古诺尔斯语 kartr『两轮车』，中世纪指运货的车；超市购物车是 20 世纪 30 年代在美国发明的，cart 就顺势成了它的简称。",
+        "mnemonic": "cart 本是『运货的车』：超市里推着运菜的，就是购物车。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'cart' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国超市日常词，口头几乎都简称 cart，完整说法 shopping cart。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "购物车义的 cart 是美式说法；英式超市里叫 trolley，美国人说的 trolley 是有轨电车。",
+          "evidence": [
+            "美国超市门口标 Carts，推车就叫 cart",
+            "英式对应词是 trolley"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kɑrt",
+          "fastIpa": "kɑrt",
+          "notes": "单音节，元音 /ɑr/ 带卷舌，词尾 t 轻收。"
+        },
+        "usageNotes": "海报标音 [kɑ:rt] 把元音写成长音，本卡按美式写 kɑrt。⚠️ 在美国超市推的车叫 cart，不要说 trolley——那会被理解成有轨电车。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "checkout",
+      "chinese": "结账台",
+      "ipa": "ˈtʃɛkˌaʊt",
+      "image": "vocab/supermarket/04.webp",
+      "analysis": {
+        "sense": "The place in a store where you pay for your shopping; also the act of paying.",
+        "definition": "Checkout is the counter or lane where a cashier scans your items and you pay, and by extension the process of paying itself.",
+        "examples": [
+          "There was a long line at checkout.",
+          "Checkout took only a minute."
+        ],
+        "forms": [
+          "checkouts"
+        ],
+        "wordFamily": [
+          {
+            "word": "check out",
+            "pos": "verb phrase",
+            "chinese": "结账；查看"
+          },
+          {
+            "word": "checkout lane",
+            "pos": "noun",
+            "chinese": "结账通道"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "checkout 来自短语 check out『核对后离开』，20 世纪在零售业名词化，指『核对商品、付款离开』的那一站。",
+        "mnemonic": "check out 是『核对完走人』：核对付款的那一站就是结账台。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'checkout' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市和网购都高频；网购结账页也叫 checkout。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市结账通道标 Checkout，网购结账按钮同样写 Checkout。",
+          "evidence": [
+            "美国超市通道上方挂 Checkout 牌",
+            "英式超市同样用 checkout"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɛk ˌaʊt",
+          "fastIpa": "ˈtʃɛkˌaʊt",
+          "notes": "重音在 check，out 带次重音；双元音 /aʊ/ 要滑开。"
+        },
+        "usageNotes": "海报标音 ['tʃekaʊt] 方向对，本卡按词组重音写 ˈtʃɛkˌaʊt。排队结账说 in line at checkout；人工通道与 self-checkout 相对。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "price tag",
+      "chinese": "价格标签",
+      "ipa": "ˈpraɪs ˌtæɡ",
+      "image": "vocab/supermarket/05.webp",
+      "analysis": {
+        "sense": "A small label attached to an item showing how much it costs.",
+        "definition": "A price tag is the small label on a product or shelf that shows its price, often with a barcode for scanning.",
+        "examples": [
+          "Check the price tag before you put it in the cart.",
+          "The price tag says three ninety-nine."
+        ],
+        "forms": [
+          "price tags"
+        ],
+        "wordFamily": [
+          {
+            "word": "price",
+            "pos": "noun",
+            "chinese": "价格"
+          },
+          {
+            "word": "tag",
+            "pos": "noun",
+            "chinese": "标签；吊牌"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "price 来自拉丁语 pretium『价值、价钱』，tag 是『小标签』的老词；price tag 就是『标价的小牌』，零售业的透明组合。",
+        "mnemonic": "price（价钱）+ tag（小牌）：写着价钱的小牌就是价格标签。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'price tag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物日常词；货架边标价的也常叫 shelf tag。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商店 price tag 是固定说法，英式同样用 price tag。",
+          "evidence": [
+            "美国服装吊牌就是 price tag",
+            "英式商店同样用 price tag"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpraɪs ˌtæɡ",
+          "fastIpa": "ˈpraɪs ˌtæɡ",
+          "notes": "主重音在 price，tag 带次重音；price 双元音 /aɪ/ 要滑开，tag 元音 /æ/ 张大嘴。"
+        },
+        "usageNotes": "海报标音 [praɪs tæɡ] 方向对，本卡按词组重音写 ˈpraɪs ˌtæɡ。看价说 check the price tag；货架标价与商品吊牌都可这样叫。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "cashier",
+      "chinese": "收银员",
+      "ipa": "kæˈʃɪr",
+      "image": "vocab/supermarket/06.webp",
+      "analysis": {
+        "sense": "The person at a store checkout who scans items and takes payment.",
+        "definition": "A cashier is the employee who operates the register at checkout, scanning purchases, taking payment, and giving change or receipts.",
+        "examples": [
+          "The cashier asked if I wanted a bag.",
+          "She works as a cashier on weekends."
+        ],
+        "forms": [
+          "cashiers"
+        ],
+        "wordFamily": [
+          {
+            "word": "cash",
+            "pos": "noun",
+            "chinese": "现金"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "cashier 来自法语 caissier『管钱箱的人』（caisse『钱箱』），16 世纪进入英语，指专门经手现金的人，后来固定为收银员。",
+        "mnemonic": "cash（现金）加职业后缀：经手现金的人就是收银员。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'cashier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市、餐厅日常词；自助结账普及后人工通道的才是 cashier。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市人工通道的员工就叫 cashier，英式同样用 cashier。",
+          "evidence": [
+            "美国超市招聘广告招 cashiers",
+            "英式同样用 cashier 指收银员"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kæ ˈʃɪr",
+          "fastIpa": "kæˈʃɪr",
+          "notes": "重音在第二音节 -shier，读 /ʃɪr/ 带卷舌；首音节 /kæ/ 张大嘴，不要读成 cash 的重音位置。"
+        },
+        "usageNotes": "海报标音 [kæ'ʃɪr] 与美式一致。结账时 cashier 常问 Paper or plastic? 和 Did you find everything okay?，听懂这两句就够用。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "produce",
+      "chinese": "农产品",
+      "ipa": "ˈproʊˌdus",
+      "image": "vocab/supermarket/07.webp",
+      "analysis": {
+        "sense": "Fresh fruits and vegetables sold in a supermarket.",
+        "definition": "Produce is fresh farm food — fruits and vegetables — sold in the produce section of a supermarket, usually by weight or by the piece.",
+        "examples": [
+          "The produce section is by the entrance.",
+          "Buy the produce last so it stays fresh."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "produce",
+            "pos": "verb",
+            "chinese": "生产；出产"
+          },
+          {
+            "word": "produce section",
+            "pos": "noun",
+            "chinese": "生鲜蔬果区"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "produce 来自拉丁语 producere『带出来、产出』；动词义 15 世纪进入英语，名词义『农产品』（土地产出的东西）17 世纪末定型；作名词时重音前移，和动词区分。",
+        "mnemonic": "produce 是『土地产出的东西』：蔬果区卖的就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'produce' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市日常词，produce section（蔬果区）是美国超市固定分区名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市蔬果区上方大字标 Produce，英式同样用 produce 指农产品。",
+          "evidence": [
+            "美国超市分区牌 Produce",
+            "英式市场同样用 produce"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈproʊ ˌdus",
+          "fastIpa": "ˈproʊˌdus",
+          "notes": "名词重音在首音节，第二个音节带次重音读 /dus/；不要按动词的后重音读。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['proʊdu:s] 把词尾写成长音，本卡按美式写 ˈproʊˌdus。注意 produce 作动词『生产』重音在后（prəˈdus），作名词『农产品』重音在前，靠重音分义。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "plastic bag",
+      "chinese": "塑料袋",
+      "ipa": "ˈplæstɪk ˌbæɡ",
+      "image": "vocab/supermarket/08.webp",
+      "analysis": {
+        "sense": "A thin bag made of plastic, used to carry groceries or other purchases.",
+        "definition": "A plastic bag is a lightweight bag made of thin plastic film, handed out at stores to carry purchases.",
+        "examples": [
+          "The groceries were packed in a plastic bag.",
+          "Do you need a plastic bag, or did you bring your own?"
+        ],
+        "forms": [
+          "plastic bags"
+        ],
+        "wordFamily": [
+          {
+            "word": "plastic",
+            "pos": "noun/adjective",
+            "chinese": "塑料；塑料的"
+          },
+          {
+            "word": "bag",
+            "pos": "noun",
+            "chinese": "袋子"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "plastic 来自希腊语 plastikos『可塑的』，20 世纪指可塑的合成材料；bag 是古诺尔斯语老词。plastic bag 是塑料袋普及后才有的透明组合说法。",
+        "mnemonic": "plastic（塑料）+ bag（袋子）：塑料做的袋子，一目了然。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'plastic bag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市和商店日常词；美国不少城市对塑料袋收费或禁用，结账常被问要不要袋子。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市结账固定问 Paper or plastic?（纸袋还是塑料袋）。",
+          "evidence": [
+            "美国超市结账问 Paper or plastic?",
+            "英式同样用 plastic bag"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈplæs tɪk ˌbæɡ",
+          "fastIpa": "ˈplæstɪk ˌbæɡ",
+          "notes": "主重音在 plastic 首音节，bag 带次重音；plastic 第二音节弱读 /tɪk/。"
+        },
+        "usageNotes": "海报标音 ['plæstɪk bæɡ] 方向对，本卡按词组重音写 ˈplæstɪk ˌbæɡ。结账时收银员常问 Paper or plastic?，自带购物袋可以说 I brought my own bag。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "dairy",
+      "chinese": "乳制品",
+      "ipa": "ˈdɛri",
+      "image": "vocab/supermarket/09.webp",
+      "analysis": {
+        "sense": "Milk products such as milk, cheese, yogurt, and butter; also the supermarket section that sells them.",
+        "definition": "Dairy refers to milk and foods made from milk, and to the refrigerated section of a supermarket where milk, cheese, and yogurt are sold.",
+        "examples": [
+          "Milk and cheese are in the dairy section.",
+          "She avoids dairy because of an allergy."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "dairy farm",
+            "pos": "noun",
+            "chinese": "奶牛场"
+          },
+          {
+            "word": "dairy-free",
+            "pos": "adjective",
+            "chinese": "不含乳制品的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "diary"
+        ],
+        "history": "dairy 来自中古英语 deierie『挤奶的场所』（deie『女仆、挤奶工』），本义是奶场，后来扩大为一切乳制品和超市的乳品区。",
+        "mnemonic": "dairy 的老家是『挤奶的地方』：奶和奶做的东西都归它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'dairy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市分区和饮食日常词，dairy section、dairy-free 都高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市冷藏区标 Dairy，英式同样用 dairy 指乳制品。",
+          "evidence": [
+            "美国超市分区牌 Dairy",
+            "英式同样用 dairy"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɛr i",
+          "fastIpa": "ˈdɛri",
+          "notes": "重音在首音节，元音 /ɛr/ 带卷舌色彩，词尾读 /i/。"
+        },
+        "usageNotes": "海报标音 ['deri] 把首元音写成了 e，本卡按美式订正为 ˈdɛri。注意和 diary（日记）只差字母顺序，读音也不同。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "scale",
+      "chinese": "秤",
+      "ipa": "skeɪl",
+      "image": "vocab/supermarket/10.webp",
+      "analysis": {
+        "sense": "A machine used to weigh food, such as produce, in a supermarket.",
+        "definition": "A scale is a weighing machine; in a supermarket you put produce on the scale to find its weight and print a price label.",
+        "examples": [
+          "Put the apples on the scale to weigh them.",
+          "The scale printed a sticker with the price."
+        ],
+        "forms": [
+          "scales"
+        ],
+        "wordFamily": [
+          {
+            "word": "bathroom scale",
+            "pos": "noun",
+            "chinese": "体重秤"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "scale 来自古诺尔斯语 skál『碗』，天平的两个托盘像两只碗，词义就从『碗』转到『天平、秤』；今天超市的电子秤仍沿用这个名字。",
+        "mnemonic": "scale 本是天平的『托盘碗』：称重的东西都叫 scale。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'scale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市和家庭日常词；称体重的叫 bathroom scale。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市蔬果区自助称重的机器就叫 scale，英式同样用 scale。",
+          "evidence": [
+            "美国超市蔬果区设 scale 自助称重",
+            "英式同样用 scale 指秤"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "skeɪl",
+          "fastIpa": "skeɪl",
+          "notes": "单音节，双元音 /eɪ/ 要滑开，词尾 l 舌尖顶上颚。"
+        },
+        "usageNotes": "海报标音 [skeɪl] 与美式一致。⚠️ 同形词在《音乐基础》里是『音阶』（major scale），这里是超市称重的秤；机场称行李的秤见《机场值机》：weigh it on the scale。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "seafood",
+      "chinese": "海鲜",
+      "ipa": "ˈsiˌfud",
+      "image": "vocab/supermarket/11.webp",
+      "analysis": {
+        "sense": "Fish and shellfish eaten as food, sold fresh or frozen in a supermarket.",
+        "definition": "Seafood is fish and shellfish — shrimp, crab, salmon, and the like — sold as food, usually at a seafood counter or in the frozen aisle.",
+        "examples": [
+          "The seafood counter sells fresh shrimp.",
+          "We bought seafood for dinner."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sea",
+            "pos": "noun",
+            "chinese": "海"
+          },
+          {
+            "word": "food",
+            "pos": "noun",
+            "chinese": "食物"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "seafood 是 sea（海）加 food（食物）的透明组合，19 世纪在美国餐饮业流行，把鱼虾蟹贝统称『海里的食物』。",
+        "mnemonic": "sea（海）+ food（食物）：海里来的吃食就是海鲜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'seafood' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "超市分区和菜单日常词，seafood counter 指海鲜柜台。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市海鲜柜台标 Seafood，菜单上 seafood 是固定分类。",
+          "evidence": [
+            "美国超市柜台牌 Seafood",
+            "英式菜单同样用 seafood"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsi ˌfud",
+          "fastIpa": "ˈsiˌfud",
+          "notes": "重音在 sea，food 带次重音；两个元音都是 /i/ 和 /u/，不要读成长音符号式拖腔。"
+        },
+        "usageNotes": "海报标音 ['si:fu:d] 把元音写成长音，本卡按美式写 ˈsiˌfud。买海鲜常按磅计价，说 a pound of shrimp 即可。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "barcode",
+      "chinese": "条形码",
+      "ipa": "ˈbɑrˌkoʊd",
+      "image": "vocab/supermarket/12.webp",
+      "analysis": {
+        "sense": "The pattern of black lines and numbers on a product that a scanner reads to get its price.",
+        "definition": "A barcode is the printed pattern of vertical black bars and digits on packaging that a checkout scanner reads to identify the product and its price.",
+        "examples": [
+          "The cashier scanned the barcode.",
+          "The barcode wouldn't scan, so she typed the number in."
+        ],
+        "forms": [
+          "barcodes"
+        ],
+        "wordFamily": [
+          {
+            "word": "bar",
+            "pos": "noun",
+            "chinese": "条；棒"
+          },
+          {
+            "word": "code",
+            "pos": "noun",
+            "chinese": "编码"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "barcode 是 bar（条）加 code（编码），20 世纪 70 年代条形码在美国超市普及后定型：用粗细不一的黑条把商品信息编成码。",
+        "mnemonic": "bar（黑条）+ code（编码）：黑条编的码就是条形码。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'barcode' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物日常词，scan the barcode 是结账固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市结账扫 barcode 是日常动作，英式同样用 barcode。",
+          "evidence": [
+            "美国结账固定动作 scan the barcode",
+            "英式同样用 barcode"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɑr ˌkoʊd",
+          "fastIpa": "ˈbɑrˌkoʊd",
+          "notes": "重音在 bar，code 带次重音；bar 元音 /ɑr/ 带卷舌，code 双元音 /oʊ/ 要滑开。"
+        },
+        "usageNotes": "海报标音 ['bɑ:rkoʊd] 把 bar 元音写成长音，本卡按美式写 ˈbɑrˌkoʊd。扫不出来时收银员会手动输入条码下的数字。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "bakery",
+      "chinese": "面包房",
+      "ipa": "ˈbeɪkɚi",
+      "image": "vocab/supermarket/13.webp",
+      "analysis": {
+        "sense": "A shop that bakes and sells bread, cakes, and pastries; also the section of a supermarket that does the same.",
+        "definition": "A bakery is a shop that bakes and sells bread, rolls, cakes, and pastries; supermarkets often have an in-store bakery section as well.",
+        "examples": [
+          "The bakery sells fresh croissants in the morning.",
+          "Pick up a loaf of bread from the bakery."
+        ],
+        "forms": [
+          "bakeries"
+        ],
+        "wordFamily": [
+          {
+            "word": "bake",
+            "pos": "verb",
+            "chinese": "烘烤"
+          },
+          {
+            "word": "baker",
+            "pos": "noun",
+            "chinese": "面包师"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "bakery 是 bake（烘烤）加场所后缀 -ery，16 世纪指『烤面包的地方』，后来既指独立面包房，也指超市里的烘焙区。",
+        "mnemonic": "bake（烤）加 -ery（场所）：烤面包的地方就是 bakery。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'bakery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "街边店和超市分区日常词；独立面包店和 in-store bakery（超市内烘焙区）都叫 bakery。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市烘焙区标 Bakery，独立面包店也叫 bakery。",
+          "evidence": [
+            "美国超市分区牌 Bakery",
+            "英式同样用 bakery"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbeɪ kɚ i",
+          "fastIpa": "ˈbeɪkɚi",
+          "notes": "重音在首音节 bake-，中间音节弱读带卷舌 /kɚ/，词尾读 /i/。"
+        },
+        "usageNotes": "海报标音 ['beɪkəri] 方向对，本卡按美式把中间音节写成卷舌的 ˈbeɪkɚi。超市里的 bakery 是烘焙区，独立面包店也叫 bakery，面包常有出炉时间牌，趁新鲜买。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "coupon",
+      "chinese": "优惠券",
+      "ipa": "ˈkuˌpɑn",
+      "image": "vocab/supermarket/14.webp",
+      "analysis": {
+        "sense": "A ticket or code that gives you a discount or a free item when you buy something.",
+        "definition": "A coupon is a printed or digital ticket or code you present or enter at checkout to pay less, get a free item, or unlock a deal.",
+        "examples": [
+          "I used a coupon and saved five dollars.",
+          "Do you have any coupons for this store?"
+        ],
+        "forms": [
+          "coupons"
+        ],
+        "wordFamily": [
+          {
+            "word": "coupon code",
+            "pos": "noun",
+            "chinese": "优惠码"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "coupon 来自法语 coupon『剪下的一段』（couper『剪』），19 世纪指债券上剪下来兑息的票根，后来引申为一切『剪下来抵钱』的券；今天电子券不用剪，名字留了下来。",
+        "mnemonic": "coupon 本是『剪下来的一段』：把券剪下来抵钱，就是优惠券。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'coupon' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物日常词；超市、电商结账都用，电子券常说 digital coupon、coupon code。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市里 coupon、coupon code 是固定说法，英式同样用 coupon。",
+          "evidence": [
+            "美国超市结账问 Any coupons today?",
+            "超市 app 里 clip a digital coupon（领取电子券）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈku ˌpɑn",
+          "fastIpa": "ˈkuˌpɑn",
+          "notes": "重音在首音节，第二个音节带次重音读 /pɑn/；也有人读 ˈkjuˌpɑn，两种都通行。"
+        },
+        "usageNotes": "海报标音 ['ku:po:n] 把两个音节都写成长音，本卡按美式写 ˈkuˌpɑn。coupon 是抵扣券或优惠码，结账时输入或出示；voucher 偏英式或正式抵扣凭证，美国日常购物先说 coupon。和按比例打折的 discount 分工不同。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "discount",
+      "chinese": "折扣",
+      "ipa": "ˈdɪskaʊnt",
+      "image": "vocab/supermarket/15.webp",
+      "analysis": {
+        "sense": "A reduction in the price of something, often shown as a percentage or an amount taken off.",
+        "definition": "A reduction in the usual price of something; the amount taken off the original price.",
+        "examples": [
+          "Students get a ten percent discount at this store.",
+          "The store gave me a discount on my first purchase."
+        ],
+        "forms": [
+          "discounts",
+          "discounted",
+          "discounting"
+        ],
+        "wordFamily": [
+          {
+            "word": "discount code",
+            "pos": "noun",
+            "chinese": "折扣码"
+          }
+        ],
+        "synonyms": [
+          "price cut"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "discount 一般认为来自中世纪拉丁语 discomputare『从账目中扣除』（dis-『除去』加 computare『计算』），经古法语 desconter / 意大利语 scontare 进入英语：本义就是『从总价里算掉一块』，后来逐渐成为零售业表示减价的标准词。",
+        "mnemonic": "dis-（拿掉）加 count（计算）：从要算的钱里拿掉一块，就是 discount。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'discount' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "购物和商务场合全通用，是『打折』最标准的说法，美国人问折扣就问 Is there a discount?"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；美式说法 a 20% discount / 20% off 两者都常见，off 的口语感更强。",
+          "evidence": [
+            "美国结账页固定栏目 discount code",
+            "英式英语同样用 discount，无变体"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɪs kaʊnt",
+          "fastIpa": "ˈdɪskaʊnt",
+          "notes": "重音在第一音节（名词）；aʊ 双元音要滑开；作动词时重音可后移，但购物语境里它几乎总是名词。"
+        },
+        "usageNotes": "海报标音 ['dɪskaʊnt] 与美式一致。搭配：get a discount、a discount on groceries、discount code。口语里五十个百分点的折扣更常说 fifty percent off：discount 是名词说法，off 是副词说法，意思相同。口语里 a good deal 指划算的交易，不是折扣本身；voucher 是凭券抵扣的凭证，和按比例减价的 discount 不同。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "grocery",
+      "chinese": "食品杂货",
+      "ipa": "ˈɡroʊsɚi",
+      "image": "vocab/supermarket/16.webp",
+      "analysis": {
+        "sense": "Food and household goods bought at a supermarket; in everyday speech usually the plural, groceries.",
+        "definition": "Grocery relates to food and everyday household goods sold in a supermarket; the things you buy are usually called groceries, and the store is a grocery store.",
+        "examples": [
+          "I need to pick up some groceries after work.",
+          "The grocery store is open until midnight."
+        ],
+        "forms": [
+          "groceries"
+        ],
+        "wordFamily": [
+          {
+            "word": "grocery store",
+            "pos": "noun",
+            "chinese": "食品杂货店；超市"
+          },
+          {
+            "word": "grocery list",
+            "pos": "noun",
+            "chinese": "购物清单"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "grocery 来自古法语 grosserie『批发买卖』（gros『大宗的』），本义是食品杂货的买卖，后来指这类商品本身；今天日常多用复数 groceries 指买回家的吃食日用。",
+        "mnemonic": "grocery 的老家是『大宗买卖』：买回家的吃食日用就是 groceries。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'grocery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；指买的东西用复数 groceries，grocery 多作定语如 grocery store、grocery list。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常说 buy groceries、grocery store，英式同样用 groceries 指食品杂货。",
+          "evidence": [
+            "美国人说 pick up groceries",
+            "英式同样说 do the grocery shopping"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡroʊ sɚ i",
+          "fastIpa": "ˈɡroʊsɚi",
+          "notes": "重音在首音节，中间音节弱读带卷舌 /sɚ/，词尾读 /i/；c 读 /s/ 不读 /k/。"
+        },
+        "usageNotes": "海报标音 ['ɡroʊsəri] 方向对，本卡按美式写 ˈɡroʊsɚi。⚠️ 海报 gloss『食品杂货』对应的日常说法是复数 groceries：说 I bought groceries，不要说 a grocery 指一堆食品。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "snack",
+      "chinese": "零食",
+      "ipa": "snæk",
+      "image": "vocab/supermarket/17.webp",
+      "analysis": {
+        "sense": "A small amount of food eaten between regular meals; also, to eat that kind of food.",
+        "definition": "Any small, casual food eaten between meals — chips, nuts, fruit, or a granola bar — and the act of eating it.",
+        "examples": [
+          "I grabbed a quick snack before the meeting.",
+          "Kids usually have a snack after school."
+        ],
+        "forms": [
+          "snacks",
+          "snacked",
+          "snacking"
+        ],
+        "wordFamily": [
+          {
+            "word": "snack bar",
+            "pos": "noun",
+            "chinese": "小吃店；零食棒（语境不同）"
+          },
+          {
+            "word": "snacky",
+            "pos": "adjective",
+            "chinese": "想吃零食的（口语）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "snake"
+        ],
+        "history": "源自中古荷兰语 snacken（猛咬、抓取），本义是『快速咬一口』；零食的本质就是正餐之外快速抓来吃的一小口，这个动作感至今还在词里。",
+        "mnemonic": "snack 和 snake 只差一个字母：蛇（snake）不会吃零食，snack 才是你下午三点抓的那包薯片。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'snack' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，名词动词都常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "零食义的 snack 由美国休闲文化发扬光大，snack time、snack bar 都是美国校园与职场日常说法；词本身美英通用。",
+          "evidence": [
+            "美国学校的 snack time",
+            "超市货架标的 snack-size（零食装）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "snæk",
+          "fastIpa": "snæk",
+          "notes": "单音节，一口气读完；sn- 开头别加元音读成『斯奈克』。"
+        },
+        "usageNotes": "海报标音 [snæk] 与美式一致。a snack 指一小份零食；想吃零食的状态口语说 feel snacky。超市买零食常说 grab some snacks。超市里 snack aisle 是零食货架通道。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "beverage",
+      "chinese": "饮料",
+      "ipa": "ˈbɛvɚɪdʒ",
+      "image": "vocab/supermarket/18.webp",
+      "analysis": {
+        "sense": "A formal general word for drinks, including tea, coffee, juice, and alcoholic drinks.",
+        "definition": "A drink of any kind; a formal or industry word for drinks such as tea, coffee, juice, soda or alcohol, usually not including plain water.",
+        "examples": [
+          "The menu lists a wide range of beverages, from fresh juice to craft soda.",
+          "Alcoholic beverages are served only to guests over 21."
+        ],
+        "forms": [
+          "beverages"
+        ],
+        "wordFamily": [
+          {
+            "word": "imbibe",
+            "pos": "verb",
+            "chinese": "饮用（正式，与 beverage 同根）"
+          }
+        ],
+        "synonyms": [
+          "drink"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "beverage 13 世纪中叶经盎格鲁-法语 beverage、古法语 bevrage 进入英语，来自古法语 boivre（喝），最终源自拉丁语 bibere（饮、喝下去），词根与 imbibe（吸收、饮用）相同——它天生就是个从法语借来的『书面体』词，这也是它比日耳曼语出身的 drink 显得正式的原因。",
+        "mnemonic": "把 beverage 想成穿西装的 drink：同样是喝的，写在菜单和文件里的那位穿正装，叫 beverage；口头喊的那位穿 T 恤，叫 drink。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about At the Supermarket showing the English word 'beverage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "菜单、价目牌、行业文件（food and beverage）和法规（alcoholic beverages）里的用词；朋友间聊天说 beverage 会显得端着，日常点单都用 drink。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "词本身英美通用，但语域相同：在美国日常口语里同样偏正式，服务员问的是 What would you like to drink?，beverage 主要活在菜单栏目、酒店餐饮部门名（Food & Beverage）和酒类法规里，英美皆然。",
+          "evidence": [
+            "美式菜单和酒店部门名写作 Food & Beverage，但服务员口头问 What can I get you to drink?",
+            "美国酒类法规固定用语 alcoholic beverages"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɛv ɚ ɪdʒ",
+          "fastIpa": "ˈbɛvɚɪdʒ",
+          "notes": "重音在第一音节；中间 vɚ 弱读带卷舌；结尾 -age 读 ɪdʒ，不要按法语读成『阿日』。"
+        },
+        "usageNotes": "海报标音 ['beverɪdʒ] 方向对，本卡按美式把中间音节写成卷舌的 ˈbɛvɚɪdʒ。超市货架和菜单上 beverage 是饮料栏的正式总称；开口说话时换成 drink 更自然：What drinks do you have? beverage 通常不含白水，water 单独列。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1114 @@
+{
+  "id": "renting-a-home",
+  "accent": "emerald",
+  "theme": "租房",
+  "themeEn": "Renting a Home",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ad41bb2000000002203db47?type=video&xsec_token=ABUs9lmhhkLx9uheU9obMC0hdncPMvS6UiqdYG24fRcKE=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|租房的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层有个别字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "eviction",
+      "chinese": "驱逐（租客）",
+      "ipa": "ɪˈvɪkʃən",
+      "image": "vocab/renting-a-home/01.webp",
+      "analysis": {
+        "sense": "The legal process of forcing a tenant to leave a rented home.",
+        "definition": "The court-ordered removal of a tenant from a rental property, usually for not paying rent or breaking the lease.",
+        "examples": [
+          "The landlord filed for eviction after three months of unpaid rent.",
+          "They received an eviction notice taped to the door."
+        ],
+        "forms": [
+          "evictions"
+        ],
+        "wordFamily": [
+          {
+            "word": "evict",
+            "pos": "verb",
+            "chinese": "驱逐（租客）"
+          },
+          {
+            "word": "eviction notice",
+            "pos": "noun",
+            "chinese": "驱逐通知"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 evincere（战胜、依法夺回），经法语进入英语，法律义是房东依法收回房产、让租客搬走。",
+        "mnemonic": "e- 是『向外』，vict 是『征服』（victory 同根）：依法把租客『请出去』就是 eviction。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'eviction' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "法律与正式用语；日常口语说 get kicked out，书面通知和法庭文件用 eviction。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用法律词；美国各州 eviction 程序由州法规定，房东不能私自换锁赶人。",
+          "evidence": [
+            "美国 eviction notice 常见于公寓大门",
+            "eviction 记录会影响以后租房申请"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪ ˈvɪk ʃən",
+          "fastIpa": "ɪˈvɪkʃən",
+          "notes": "重音在第二音节 -vic-，词尾 -tion 读 /ʃən/ 弱化。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『驱逐』太宽：租房语境里 eviction 专指房东经法律程序驱逐租客，不是一般的赶走，本卡释义取『驱逐（租客）』。海报标音 [ɪ'vɪkʃn] 方向对，本卡写全弱化音节 ɪˈvɪkʃən。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "sublet",
+      "chinese": "转租",
+      "ipa": "sʌbˈlɛt",
+      "image": "vocab/renting-a-home/02.webp",
+      "analysis": {
+        "sense": "To rent out a home you are renting to someone else.",
+        "definition": "To lease a rented apartment or room to another person for part of the remaining lease term, usually with the landlord's permission.",
+        "examples": [
+          "She sublet her apartment for the summer while she traveled.",
+          "Check your lease before you sublet a room."
+        ],
+        "forms": [
+          "sublets",
+          "sublet",
+          "subletting"
+        ],
+        "wordFamily": [
+          {
+            "word": "subtenant",
+            "pos": "noun",
+            "chinese": "转租的租客"
+          },
+          {
+            "word": "sublease",
+            "pos": "noun",
+            "chinese": "转租合同"
+          }
+        ],
+        "synonyms": [
+          "sublease"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sub-（下级、转手）加 let（出租，英式 let 是 rent 的对应词），19 世纪起指租客把房子再转租给下家。",
+        "mnemonic": "sub- 是『下一层』，let 是出租：租客再往下出租一层，就是转租 sublet。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'sublet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房通用词；美国大学城暑期 sublet 非常常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语 sublet 和 sublease 都常用，名词重音在第一音节。",
+          "evidence": [
+            "美国大学生暑假常 sublet 自己的房间",
+            "Craigslist 上有专门的 sublet 板块"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sʌb ˈlɛt",
+          "fastIpa": "sʌbˈlɛt",
+          "notes": "动词重音在第二音节 sʌbˈlɛt，作名词时重音移到第一音节 ˈsʌbˌlɛt；过去式还是 sublet，不变。"
+        },
+        "usageNotes": "海报标音 [sub'let] 把元音写成 u、e，本卡按美式重标 sʌbˈlɛt。⚠️ 多数美国租约要求转租先经房东书面同意，私自 sublet 可能违约。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "rent",
+      "chinese": "租金；租",
+      "ipa": "rɛnt",
+      "image": "vocab/renting-a-home/03.webp",
+      "analysis": {
+        "sense": "Money paid regularly to live in a house or apartment you do not own.",
+        "definition": "A regular payment, usually monthly, made to a landlord for the use of a house, apartment, or other property.",
+        "examples": [
+          "Rent is due on the first of the month.",
+          "Their rent went up $200 this year."
+        ],
+        "forms": [
+          "rents"
+        ],
+        "wordFamily": [
+          {
+            "word": "rent",
+            "pos": "verb",
+            "chinese": "租；出租"
+          },
+          {
+            "word": "rental",
+            "pos": "adjective",
+            "chinese": "出租的；租赁的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 rente（收入、定期付款），再往上是拉丁语 reddere（交回）。定期『交回』给房东的那笔钱，就是租金。",
+        "mnemonic": "rent 是定期『交回去』的钱：每月交回房东手里，住他的房子。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'rent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；美国租房 rent 每月一号到期，late fee 逾期费紧随其后。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房广告标价多写 $1,800/mo rent。",
+          "evidence": [
+            "美国租约写 rent due on the first",
+            "renters insurance 是美国租客保险"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɛnt",
+          "fastIpa": "rɛnt",
+          "notes": "单音节，e 读短音 /ɛ/，词尾 nt 两个辅音都要读清。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『租金』只给了名词义，rent 作动词是『租；租入』，本卡释义取『租金；租』。海报标音 [rent] 本对。注意房东『出租』在美国也说 rent out，如 rent out a room。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "lease",
+      "chinese": "租约；租赁",
+      "ipa": "lis",
+      "image": "vocab/renting-a-home/04.webp",
+      "analysis": {
+        "sense": "A contract that lets someone rent a home for a fixed period.",
+        "definition": "A written agreement between landlord and tenant setting the rent, term, and rules for renting a property, typically for a year.",
+        "examples": [
+          "We signed a one-year lease in August.",
+          "Breaking the lease early can cost two months' rent."
+        ],
+        "forms": [
+          "leases",
+          "leased",
+          "leasing"
+        ],
+        "wordFamily": [
+          {
+            "word": "lessee",
+            "pos": "noun",
+            "chinese": "承租人（法律用语）"
+          },
+          {
+            "word": "lessor",
+            "pos": "noun",
+            "chinese": "出租人（法律用语）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "leash"
+        ],
+        "history": "源自拉丁语 laxare（放松、让出），经古法语进入英语，法律义是把房产使用权在固定期限内让给租客的合同。",
+        "mnemonic": "lease 是『把房子让出去住一段时间的合同』：签 lease 就是签租约。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'lease' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房核心词；口语书面都用，sign a lease 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 lease 通常一年期，到期转 month-to-month 或续签。",
+          "evidence": [
+            "美国签 lease 前常要交 application fee",
+            "lease 里写明 pet policy 和停车规则"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "lis",
+          "fastIpa": "lis",
+          "notes": "单音节，ea 读长音 /i/，词尾 s 读清音 /s/，别读成浊音。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『租约』只给了名词义，lease 作动词是『租赁；出租』，本卡释义取『租约；租赁』。海报标音 [li:s] 本对，本卡去掉长音符号。⚠️ lease 和 leash（狗绳）读音相近只差词尾，别听混；lease 强调固定期限，区别于 month-to-month 的 rental agreement。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "tenant",
+      "chinese": "租户",
+      "ipa": "ˈtɛnənt",
+      "image": "vocab/renting-a-home/05.webp",
+      "analysis": {
+        "sense": "A person who rents a home from a landlord.",
+        "definition": "Someone who pays rent to live in a house or apartment owned by someone else.",
+        "examples": [
+          "The tenant pays rent by direct deposit.",
+          "Tenants must give 30 days' notice before moving out."
+        ],
+        "forms": [
+          "tenants"
+        ],
+        "wordFamily": [
+          {
+            "word": "tenancy",
+            "pos": "noun",
+            "chinese": "租赁关系；租期"
+          }
+        ],
+        "synonyms": [
+          "renter"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "tenet"
+        ],
+        "history": "源自拉丁语 tenere（持有），tenant 字面是『持有（房产使用权）的人』，和 maintain、contain 同根。",
+        "mnemonic": "ten- 是『持有』：拿着房子住、按月交租的人就是 tenant 租户。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'tenant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房通用词；口语也说 renter，合同和法律文件用 tenant。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国各州有 tenant rights 租客权利法规。",
+          "evidence": [
+            "美国公寓 tenants 有安静享用权",
+            "tenant 退租要提前书面通知"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtɛ nənt",
+          "fastIpa": "ˈtɛnənt",
+          "notes": "重音在第一音节，第二音节弱化读 /nənt/，别逐字读满。"
+        },
+        "usageNotes": "海报标音 ['tenant] 把弱化音节写成 a，本卡按美式重标 ˈtɛnənt。tenant 和 tenet（信条）读音接近，拼写别混；日常口语 renter 也很常用。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "move-out",
+      "chinese": "搬出",
+      "ipa": "ˈmuvˌaʊt",
+      "image": "vocab/renting-a-home/06.webp",
+      "analysis": {
+        "sense": "The act of leaving a rented home at the end of a lease.",
+        "definition": "Leaving a rental home when the lease ends, including the inspection and returning the keys; also used as an adjective, as in move-out date.",
+        "examples": [
+          "Schedule the move-out inspection a week before you leave.",
+          "Clean the apartment thoroughly before move-out."
+        ],
+        "forms": [
+          "move-outs"
+        ],
+        "wordFamily": [
+          {
+            "word": "move out",
+            "pos": "verb",
+            "chinese": "搬出（动词短语）"
+          },
+          {
+            "word": "move-out inspection",
+            "pos": "noun",
+            "chinese": "退租检查"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "move-in"
+        ],
+        "confusables": [],
+        "history": "move（搬）加 out（出）构成的美式租房名词，20 世纪随公寓租赁管理规范化定型，常与 inspection、checklist 搭配。",
+        "mnemonic": "move out 是『搬出去』，加连字符变名词 move-out：退租搬出这件事。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'move-out' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "租房日常词；美国公寓管理处退租流程全程用 move-out。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公寓管理处退租流程常用 move-out inspection、move-out checklist。",
+          "evidence": [
+            "美国退租要约 move-out inspection",
+            "move-out 前要 patch 墙上的钉孔"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmuv ˌaʊt",
+          "fastIpa": "ˈmuvˌaʊt",
+          "notes": "重音在 move，out 带次重音读双元音 /aʊ/；move 的 oo 读长音 /u/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『搬出』对，但海报词形 move-out 是名词/形容词，动词要写 move out 不带连字符。海报标音 [mu:v aot] 把 /aʊ/ 写成 ao，本卡按美式重标 ˈmuvˌaʊt。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "landlord",
+      "chinese": "房东",
+      "ipa": "ˈlændˌlɔrd",
+      "image": "vocab/renting-a-home/07.webp",
+      "analysis": {
+        "sense": "A person who owns a home or building and rents it to tenants.",
+        "definition": "The owner of a rented house or apartment who collects rent and is responsible for major repairs.",
+        "examples": [
+          "Our landlord fixed the heater the same day.",
+          "Ask the landlord before painting the walls."
+        ],
+        "forms": [
+          "landlords"
+        ],
+        "wordFamily": [
+          {
+            "word": "landlady",
+            "pos": "noun",
+            "chinese": "女房东"
+          },
+          {
+            "word": "landlord-tenant law",
+            "pos": "noun",
+            "chinese": "房东租客法"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "land（土地）加 lord（领主），中世纪指拥有土地并出租的人，现代指出租房屋的房东，不分男女都可用。",
+        "mnemonic": "land（地）+ lord（主人）= 房子地皮的主人，收租的房东。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'landlord' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常通用；女性房东也多直接叫 landlord，landlady 偏旧。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 landlord 须按州法维护房屋、退押金。",
+          "evidence": [
+            "美国 landlord 不能随意进租客的家",
+            "报修先联系 landlord 或 property manager"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlænd ˌlɔrd",
+          "fastIpa": "ˈlændˌlɔrd",
+          "notes": "重音在第一音节 land，lord 带次重音读 /lɔrd/ 带 r 音。"
+        },
+        "usageNotes": "海报标音 ['lændlo:rd] 把 /ɔr/ 写成 o:r，本卡按美式重标 ˈlændˌlɔrd。大型公寓的日常管理人是 property manager，不一定是 landlord 本人。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "move-in",
+      "chinese": "入住",
+      "ipa": "ˈmuvˌɪn",
+      "image": "vocab/renting-a-home/08.webp",
+      "analysis": {
+        "sense": "The act of starting to live in a new rented home.",
+        "definition": "Moving into a rental home at the start of a lease, including getting keys and noting existing damage; also an adjective, as in move-in date.",
+        "examples": [
+          "Move-in is scheduled for Saturday morning.",
+          "Take photos of every room on move-in day."
+        ],
+        "forms": [
+          "move-ins"
+        ],
+        "wordFamily": [
+          {
+            "word": "move in",
+            "pos": "verb",
+            "chinese": "搬入；入住（动词短语）"
+          },
+          {
+            "word": "move-in checklist",
+            "pos": "noun",
+            "chinese": "入住检查清单"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "move-out"
+        ],
+        "confusables": [],
+        "history": "move（搬）加 in（入）构成的美式租房名词，与 move-out 成对，入住检查是美国公寓管理的固定流程。",
+        "mnemonic": "move in 是『搬进来』，加连字符变名词 move-in：入住这件事、入住日。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'move-in' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "租房日常词；move-in date、move-in special 是美国租房广告高频词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房广告常写 move-in special 指入住优惠、move-in date 指入住日。",
+          "evidence": [
+            "美国租房广告 move-in ready 指可立即入住",
+            "move-in 时拍照留证防押金纠纷"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmuv ˌɪn",
+          "fastIpa": "ˈmuvˌɪn",
+          "notes": "重音在 move，in 带次重音读短音 /ɪn/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『入住』对，但 move-in 是名词/形容词，动词写 move in 不带连字符。海报标音 [mu:v ɪn] 方向对，本卡写明主次重音 ˈmuvˌɪn。入住当天拍照记录墙面地板，是美国退租保押金的常识。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "apartment",
+      "chinese": "公寓",
+      "ipa": "əˈpɑrtmənt",
+      "image": "vocab/renting-a-home/09.webp",
+      "analysis": {
+        "sense": "A home in a building with other homes, usually rented.",
+        "definition": "A set of rooms for living in, in a larger building with other units, typically rented month to month or by the year.",
+        "examples": [
+          "They rent a two-bedroom apartment downtown.",
+          "The apartment comes with one parking spot."
+        ],
+        "forms": [
+          "apartments"
+        ],
+        "wordFamily": [
+          {
+            "word": "apartment complex",
+            "pos": "noun",
+            "chinese": "公寓小区"
+          },
+          {
+            "word": "studio apartment",
+            "pos": "noun",
+            "chinese": "单间公寓"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自意大利语 appartamento（分隔开的套间），经法语进入英语；美国用它指公寓套间，英国对应词是 flat。",
+        "mnemonic": "a-part-ment 里藏着 part（分隔）：大楼里分隔出来的一套，就是公寓。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'apartment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国最日常的租房词；户型说 one-bedroom、two-bedroom apartment。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "美式说法：美国 apartment，英国 flat；英国 apartment 多指高档公寓的营销说法。",
+          "evidence": [
+            "美国租房网站按 apartment 户型筛选",
+            "studio apartment 是美国单间户型"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈpɑrt mənt",
+          "fastIpa": "əˈpɑrtmənt",
+          "notes": "重音在第二音节 -part- 读 /pɑrt/ 带 r 音，首尾音节都弱化。"
+        },
+        "usageNotes": "海报标音 [e'pa:rtment] 把首音节弱化元音写成 e，本卡按美式重标 əˈpɑrtmənt。英国说法 flat（公寓义）在美国不用，美国就说 apartment；户型缩写 1BR、2BR 是美国租房广告标配。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "key",
+      "chinese": "钥匙",
+      "ipa": "ki",
+      "image": "vocab/renting-a-home/10.webp",
+      "analysis": {
+        "sense": "A small metal object used to lock and unlock a door.",
+        "definition": "A shaped piece of metal that fits a lock and opens or locks a door; renters return all keys at move-out.",
+        "examples": [
+          "Don't forget to return both keys when you move out.",
+          "She left a spare key with her neighbor."
+        ],
+        "forms": [
+          "keys"
+        ],
+        "wordFamily": [
+          {
+            "word": "keychain",
+            "pos": "noun",
+            "chinese": "钥匙链"
+          },
+          {
+            "word": "spare key",
+            "pos": "noun",
+            "chinese": "备用钥匙"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 cǣg，词源不完全清楚；『关键』义是后来的引申——像钥匙开锁一样起决定作用。",
+        "mnemonic": "key 是开门的钥匙，引申义才是『关键的』：钥匙开锁，关键解题。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'key' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常通用；租房退租交钥匙、配备用钥匙都用它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公寓多用 key fob（门禁感应钥匙）进大门。",
+          "evidence": [
+            "美国公寓大门常用 key fob",
+            "退租交回所有 keys 才能全额退押金"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ki",
+          "fastIpa": "ki",
+          "notes": "单音节，ey 读长音 /i/，和字母 K 同音。"
+        },
+        "usageNotes": "海报标音 [ki:] 本对，本卡去掉长音符号。注意和「形容重要」主题里的 key（关键的，形容词）同词不同义：这里是名词『钥匙』。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "house",
+      "chinese": "房子",
+      "ipa": "haʊs",
+      "image": "vocab/renting-a-home/11.webp",
+      "analysis": {
+        "sense": "A building where people live, usually for one family.",
+        "definition": "A building for people to live in, typically a single-family home with its own yard, as opposed to an apartment.",
+        "examples": [
+          "They rent a house with a backyard.",
+          "The house has three bedrooms and two bathrooms."
+        ],
+        "forms": [
+          "houses"
+        ],
+        "wordFamily": [
+          {
+            "word": "townhouse",
+            "pos": "noun",
+            "chinese": "联排别墅"
+          },
+          {
+            "word": "household",
+            "pos": "noun",
+            "chinese": "一家人；家庭"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 hūs，与德语 Haus 同源，是英语里最古老的居住词之一。",
+        "mnemonic": "house 是独门独户的房子，带院子；公寓套间是 apartment。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'house' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常通用；美国租房区分 house 和 apartment，户型与责任都不同。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 single-family house 是最常见的住宅类型。",
+          "evidence": [
+            "美国租房广告 house 多带 yard 和 garage",
+            "租 house 常要自己维护草坪"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "haʊs",
+          "fastIpa": "haʊs",
+          "notes": "单音节，ou 读双元音 /aʊ/，词尾 s 读清音 /s/；作动词『安置』时读 /haʊz/。"
+        },
+        "usageNotes": "海报标音 [haus] 把双元音写成 au，本卡按美式重标 haʊs。注意美国租房语境 house 多指独栋房子，和 apartment 公寓相对；home 是『家』的情感说法，不完全等同。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "security",
+      "chinese": "安全（security deposit 押金）",
+      "ipa": "sɪˈkjʊrəti",
+      "image": "vocab/renting-a-home/12.webp",
+      "analysis": {
+        "sense": "Safety; in renting, the money in a security deposit held against damage.",
+        "definition": "Protection from danger; in a lease, security appears in security deposit, money held by the landlord and returned if the home is undamaged.",
+        "examples": [
+          "The building has good security with cameras and a gate.",
+          "Your security deposit is refunded after the inspection."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "secure",
+            "pos": "adjective",
+            "chinese": "安全的"
+          },
+          {
+            "word": "security deposit",
+            "pos": "noun",
+            "chinese": "租房押金"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 securus（无忧的，se- 离开加 cura 忧虑），本义是安全无忧；security deposit 是美国租房押金的固定复合词。",
+        "mnemonic": "security 是『安全』；租房押金要说全 security deposit，单说 security 不是押金。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'security' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "通用词；租房合同里几乎只以 security deposit 形式出现。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；security deposit 是美国租房押金的统一说法，各州对退还期限有规定。",
+          "evidence": [
+            "美国 security deposit 通常等于一个月租金",
+            "退租后 landlord 须在法定期限内退 security deposit"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sɪ ˈkjʊ rə ti",
+          "fastIpa": "sɪˈkjʊrəti",
+          "notes": "重音在第二音节 -cu- 读 /kjʊ/，后两音节弱化，别逐字读满。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『安全；保证金』容易误导：security 单独是『安全』，租房押金必须说全 security deposit，本卡释义取『安全（security deposit 押金）』。海报标音 [sɪ'kjurati] 把弱化音节写满，本卡按美式重标 sɪˈkjʊrəti。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "room",
+      "chinese": "房间",
+      "ipa": "rum",
+      "image": "vocab/renting-a-home/13.webp",
+      "analysis": {
+        "sense": "A part of a home with its own walls, such as a bedroom or living room.",
+        "definition": "A separate space inside a house or apartment, enclosed by walls, such as a bedroom, bathroom, or living room.",
+        "examples": [
+          "The apartment has a bright living room.",
+          "She rents a room in a shared house."
+        ],
+        "forms": [
+          "rooms"
+        ],
+        "wordFamily": [
+          {
+            "word": "bedroom",
+            "pos": "noun",
+            "chinese": "卧室"
+          },
+          {
+            "word": "roommate",
+            "pos": "noun",
+            "chinese": "室友"
+          },
+          {
+            "word": "living room",
+            "pos": "noun",
+            "chinese": "客厅"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 rūm（空间、空地），原指空间本身，后指屋内分隔出的房间；roommate 是美国合租文化词。",
+        "mnemonic": "room 是屋里的一个空间：bedroom 卧室、living room 客厅，合租室友叫 roommate。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'room' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常通用；美国合租广告常写 room for rent 指单间出租。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 roommate 合租是年轻人租房常态。",
+          "evidence": [
+            "美国 Craigslist 有 rooms for rent 板块",
+            "roommate 分摊 utilities 和房租"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rum",
+          "fastIpa": "rum",
+          "notes": "单音节，oo 读长音 /u/，也可读 /rʊm/，两种都对。"
+        },
+        "usageNotes": "海报标音 [ru:m] 本对，本卡去掉长音符号。注意 room 还可指『空间、余地』，如 leg room 腿部空间。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "unfurnished",
+      "chinese": "不带家具的",
+      "ipa": "ʌnˈfɝnɪʃt",
+      "image": "vocab/renting-a-home/14.webp",
+      "analysis": {
+        "sense": "Without furniture provided.",
+        "definition": "Describing a rental home that comes without furniture, so the tenant brings their own beds, sofa, and tables.",
+        "examples": [
+          "Most apartments here are unfurnished.",
+          "An unfurnished place is cheaper but you need your own furniture."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "furnish",
+            "pos": "verb",
+            "chinese": "为（房间）配备家具"
+          },
+          {
+            "word": "furniture",
+            "pos": "noun",
+            "chinese": "家具"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "furnished"
+        ],
+        "confusables": [],
+        "history": "un-（不）加 furnished（配了家具的），furnish 源自法语 fournir（提供）；美国长租公寓绝大多数是 unfurnished。",
+        "mnemonic": "un- 是『不』，furnished 是『配家具的』：unfurnished 就是空房出租、家具自备。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'unfurnished' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房广告用语；美国长租市场默认 unfurnished，广告常不特别标注。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国一年期 lease 的公寓基本都是 unfurnished。",
+          "evidence": [
+            "美国长租 apartment 多为 unfurnished",
+            "unfurnished 退租时要搬走全部家具"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌn ˈfɝ nɪʃt",
+          "fastIpa": "ʌnˈfɝnɪʃt",
+          "notes": "重音在第二音节 -fur- 读 /fɝ/ 带 r 化元音，词尾 -ished 读 /ɪʃt/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ʌn'fs:nɪʃt] 把 fur- 写成了 fs: 一带，本卡订正为 ʌnˈfɝnɪʃt。美国 unfurnished 公寓通常只带厨房电器，床和沙发要自备。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "furnished",
+      "chinese": "带家具的",
+      "ipa": "ˈfɝnɪʃt",
+      "image": "vocab/renting-a-home/15.webp",
+      "analysis": {
+        "sense": "With furniture provided.",
+        "definition": "Describing a rental home that already has beds, a sofa, and tables, so the tenant can move in with just a suitcase.",
+        "examples": [
+          "The furnished studio is perfect for a short stay.",
+          "Furnished apartments cost more per month."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "furnish",
+            "pos": "verb",
+            "chinese": "为（房间）配备家具"
+          },
+          {
+            "word": "furnishings",
+            "pos": "noun",
+            "chinese": "家具陈设"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "unfurnished"
+        ],
+        "confusables": [],
+        "history": "furnish（提供、配备）加 -ed，源自法语 fournir；furnished rental 在美国多见于短租、企业住房和大学城转租。",
+        "mnemonic": "furnished 是『家具已配齐的』：拎包入住，租金通常更高。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'furnished' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房广告用语；美国 fully furnished 指家具家电全配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 furnished rental 常见于出差短租和暑期转租。",
+          "evidence": [
+            "美国企业住房多为 furnished apartment",
+            "furnished 租金含家具使用费"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfɝ nɪʃt",
+          "fastIpa": "ˈfɝnɪʃt",
+          "notes": "重音在第一音节 fur- 读 /fɝ/，词尾 -ished 读 /ɪʃt/ 弱化。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['fə:nɪʃt] 把 fur- 写成了 fə: 一带，本卡订正为 ˈfɝnɪʃt。广告写 furnished 要确认清单：床、沙发、餐桌是否都含。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "deposit",
+      "chinese": "押金",
+      "ipa": "dɪˈpɑzɪt",
+      "image": "vocab/renting-a-home/16.webp",
+      "analysis": {
+        "sense": "Money a tenant pays upfront, held by the landlord and returned if the home is left undamaged.",
+        "definition": "A refundable amount, usually equal to about one month's rent, paid before moving in; the landlord holds it against damage or unpaid rent and returns the rest after move-out.",
+        "examples": [
+          "We paid a $1,800 deposit before moving in.",
+          "You get the deposit back if you leave the place clean and undamaged."
+        ],
+        "forms": [
+          "deposits",
+          "deposited",
+          "depositing"
+        ],
+        "wordFamily": [
+          {
+            "word": "security deposit",
+            "pos": "noun",
+            "chinese": "押金；保证金"
+          },
+          {
+            "word": "refundable deposit",
+            "pos": "noun",
+            "chinese": "可退押金"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 depositum（放下的东西），de-（放下）+ ponere（放置）：先放下一笔钱作担保，就是押金。",
+        "mnemonic": "deposit 是先『放下』一笔钱在房东手里：退租时房子没损坏，就原样拿回。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'deposit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房日常词；全称 security deposit，refundable deposit 强调可退。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房 deposit 退还受州法保护，房东扣款须列明细。",
+          "evidence": [
+            "美国退租 deposit 扣款要附收据",
+            "deposit 通常和首月租金一起交"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪ ˈpɑ zɪt",
+          "fastIpa": "dɪˈpɑzɪt",
+          "notes": "重音在第二音节 -pos- 读 /pɑz/，s 读浊音 /z/，别读成清音。"
+        },
+        "usageNotes": "⚠️ 海报标音 [dɪ'po:zɪt] 把重读音节元音写成了长 o，本卡订正为 dɪˈpɑzɪt。买房首付是 down payment，和租房 deposit 分清。行李寄存的押金见《行李寄存》主题，银行存款义见《各种钱》主题，靠语境区分。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "utilities",
+      "chinese": "水电燃气等公用事业（费）",
+      "ipa": "juˈtɪlətiz",
+      "image": "vocab/renting-a-home/17.webp",
+      "analysis": {
+        "sense": "Services like water, electricity, and gas supplied to a home, and their cost.",
+        "definition": "Essential services provided to a home, such as electricity, water, gas, and trash pickup, and the monthly bills for them.",
+        "examples": [
+          "Utilities are not included in the rent.",
+          "Our utilities run about $150 a month in winter."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "utility bill",
+            "pos": "noun",
+            "chinese": "水电费账单"
+          },
+          {
+            "word": "utility company",
+            "pos": "noun",
+            "chinese": "公用事业公司"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "utility 源自拉丁语 utilis（有用的），utilities 指维持生活必需的公共服务；美国租房广告必标注 utilities 是否包含在租金里。",
+        "mnemonic": "utilities 是水、电、燃气、垃圾清运这一包：租房先问 utilities included 吗。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'utilities' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房与生活通用；美国账单和租约里都是 utilities。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房广告常写 utilities included 表示租金含水电燃气，英国也用 utilities 指这些服务（bills included 亦常见）。",
+          "evidence": [
+            "美国租房广告标注 utilities included or not",
+            "utilities 账户常要租客自己开通"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ju ˈtɪ lə tiz",
+          "fastIpa": "juˈtɪlətiz",
+          "notes": "重音在第二音节 -til-，首音节读 /ju/，词尾 -ties 读 /tiz/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『公用事业费』只说对一半：utilities 先指水电燃气等服务本身，费用是引申义，本卡释义取『水电燃气等公用事业（费）』。海报标音 [ju:'tilatiz] 把弱化音节写成 a，本卡按美式重标 juˈtɪlətiz。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "rental",
+      "chinese": "租赁的；出租房",
+      "ipa": "ˈrɛntəl",
+      "image": "vocab/renting-a-home/18.webp",
+      "analysis": {
+        "sense": "Related to renting; also a home or car available to rent.",
+        "definition": "Describing something rented or available for rent, such as a rental property; as a noun, a home, car, or item that is rented.",
+        "examples": [
+          "They found a rental near the university.",
+          "Rental prices keep going up in this city."
+        ],
+        "forms": [
+          "rentals"
+        ],
+        "wordFamily": [
+          {
+            "word": "rent",
+            "pos": "noun",
+            "chinese": "租金"
+          },
+          {
+            "word": "rental car",
+            "pos": "noun",
+            "chinese": "租的车"
+          },
+          {
+            "word": "rental property",
+            "pos": "noun",
+            "chinese": "出租房产"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "rent 加形容词后缀 -al，20 世纪随美国租赁市场扩张成为类目词：rental property、rental car、rental market。",
+        "mnemonic": "rent（租）+ -al = 租赁的；作名词指出租的房子或车。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'rental' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "租房与出行通用；美国 rental market 指租赁市场。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 rental listing、rental application 是租房流程词。",
+          "evidence": [
+            "美国租房先填 rental application",
+            "rental car 在机场柜台取车"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛn təl",
+          "fastIpa": "ˈrɛntəl",
+          "notes": "重音在第一音节，词尾 -tal 弱化读 /təl/ 成音节。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『租赁的』只给了形容词义，rental 作名词还指出租房、租的车，本卡释义取『租赁的；出租房』。海报标音 ['rentl] 方向对，本卡写全弱化元音 ˈrɛntəl。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "agreement",
+      "chinese": "协议",
+      "ipa": "əˈɡrimənt",
+      "image": "vocab/renting-a-home/19.webp",
+      "analysis": {
+        "sense": "An arrangement or understanding between two or more parties.",
+        "definition": "A formal or informal understanding between parties about what each will do, sometimes written and signed, such as a rental or confidentiality agreement.",
+        "examples": [
+          "Both sides signed the agreement.",
+          "We reached an agreement on the salary."
+        ],
+        "forms": [
+          "agreements"
+        ],
+        "wordFamily": [
+          {
+            "word": "agree",
+            "pos": "verb",
+            "chinese": "同意"
+          },
+          {
+            "word": "agreeable",
+            "pos": "adjective",
+            "chinese": "令人愉快的；可接受的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 agree（同意，来自拉丁语 ad- 向 + gratus 令人愉快的，经法语进入英语）+ -ment 名词后缀；双方都『乐意接受』的安排，就是协议。",
+        "mnemonic": "agree（同意）+ -ment：双方同意下来的安排，就是 agreement 协议。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'agreement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和法律通用词；sign an agreement、reach an agreement、NDA 保密协议是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 month-to-month 租房多用 rental agreement 而非 lease。",
+          "evidence": [
+            "美国按月租签 rental agreement",
+            "agreement 条款要逐条读完再签"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈɡri mənt",
+          "fastIpa": "əˈɡrimənt",
+          "notes": "重音在第二音节 -gree- 读长音 /ɡri/，首尾音节弱化。"
+        },
+        "usageNotes": "海报标音 [ə'griəment] 把重读音节写成 griə 一带，本卡按美式重标 əˈɡrimənt。区别：agreement 是协议通称，lease 是固定期限租约，contract 是有法律约束力的合同。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "contract",
+      "chinese": "合同",
+      "ipa": "ˈkɑnˌtrækt",
+      "image": "vocab/renting-a-home/20.webp",
+      "analysis": {
+        "sense": "A formal written agreement that is legally binding.",
+        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
+        "examples": [
+          "Read the contract carefully before you sign it.",
+          "Her contract runs through next June."
+        ],
+        "forms": [
+          "contracts"
+        ],
+        "wordFamily": [
+          {
+            "word": "contractor",
+            "pos": "noun",
+            "chinese": "承包商；合同工"
+          },
+          {
+            "word": "contractual",
+            "pos": "adjective",
+            "chinese": "合同的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "contrast"
+        ],
+        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
+        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about renting a home showing the English word 'contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签 contract 前常建议律师过目重要条款。",
+          "evidence": [
+            "美国 contract 违约可诉诸法庭",
+            "签 contract 要确认 termination 条款"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑn ˌtrækt",
+          "fastIpa": "ˈkɑnˌtrækt",
+          "notes": "名词主重音在第一音节、次重音在第二音节，读 ˈkɑnˌtrækt；动词『签约、收缩』重音在第二音节 kənˈtrækt。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['ko:ntraakt] 把首音节写成长 o、第二音节元音叠写，本卡订正为 ˈkɑnˌtrækt。contract 和 contact（联系）只差一个字母，别看混。"
+      }
+    }
+  ]
+}

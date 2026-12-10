@@ -1,0 +1,976 @@
+{
+  "id": "types-of-clothes",
+  "accent": "rose",
+  "theme": "各种衣服",
+  "themeEn": "Types of Clothes",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af5119b000000002500a1cd?type=video&xsec_token=ABUhQ2imeFCxz71pZL2c_eKNP0K3-pSaysZ1ExPBxhtaM=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种衣服的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "overcoat",
+      "chinese": "大衣",
+      "ipa": "ˈoʊvɚˌkoʊt",
+      "image": "vocab/types-of-clothes/01.webp",
+      "analysis": {
+        "sense": "A long, heavy coat worn over other clothes in cold weather.",
+        "definition": "A warm outer coat, usually reaching below the knees, worn over a suit or other clothing for protection against cold weather.",
+        "examples": [
+          "He buttoned his overcoat against the wind.",
+          "She hung her wool overcoat by the door."
+        ],
+        "forms": [
+          "overcoats"
+        ],
+        "wordFamily": [
+          {
+            "word": "coat",
+            "pos": "noun",
+            "chinese": "外套"
+          },
+          {
+            "word": "over",
+            "pos": "preposition",
+            "chinese": "在……上面；覆盖"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "over（在上面）+ coat（外套）的复合词，19 世纪已常用：套在所有衣服最外层、最长最厚的那件，就是大衣。",
+        "mnemonic": "over（罩在外面）+ coat（外套）：罩住全身的大外套，就是大衣。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'overcoat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，偏长款、偏正式；日常短款外套多说 coat 或 jacket。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国冬季服装店里 overcoat 指长款呢大衣。",
+          "evidence": [
+            "美国男装店 overcoat 指长款大衣",
+            "a wool overcoat 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈoʊ vɚ ˌkoʊt",
+          "fastIpa": "ˈoʊvɚˌkoʊt",
+          "notes": "重音在 over，coat 带次重音；over 的 v 后是弱读儿化 /vɚ/，别读成『欧沃考特』四平八稳。"
+        },
+        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 ˈoʊvɚˌkoʊt。overcoat 比 coat 更长更厚，专为严寒套在西装外层。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "shirt",
+      "chinese": "衬衫",
+      "ipa": "ʃɝt",
+      "image": "vocab/types-of-clothes/02.webp",
+      "analysis": {
+        "sense": "A garment for the upper body, usually with sleeves, a collar, and buttons down the front.",
+        "definition": "A piece of clothing worn on the upper body, typically with a collar, sleeves, and a row of buttons; in everyday American use it also covers T-shirts and similar tops in compounds.",
+        "examples": [
+          "He ironed a white shirt for the interview.",
+          "This shirt is too tight around the neck."
+        ],
+        "forms": [
+          "shirts"
+        ],
+        "wordFamily": [
+          {
+            "word": "T-shirt",
+            "pos": "noun",
+            "chinese": "T 恤"
+          },
+          {
+            "word": "sweatshirt",
+            "pos": "noun",
+            "chinese": "卫衣"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "skirt",
+          "shorts"
+        ],
+        "history": "源自古英语 scyrte（短衣），与 skirt 本是同源词，后来 shirt 专指上衣、skirt 专指裙子，一词分了家。",
+        "mnemonic": "shirt 和 skirt 是失散亲戚：一个穿上身，一个围下身，别读混。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'shirt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；dress shirt 指正装衬衫，button-down shirt 指纽扣领衬衫。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装店 shirt 涵盖衬衫与各类上衣。",
+          "evidence": [
+            "美国面试着装说法 a dress shirt",
+            "button-down shirt 是美国固定品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʃɝt",
+          "fastIpa": "ʃɝt",
+          "notes": "只有一个音节；ir 读重读儿化元音 /ɝ/，舌头卷起，别读成 /ʃɑrt/。"
+        },
+        "usageNotes": "海报标音 [ʃɜ:rt] 方向对，应按美式重标 ʃɝt。⚠️ shirt（衬衫）与 skirt（半身裙）只差一个音，听和说都要分清。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "pants",
+      "chinese": "裤子",
+      "ipa": "pænts",
+      "image": "vocab/types-of-clothes/03.webp",
+      "analysis": {
+        "sense": "Clothing that covers the body from the waist to the ankles, with a separate part for each leg.",
+        "definition": "An outer garment covering the lower body from the waist down, divided into two legs; the everyday American word for trousers.",
+        "examples": [
+          "These pants are too long for me.",
+          "She wore black pants to the office."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sweatpants",
+            "pos": "noun",
+            "chinese": "运动裤；卫裤"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "panties"
+        ],
+        "history": "pants 是 pantaloons（18 世纪一种紧身长裤）的缩略，源自意大利喜剧人物 Pantalone 的名字；缩短后成了美式日常词。",
+        "mnemonic": "pants 永远带 s、两条裤腿成对：量词说 a pair of pants。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'pants' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；pants 是复数形名词，一条裤子说 a pair of pants。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "裤子义是美式说法：美国日常就说 pants，英国说 trousers，英式 pants 指内裤。",
+          "evidence": [
+            "美国服装店裤装区统称 pants",
+            "a pair of pants 是美式固定量词搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pænts",
+          "fastIpa": "pænts",
+          "notes": "只有一个音节；a 读 /æ/ 张大嘴，词尾 -nts 三个辅音要收干净。"
+        },
+        "usageNotes": "海报标音 [pænts] 与美式一致。⚠️ 在美国 pants 是裤子；去英国说 pants 容易被理解成内裤，那边裤子叫 trousers。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "dress",
+      "chinese": "连衣裙",
+      "ipa": "drɛs",
+      "image": "vocab/types-of-clothes/04.webp",
+      "analysis": {
+        "sense": "A one-piece garment for women or girls that covers the body and extends down over the legs.",
+        "definition": "A garment with a top and skirt joined as one piece, worn by women and girls; styles range from casual sundresses to formal evening gowns.",
+        "examples": [
+          "She wore a red dress to the party.",
+          "That dress looks great on you."
+        ],
+        "forms": [
+          "dresses",
+          "dressed",
+          "dressing"
+        ],
+        "wordFamily": [
+          {
+            "word": "dressy",
+            "pos": "adjective",
+            "chinese": "正式的；讲究的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "press"
+        ],
+        "history": "dress 源自古法语 dresser（整理、使就绪），本义是『把自己收拾整齐』，后来专指一整件的女装裙。",
+        "mnemonic": "dress 本义是『收拾整齐』：一件套上就整齐出门，就是连衣裙。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'dress' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；sundress 是夏日连衣裙，evening dress 是晚礼服。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装店 dress 区专指连衣裙。",
+          "evidence": [
+            "美国婚礼着装说法 cocktail dress",
+            "sundress 是美国夏装固定品类"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "drɛs",
+          "fastIpa": "drɛs",
+          "notes": "只有一个音节；e 读短音 /ɛ/，别读成 /dreɪs/。"
+        },
+        "usageNotes": "海报标音 [dres] 与美式一致。dress 还可作动词『穿衣、打扮』：Get dressed 是『穿好衣服』。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "uniform",
+      "chinese": "制服",
+      "ipa": "ˈjunəˌfɔrm",
+      "image": "vocab/types-of-clothes/05.webp",
+      "analysis": {
+        "sense": "A special set of clothes worn by members of a school, company, or organization so they look alike.",
+        "definition": "Matching clothing worn by all members of a group such as students, nurses, police officers, or soldiers, showing that they belong to that organization.",
+        "examples": [
+          "Students wear a uniform at this school.",
+          "He put on his police uniform."
+        ],
+        "forms": [
+          "uniforms"
+        ],
+        "wordFamily": [
+          {
+            "word": "uniformity",
+            "pos": "noun",
+            "chinese": "一致性"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 uniformis：uni-（一）+ forma（形式），字面是『同一种样式』——所有人穿成一个样，就是制服。",
+        "mnemonic": "uni（一）+ form（样式）：人人一个样式，就是制服。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'uniform' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；school uniform、police uniform 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国私立学校和服务行业普遍要求 uniform。",
+          "evidence": [
+            "美国学校 dress code 里 school uniform 是固定说法",
+            "in uniform 表示穿着制服"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈju nə ˌfɔrm",
+          "fastIpa": "ˈjunəˌfɔrm",
+          "notes": "重音在第一音节；uni- 读 /ju/，中间弱读 /nə/，form 带次重音读 /fɔrm/。"
+        },
+        "usageNotes": "海报标音把 form 的元音写成长音，应按美式重标 ˈjunəˌfɔrm。uniform 还可作形容词『统一的』。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "jacket",
+      "chinese": "夹克",
+      "ipa": "ˈdʒækɪt",
+      "image": "vocab/types-of-clothes/06.webp",
+      "analysis": {
+        "sense": "A short coat that reaches to the waist or hips, worn over other clothes.",
+        "definition": "A hip-length outer garment with sleeves, lighter and shorter than a coat; common types include denim jackets, leather jackets, and suit jackets.",
+        "examples": [
+          "Grab a jacket — it's chilly outside.",
+          "His leather jacket has seen better days."
+        ],
+        "forms": [
+          "jackets"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "racket"
+        ],
+        "history": "源自古法语 jaquette（小外衣），是 jaque（一种短上衣）的指小形式；词尾 -et 就是『小』的意思。",
+        "mnemonic": "jacket 是『小外衣』：比 coat 短、比大衣轻，就是夹克。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'jacket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；denim jacket、leather jacket、suit jacket 按材质和用途细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人日常说的外套多半是 jacket。",
+          "evidence": [
+            "美国日常说法 Grab a jacket",
+            "leather jacket 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʒæk ɪt",
+          "fastIpa": "ˈdʒækɪt",
+          "notes": "重音在第一音节；a 读 /æ/，第二音节弱读 /ɪt/，别读成『夹克特』。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 ˈdʒækɪt。jacket 还指西装上衣（suit jacket）和书的护封（dust jacket）。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "pajamas",
+      "chinese": "睡衣",
+      "ipa": "pəˈdʒɑməz",
+      "image": "vocab/types-of-clothes/07.webp",
+      "analysis": {
+        "sense": "Loose, comfortable clothes worn for sleeping, usually a top and pants.",
+        "definition": "A set of loose garments worn in bed, typically a buttoned or pullover top with matching long pants; often shortened to PJs in casual speech.",
+        "examples": [
+          "The kids are already in their pajamas.",
+          "She changed into her pajamas and went to bed."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [
+          "PJs"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "panamas"
+        ],
+        "history": "源自波斯语 pāy-jāmeh（腿衣），经印度传入英语；美国拼 pajamas，英国拼 pyjamas，读音相近。",
+        "mnemonic": "pajamas 老家是『腿衣』：宽松长裤配上衣，专为睡觉穿。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'pajamas' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；pajamas 是复数形，一套说 a pair of pajamas，口语常缩略为 PJs。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "pajamas 是美式拼写，英国拼 pyjamas；美国日常也常说 PJs。",
+          "evidence": [
+            "美国睡衣品类拼写 pajamas",
+            "口语缩略 PJs 在美国日常高频"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pə ˈdʒɑ məz",
+          "fastIpa": "pəˈdʒɑməz",
+          "notes": "重音在第二音节；第一音节弱读 /pə/，ja 读 /dʒɑ/ 张大嘴。"
+        },
+        "usageNotes": "海报标音把重读音节写成长音，应按美式重标 pəˈdʒɑməz。⚠️ 美式拼 pajamas，英式拼 pyjamas，写邮件时别混。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "skirt",
+      "chinese": "半身裙",
+      "ipa": "skɝt",
+      "image": "vocab/types-of-clothes/08.webp",
+      "analysis": {
+        "sense": "A garment that hangs from the waist and covers part of the legs, worn mainly by women and girls.",
+        "definition": "A piece of clothing fastened at the waist that hangs down over the hips and legs, separate from a top; lengths range from mini to maxi.",
+        "examples": [
+          "She paired the skirt with a white blouse.",
+          "This skirt falls just below the knee."
+        ],
+        "forms": [
+          "skirts"
+        ],
+        "wordFamily": [
+          {
+            "word": "miniskirt",
+            "pos": "noun",
+            "chinese": "迷你裙"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "shirt"
+        ],
+        "history": "源自古诺尔斯语 skyrta（衬衫），与 shirt 同源；后来在英语里专指下身的裙子，与 shirt 分工。",
+        "mnemonic": "skirt 与 shirt 同源分家：shirt 在上身，skirt 围腰间。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'skirt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；mini skirt、pencil skirt、maxi skirt 按款式细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装店 skirt 指半身裙，与 dress 区分。",
+          "evidence": [
+            "美国服装品类 pencil skirt 是固定说法",
+            "skirt 与 top 搭配出售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "skɝt",
+          "fastIpa": "skɝt",
+          "notes": "只有一个音节；ir 读重读儿化元音 /ɝ/，与 shirt 同韵。"
+        },
+        "usageNotes": "海报标音把元音写成 a 长音，应按美式重标 skɝt。⚠️ skirt 与 shirt 只差一个音：半身裙是 skirt，衬衫是 shirt。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "swimsuit",
+      "chinese": "泳衣",
+      "ipa": "ˈswɪmˌsut",
+      "image": "vocab/types-of-clothes/09.webp",
+      "analysis": {
+        "sense": "Clothing worn for swimming, usually one piece for women or trunks for men.",
+        "definition": "A garment designed to be worn in the water for swimming; the general term covering one-piece suits, bikinis, and swim trunks.",
+        "examples": [
+          "Don't forget to pack your swimsuit.",
+          "She bought a new swimsuit for the beach trip."
+        ],
+        "forms": [
+          "swimsuits"
+        ],
+        "wordFamily": [
+          {
+            "word": "swim",
+            "pos": "verb",
+            "chinese": "游泳"
+          }
+        ],
+        "synonyms": [
+          "bathing suit"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "swim（游泳）+ suit（一套衣服）的复合词，20 世纪初随海滨度假流行而定型，字面就是『游泳穿的一套』。",
+        "mnemonic": "swim（游泳）+ suit（一套）：下水穿的那一套，就是泳衣。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'swimsuit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；男式泳裤更常说 swim trunks，女式连体泳衣就说 swimsuit。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国海滩和泳池用品区统一用 swimsuit。",
+          "evidence": [
+            "美国泳装区品类名 swimsuits",
+            "bathing suit 是美式同义说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈswɪm ˌsut",
+          "fastIpa": "ˈswɪmˌsut",
+          "notes": "重音在 swim，suit 带次重音；swim 的 i 是短音 /ɪ/，suit 读 /sut/。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 ˈswɪmˌsut。男式泳裤美国人多说 swim trunks。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "sweater",
+      "chinese": "毛衣",
+      "ipa": "ˈswɛtɚ",
+      "image": "vocab/types-of-clothes/10.webp",
+      "analysis": {
+        "sense": "A knitted garment worn on the upper body to keep warm, usually pulled on over the head.",
+        "definition": "A warm knitted top with long sleeves, worn over a shirt in cold weather; the button-front type is usually called a cardigan instead.",
+        "examples": [
+          "It's cold — put on a sweater.",
+          "She knitted a sweater for her grandson."
+        ],
+        "forms": [
+          "sweaters"
+        ],
+        "wordFamily": [
+          {
+            "word": "sweat",
+            "pos": "noun",
+            "chinese": "汗"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "sweatshirt"
+        ],
+        "history": "源自 sweat（出汗）：19 世纪运动员在比赛前穿厚毛衣捂汗减重，sweater 因此得名，后来泛指一切针织毛衣。",
+        "mnemonic": "sweater 来自 sweat：原是捂汗的厚毛衣，如今就是保暖毛衣。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'sweater' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；开衫式毛衣叫 cardigan，套头式才多说 sweater。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国日常以 sweater 为主；英国日常更常说 jumper。",
+          "evidence": [
+            "美国秋冬服装品类 sweaters",
+            "sweater weather 是美式固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈswɛ tɚ",
+          "fastIpa": "ˈswɛtɚ",
+          "notes": "重音在第一音节；ea 读短音 /ɛ/，词尾弱读儿化 /tɚ/。"
+        },
+        "usageNotes": "海报标音把第二音节写成 ter，应按美式重标 ˈswɛtɚ。⚠️ 英国人日常把毛衣叫 jumper，在美国 jumper 多指连衣裙式工装裙，别混。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "underwear",
+      "chinese": "内衣",
+      "ipa": "ˈʌndɚˌwɛr",
+      "image": "vocab/types-of-clothes/11.webp",
+      "analysis": {
+        "sense": "Clothing worn next to the skin under other clothes, such as underpants, bras, and undershirts.",
+        "definition": "Garments worn beneath outer clothing, directly against the skin, including underpants, bras, and undershirts; an uncountable collective noun.",
+        "examples": [
+          "Pack enough underwear for the trip.",
+          "He bought a three-pack of underwear."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "underpants",
+            "pos": "noun",
+            "chinese": "内裤"
+          },
+          {
+            "word": "undershirt",
+            "pos": "noun",
+            "chinese": "汗衫；内衣上衣"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "under（在下面）+ wear（穿着）的复合词，19 世纪定型：穿在所有衣服最里面一层，就是内衣。",
+        "mnemonic": "under（底下）+ wear（穿）：穿在最底下的，就是内衣。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'underwear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；underwear 是不可数总称，泛指时说 some underwear；具体一件内裤说 a pair of underpants，不要把 a pair of 套到所有内衣上。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装店 underwear 区涵盖内裤、文胸与汗衫。",
+          "evidence": [
+            "美国超市 underwear 货架品类",
+            "a pair of underpants 指一条内裤"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈʌn dɚ ˌwɛr",
+          "fastIpa": "ˈʌndɚˌwɛr",
+          "notes": "重音在 under，wear 带次重音；under 中间弱读儿化 /dɚ/，wear 读 /wɛr/。"
+        },
+        "usageNotes": "海报标音把 wear 写成 wer，应按美式重标 ˈʌndɚˌwɛr。underwear 是总称不可数，别说 an underwear。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "coat",
+      "chinese": "外套",
+      "ipa": "koʊt",
+      "image": "vocab/types-of-clothes/12.webp",
+      "analysis": {
+        "sense": "A heavy outer garment with sleeves, worn over other clothes to keep warm.",
+        "definition": "An outer garment with sleeves reaching to the hips or below, worn over indoor clothing for warmth or protection from weather.",
+        "examples": [
+          "Put on your coat before you go out.",
+          "She left her coat on the chair."
+        ],
+        "forms": [
+          "coats",
+          "coated",
+          "coating"
+        ],
+        "wordFamily": [
+          {
+            "word": "overcoat",
+            "pos": "noun",
+            "chinese": "大衣"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "goat"
+        ],
+        "history": "源自古法语 cote（外衣），中世纪起就是套在外面的长衣；后来 coat 还引申为『一层覆盖物』，如 a coat of paint（一层油漆）。",
+        "mnemonic": "coat 是『罩在外面的一层』：外套是一层，油漆也是一 coat。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'coat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；winter coat、raincoat、lab coat 按用途细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人冬天出门第一句常是 Grab your coat。",
+          "evidence": [
+            "美国日常说法 winter coat",
+            "raincoat 是固定复合词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "koʊt",
+          "fastIpa": "koʊt",
+          "notes": "只有一个音节；oa 读双元音 /oʊ/，别读成海报标的长音。"
+        },
+        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 koʊt。coat 还指一层覆盖物：a coat of paint 是一层油漆。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "leggings",
+      "chinese": "紧身裤",
+      "ipa": "ˈlɛɡɪŋz",
+      "image": "vocab/types-of-clothes/13.webp",
+      "analysis": {
+        "sense": "Very tight, stretchy pants worn for exercise or as casual clothing.",
+        "definition": "Form-fitting stretch pants that hug the legs from waist to ankle, worn for workouts, yoga, or everyday casual outfits.",
+        "examples": [
+          "She wears leggings to yoga class.",
+          "These leggings are squat-proof."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "leg",
+            "pos": "noun",
+            "chinese": "腿"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "legends"
+        ],
+        "history": "源自 leg（腿）加 -ings：18 世纪 leggings 指绑腿式的护腿，后来演变为今天贴身弹力的紧身裤，名字始终围着『腿』打转。",
+        "mnemonic": "leggings 就是『裹腿的』：贴身弹力、从腰到脚踝，就是紧身裤。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'leggings' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；leggings 是复数形，一条说 a pair of leggings。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国健身与休闲服装里 leggings 是核心品类。",
+          "evidence": [
+            "美国健身服品类 leggings",
+            "a pair of leggings 是固定量词搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛ ɡɪŋz",
+          "fastIpa": "ˈlɛɡɪŋz",
+          "notes": "重音在第一音节；e 读短音 /ɛ/，-ings 读 /ɪŋz/，g 不单独爆破。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 ˈlɛɡɪŋz。leggings 永远带 s，说 a pair of leggings。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "shorts",
+      "chinese": "短裤",
+      "ipa": "ʃɔrts",
+      "image": "vocab/types-of-clothes/14.webp",
+      "analysis": {
+        "sense": "Pants that end above the knee, worn in warm weather or for sports.",
+        "definition": "Short pants reaching to the thigh or just above the knee, worn in hot weather, for exercise, or as casual summer clothing.",
+        "examples": [
+          "He wore shorts and a T-shirt to the beach.",
+          "These gym shorts have pockets."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "short",
+            "pos": "adjective",
+            "chinese": "短的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "shirts"
+        ],
+        "history": "short（短）加复数 s：把长裤截短就是 shorts，与 pants 一样以复数形出现，量词用 a pair of。",
+        "mnemonic": "short（短）+ s：截短的裤子，就是短裤。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'shorts' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；gym shorts、cargo shorts、denim shorts 按用途和款式细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国夏季服装 shorts 是基本品类。",
+          "evidence": [
+            "美国夏季说法 shorts and a T-shirt",
+            "gym shorts 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʃɔrts",
+          "fastIpa": "ʃɔrts",
+          "notes": "只有一个音节；or 读 /ɔr/ 带儿化色彩，词尾 -ts 收干净。"
+        },
+        "usageNotes": "海报标音把元音写成长音，应按美式重标 ʃɔrts。shorts 是复数形，一条说 a pair of shorts；与 shirts（衬衫）别听混。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "hoodie",
+      "chinese": "连帽衫",
+      "ipa": "ˈhʊdi",
+      "image": "vocab/types-of-clothes/15.webp",
+      "analysis": {
+        "sense": "A sweatshirt with a hood attached, often with a front pocket.",
+        "definition": "A casual hooded sweatshirt, usually with long sleeves, a drawstring hood, and a kangaroo pocket; a staple of American casual dress.",
+        "examples": [
+          "He pulled his hoodie over his head.",
+          "College students live in hoodies."
+        ],
+        "forms": [
+          "hoodies"
+        ],
+        "wordFamily": [
+          {
+            "word": "hood",
+            "pos": "noun",
+            "chinese": "兜帽；连衣帽"
+          },
+          {
+            "word": "hooded",
+            "pos": "adjective",
+            "chinese": "带兜帽的"
+          }
+        ],
+        "synonyms": [
+          "hooded sweatshirt"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "hood（兜帽）加口语后缀 -ie：20 世纪后期随街头与校园文化流行开来，字面就是『带帽子的那件』。",
+        "mnemonic": "hood（帽子）+ ie：卫衣上缝个帽子，就是连帽衫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'hoodie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，偏休闲；拉链款叫 zip-up hoodie。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国校园与街头文化里 hoodie 是标志性单品。",
+          "evidence": [
+            "美国校园日常单品 hoodie",
+            "zip-up hoodie 是固定品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhʊ di",
+          "fastIpa": "ˈhʊdi",
+          "notes": "重音在第一音节；oo 读短音 /ʊ/，别读成 /huːdi/。"
+        },
+        "usageNotes": "海报标音 [hudi] 把元音写成长音，应按美式重标 ˈhʊdi。hoodie 也有拼写变体 hoody，美国主流拼 hoodie。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "vest",
+      "chinese": "背心；马甲",
+      "ipa": "vɛst",
+      "image": "vocab/types-of-clothes/16.webp",
+      "analysis": {
+        "sense": "A sleeveless garment worn over a shirt, such as a suit vest or a puffer vest.",
+        "definition": "In American use, a sleeveless upper-body garment worn as an outer layer: a formal vest with a suit, or a casual puffer or fleece vest over other clothes.",
+        "examples": [
+          "He wore a vest with his three-piece suit.",
+          "She layered a puffer vest over her sweater."
+        ],
+        "forms": [
+          "vests"
+        ],
+        "wordFamily": [
+          {
+            "word": "vestment",
+            "pos": "noun",
+            "chinese": "礼服；法衣"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "best",
+          "west"
+        ],
+        "history": "源自拉丁语 vestis（衣服），经法语进入英语；本义泛指衣物，后来在美式英语里专指无袖的上衣或马甲。",
+        "mnemonic": "vest 的老家是『衣服』：如今专指没袖子的那件——背心或马甲。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'vest' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；西装马甲、羽绒背心（puffer vest）、救生衣（life vest）都用 vest。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英都用，但所指不同：美国 vest 多指马甲或无袖外搭，英国 vest 多指贴身背心，西装马甲在英国叫 waistcoat。",
+          "evidence": [
+            "美国三件套西装说法 three-piece suit with a vest",
+            "puffer vest 是美国秋冬固定品类"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "vɛst",
+          "fastIpa": "vɛst",
+          "notes": "只有一个音节；e 读短音 /ɛ/，词尾 -st 收干净。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『背心』之外，这里还标『马甲』：美国 vest 还指西装马甲和羽绒背心；贴身背心美国人更常说 tank top。英国 vest 指贴身背心，马甲叫 waistcoat。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "suit",
+      "chinese": "西装",
+      "ipa": "sut",
+      "image": "vocab/types-of-clothes/17.webp",
+      "analysis": {
+        "sense": "A set of matching jacket and pants, worn for formal or business occasions.",
+        "definition": "A matching set of clothes, typically a jacket with pants or a skirt made from the same fabric, worn for business or formal events.",
+        "examples": [
+          "He wore a navy suit to the wedding.",
+          "She bought a suit for job interviews."
+        ],
+        "forms": [
+          "suits",
+          "suited",
+          "suiting"
+        ],
+        "wordFamily": [
+          {
+            "word": "suitcase",
+            "pos": "noun",
+            "chinese": "行李箱"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "suite",
+          "soot"
+        ],
+        "history": "源自拉丁语 sequi（跟随）：一整套衣服的各件『跟随』彼此、成套出现，就是 suit；扑克的花色也叫 suit，同理成套。",
+        "mnemonic": "suit 的老家是『成套跟随』：上衣裤子同布成套，就是西装。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'suit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；business suit、three-piece suit 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国职场与婚礼着装 suit 是核心词。",
+          "evidence": [
+            "美国面试着装说法 wear a suit",
+            "three-piece suit 指三件套西装"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sut",
+          "fastIpa": "sut",
+          "notes": "只有一个音节；ui 读长音 /u/，别读成 /swɪt/。"
+        },
+        "usageNotes": "海报标音 [su:t] 方向对，标准美式去掉长音符号写 sut。⚠️ suite（套房）读 /swit/，与 suit 只差拼写和读音，别混。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "jeans",
+      "chinese": "牛仔裤",
+      "ipa": "dʒinz",
+      "image": "vocab/types-of-clothes/18.webp",
+      "analysis": {
+        "sense": "Pants made of denim, usually blue, worn as casual clothing.",
+        "definition": "Casual pants made from sturdy denim cotton, traditionally blue with riveted pockets; a staple of everyday American dress.",
+        "examples": [
+          "She wore jeans and sneakers.",
+          "These jeans fit perfectly."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "genes"
+        ],
+        "history": "jeans 源自意大利热那亚（Genoa）的法语名 Gênes：当地出产的结实棉布被做成裤子，布和裤子一起以产地命名。",
+        "mnemonic": "jeans 以产地热那亚命名：结实蓝布做的裤子，就是牛仔裤。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'jeans' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；jeans 是复数形，一条说 a pair of jeans。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国是牛仔裤的发源地，日常穿着率极高。",
+          "evidence": [
+            "美国日常搭配 jeans and a T-shirt",
+            "a pair of jeans 是固定量词搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dʒinz",
+          "fastIpa": "dʒinz",
+          "notes": "只有一个音节；ea 读长音 /i/，词尾 z 发音清晰。"
+        },
+        "usageNotes": "海报标音把元音写成长音，标准美式为 dʒinz。⚠️ genes（基因）与 jeans 同音，靠语境区分。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "blouse",
+      "chinese": "女式衬衫",
+      "ipa": "blaʊs",
+      "image": "vocab/types-of-clothes/19.webp",
+      "analysis": {
+        "sense": "A loose shirt-like top worn by women, often dressier than a T-shirt.",
+        "definition": "A woman's upper-body garment resembling a shirt, often made of softer, drapier fabric and worn tucked into a skirt or pants for work or dressy occasions.",
+        "examples": [
+          "She wore a silk blouse with black pants.",
+          "This blouse goes with everything."
+        ],
+        "forms": [
+          "blouses"
+        ],
+        "wordFamily": [
+          {
+            "word": "blousy",
+            "pos": "adjective",
+            "chinese": "宽松垂坠的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "house"
+        ],
+        "history": "源自法语 blouse，原指法国工人穿的宽松罩衫；19 世纪进入英语后专指女式上衣，宽松垂坠是它的标志。",
+        "mnemonic": "blouse 原是工人的宽松罩衫，如今是垂坠感的女式衬衫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of clothes showing the English word 'blouse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，偏女装与职场；silk blouse、button-up blouse 是常见搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国女装店 blouse 指女式衬衫，与 shirt 区分。",
+          "evidence": [
+            "美国女装品类 blouses",
+            "silk blouse 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blaʊs",
+          "fastIpa": "blaʊs",
+          "notes": "只有一个音节；ou 读双元音 /aʊ/，词尾 s 是清音，别读成 /blaʊz/。"
+        },
+        "usageNotes": "海报标音 [blaʊs] 与美式一致。blouse 专指女式上衣；男式衬衫说 shirt。"
+      }
+    }
+  ]
+}

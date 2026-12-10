@@ -1,0 +1,1044 @@
+{
+  "id": "phone-status",
+  "accent": "indigo",
+  "theme": "手机状态",
+  "themeEn": "Phone Status",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ae3f29900000000150042c3?type=video&xsec_token=AB_h8owDEavvxhEHYUXb6BpAHFpL9zNJor9s63LltGelk=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|手机状态的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处字符失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "unresponsive",
+      "chinese": "无响应",
+      "ipa": "ˌʌnrɪˈspɑnsɪv",
+      "image": "vocab/phone-status/01.webp",
+      "analysis": {
+        "sense": "Not reacting when you tap, click, or press buttons.",
+        "definition": "Describes a phone, app, or touchscreen that does not react to taps or button presses, even though it may still be powered on.",
+        "examples": [
+          "The screen went unresponsive, so I had to restart my phone.",
+          "This app keeps freezing and becoming unresponsive."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "responsive",
+            "pos": "adjective",
+            "chinese": "有响应的；反应灵敏的"
+          },
+          {
+            "word": "respond",
+            "pos": "verb",
+            "chinese": "回应；作出反应"
+          },
+          {
+            "word": "response",
+            "pos": "noun",
+            "chinese": "回应；反应"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "responsive"
+        ],
+        "confusables": [],
+        "history": "un-（不）+ responsive（有响应的），responsive 源自拉丁语 respondere（回应）。字面就是『不回应』，从形容人不理睬扩展到设备没反应。",
+        "mnemonic": "un（不）+ responsive（有回应）= 点它也不理你，无响应。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'unresponsive' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "手机、电脑故障时最常用的状态词，系统弹窗也常写 app is unresponsive。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机和电脑的故障提示里 unresponsive 是固定说法。",
+          "evidence": [
+            "美国系统弹窗常见 app is unresponsive",
+            "客服排查故障常问 Is the screen unresponsive?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌʌn rɪ ˈspɑn sɪv",
+          "fastIpa": "ˌʌnrɪˈspɑnsɪv",
+          "notes": "四音节，重音在第三音节 spɑn；开头 un- 读 /ʌn/，不要读成『安』。"
+        },
+        "usageNotes": "海报标音把 r 写丢、元音也偏了，这里按美式标音 ˌʌnrɪˈspɑnsɪv。⚠️ 和 frozen 分清：unresponsive 是『点了没反应』，frozen 是画面整个卡死不动。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "charging",
+      "chinese": "充电中",
+      "ipa": "ˈtʃɑrdʒɪŋ",
+      "image": "vocab/phone-status/02.webp",
+      "analysis": {
+        "sense": "Connected to power and filling up the battery right now.",
+        "definition": "Describes a device that is plugged in and currently receiving power so its battery level is going up.",
+        "examples": [
+          "My phone is charging in the kitchen.",
+          "It says charging, but the percentage isn't going up."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "charge",
+            "pos": "verb",
+            "chinese": "充电；收费"
+          },
+          {
+            "word": "charger",
+            "pos": "noun",
+            "chinese": "充电器"
+          },
+          {
+            "word": "recharge",
+            "pos": "verb",
+            "chinese": "重新充电"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "charge 源自古法语 chargier（装载、负担），给电池『装』电就是充电，19 世纪电学兴起后这个义项固定下来。",
+        "mnemonic": "charge 是往电池里『装电』，-ing 表示正在装：充电中。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'charging' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "状态栏和锁屏上的固定词，如 Charging 82%。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机锁屏显示 Charging 加百分比。",
+          "evidence": [
+            "美国手机锁屏显示 Charging 82%",
+            "日常问 Is your phone charging?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɑr dʒɪŋ",
+          "fastIpa": "ˈtʃɑrdʒɪŋ",
+          "notes": "两音节，重音在第一音节；ch 读 /tʃ/，中间带儿化 /ɑr/。"
+        },
+        "usageNotes": "海报标音把 /dʒ/ 写成了 ds，这里按美式标音 ˈtʃɑrdʒɪŋ。⚠️ 问『充上电了吗』说 Is it charging?，别说 Is it in charge?——in charge 是『负责、掌管』。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "fully charged",
+      "chinese": "已充满",
+      "ipa": "ˌfʊli ˈtʃɑrdʒd",
+      "image": "vocab/phone-status/03.webp",
+      "analysis": {
+        "sense": "Charged all the way to 100 percent.",
+        "definition": "Describes a battery that has finished charging completely and is at full capacity, ready to be unplugged.",
+        "examples": [
+          "Your phone is fully charged, so you can unplug it.",
+          "The earbuds were fully charged before the flight."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "full",
+            "pos": "adjective",
+            "chinese": "满的"
+          },
+          {
+            "word": "fully",
+            "pos": "adverb",
+            "chinese": "完全地"
+          },
+          {
+            "word": "charge",
+            "pos": "verb",
+            "chinese": "充电"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "fully（完全地）+ charged（已充电的），是 charge 的过去分词作形容词，字面『完全充好了』。",
+        "mnemonic": "fully（完全）+ charged（充好了）= 已充满，100%。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'fully charged' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "充电完成提示和日常口语都用，如 Fully charged 就拔线。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国设备提示和说明书里 fully charged 是标准说法。",
+          "evidence": [
+            "美国设备提示 Fully charged",
+            "日常说 It's fully charged, unplug it"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌfʊ li ˈtʃɑrdʒd",
+          "fastIpa": "ˌfʊli ˈtʃɑrdʒd",
+          "notes": "主重音落在 charged 上，fully 带次重音；charged 结尾读 /dʒd/，不要加元音读成『查吉德』。"
+        },
+        "usageNotes": "海报标音把 fully 的 /ʊ/ 写成了 o，这里按美式标音 ˌfʊli ˈtʃɑrdʒd。电量没满说 partially charged 或直接报百分比，如 It's at 80 percent。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "storage full",
+      "chinese": "存储空间已满",
+      "ipa": "ˌstɔrɪdʒ ˈfʊl",
+      "image": "vocab/phone-status/04.webp",
+      "analysis": {
+        "sense": "Having no free space left to save photos, apps, or files.",
+        "definition": "A warning that a phone or computer has used up all its storage space, so nothing new can be saved until files are deleted.",
+        "examples": [
+          "I can't take photos because my storage is full.",
+          "Storage full — delete some videos to free up space."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "storage",
+            "pos": "noun",
+            "chinese": "存储空间；储藏"
+          },
+          {
+            "word": "store",
+            "pos": "verb",
+            "chinese": "存储；存放"
+          },
+          {
+            "word": "full",
+            "pos": "adjective",
+            "chinese": "满的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "storage 源自 store（存放），源头是古法语 estorer（储备）；storage full 就是『存放的地方满了』，手机时代成了固定警告语。",
+        "mnemonic": "storage（仓库）+ full（满了）= 存储空间已满，塞不下新照片了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'storage full' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "系统警告语，日常口语说 My storage is full。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机的系统警告就写 Storage full 或 Storage almost full。",
+          "evidence": [
+            "美国手机警告 Storage almost full",
+            "日常说 My storage is full"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌstɔ rɪdʒ ˈfʊl",
+          "fastIpa": "ˌstɔrɪdʒ ˈfʊl",
+          "notes": "主重音落在 full 上，storage 带次重音，元音 /ɔr/ 带儿化；full 元音是短促的 /ʊ/。"
+        },
+        "usageNotes": "海报标音把 storage 的 /rɪ/ 写成了 n，这里按美式标音 ˌstɔrɪdʒ ˈfʊl。⚠️ storage 是存东西的空间，和 memory（运行内存）不是一回事，买手机时 256GB 说的是 storage。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "low battery",
+      "chinese": "电量低",
+      "ipa": "loʊ ˈbætɚi",
+      "image": "vocab/phone-status/05.webp",
+      "analysis": {
+        "sense": "Almost out of power and needing to be charged soon.",
+        "definition": "A warning that a device's battery level is low, usually under 20 percent, and it will shut down soon if not plugged in.",
+        "examples": [
+          "Low battery — I need to find an outlet.",
+          "My phone died because I ignored the low battery warning."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "battery",
+            "pos": "noun",
+            "chinese": "电池"
+          },
+          {
+            "word": "low",
+            "pos": "adjective",
+            "chinese": "低的"
+          },
+          {
+            "word": "lower",
+            "pos": "verb",
+            "chinese": "降低"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "low 源自古诺尔斯语 lágr（低），battery 原指一组火炮、后来指一组电池；low battery 字面就是『电池低了』。",
+        "mnemonic": "low（低）+ battery（电池）= 电量低，赶紧找插座。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'low battery' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "系统弹窗固定词，如 Low Battery 10% remaining。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机弹窗写 Low Battery。英式口语还常说 flat battery（电量耗尽），美国日常说 dead battery 或 my phone died。",
+          "evidence": [
+            "美国手机弹窗 Low Battery 10% remaining",
+            "美国人说 My battery is about to die"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "loʊ ˈbæ tɚ i",
+          "fastIpa": "loʊ ˈbætɚi",
+          "notes": "重音落在 battery 的第一音节 bæ；battery 三音节，中间元音弱读，不要读成『拜特瑞』。"
+        },
+        "usageNotes": "海报标音字符失真严重，这里按美式标音 loʊ ˈbætɚi。⚠️ 电量彻底没了美国说 dead battery / My phone died；flat battery 的 flat 义偏英式，听懂即可，自己开口用 dead。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "frozen",
+      "chinese": "卡住（死机）",
+      "ipa": "ˈfroʊzən",
+      "image": "vocab/phone-status/06.webp",
+      "analysis": {
+        "sense": "Stuck on one screen and not moving or responding at all.",
+        "definition": "Describes a phone or computer whose screen has stopped moving completely, so nothing works until it is restarted.",
+        "examples": [
+          "My phone is frozen on the home screen.",
+          "The app froze, so I had to force-quit it."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "freeze",
+            "pos": "verb",
+            "chinese": "冻结；卡住"
+          },
+          {
+            "word": "freezing",
+            "pos": "adjective",
+            "chinese": "极冷的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "freeze 源自古英语 frēosan（结冰）；画面像结了冰一样一动不动，于是 frozen 从『冻住的』引申为『死机的』。",
+        "mnemonic": "像冰一样冻住不动，就是 frozen 死机了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'frozen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，My screen is frozen 一说就懂。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说手机卡死就用 frozen 或 froze。",
+          "evidence": [
+            "美国人说 My phone froze",
+            "客服排查常问 Is it frozen or just slow?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfroʊ zən",
+          "fastIpa": "ˈfroʊzən",
+          "notes": "两音节，重音在第一音节；fro- 是双元音 /oʊ/，词尾 -zen 弱读 /zən/。"
+        },
+        "usageNotes": "海报标音把 /ʊ/ 写成了 σ 形字符，这里按美式标音 ˈfroʊzən。⚠️ 海报中文『已冻结』是字面直译，手机语境里 frozen 是卡死、死机，不是账户被冻结那种『冻结』。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "power off",
+      "chinese": "关机",
+      "ipa": "ˌpaʊɚ ˈɔf",
+      "image": "vocab/phone-status/07.webp",
+      "analysis": {
+        "sense": "Turned completely off, with no power running.",
+        "definition": "Describes a device that is shut down entirely, or the action of shutting it down so it uses no power.",
+        "examples": [
+          "Please power off your phones before takeoff.",
+          "My phone powered off at five percent."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "power",
+            "pos": "noun",
+            "chinese": "电源；电力"
+          },
+          {
+            "word": "powerful",
+            "pos": "adjective",
+            "chinese": "强大的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "power on"
+        ],
+        "confusables": [],
+        "history": "power 源自古法语 poeir（能够、力量）；power off 字面『把电断掉』，是电子设备时代的固定搭配。",
+        "mnemonic": "power（电）+ off（关掉）= 关机，彻底断电。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'power off' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "航班广播和设备菜单里的固定说法，日常也说 turn off。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国航班广播说 Please power off your devices。",
+          "evidence": [
+            "美国航班广播 power off your devices",
+            "设备菜单 Power Off 选项"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌpaʊ ɚ ˈɔf",
+          "fastIpa": "ˌpaʊɚ ˈɔf",
+          "notes": "主重音落在 off 上，power 带次重音、词尾是儿化 /ɚ/；off 元音 /ɔ/ 不要读成长 o。"
+        },
+        "usageNotes": "海报标音把 /ʊ/ 写成了 σ 形字符，这里按美式标音 ˌpaʊɚ ˈɔf。日常口语 turn off 更随意，power off 更正式、更像广播和菜单用语。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "uploading",
+      "chinese": "正在上传",
+      "ipa": "ˌʌpˈloʊdɪŋ",
+      "image": "vocab/phone-status/08.webp",
+      "analysis": {
+        "sense": "Sending a file from your device up to the internet or cloud.",
+        "definition": "Describes files, photos, or videos being sent from a phone or computer to a server, app, or cloud storage.",
+        "examples": [
+          "The video is still uploading to YouTube.",
+          "Uploading photos to the cloud can take a while."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "upload",
+            "pos": "verb",
+            "chinese": "上传"
+          },
+          {
+            "word": "load",
+            "pos": "verb",
+            "chinese": "装载；加载"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "downloading"
+        ],
+        "confusables": [],
+        "history": "up（向上）+ load（装载），20 世纪计算机用语：把文件往服务器上『装』就是上传，与 downloading 相对。",
+        "mnemonic": "up 是往上送：文件从手机往云端送，就是 uploading。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'uploading' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "云盘、社交 App 的进度提示固定词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 App 的上传进度就显示 Uploading。",
+          "evidence": [
+            "美国 App 进度提示 Uploading",
+            "日常说 It's still uploading"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌʌp ˈloʊ dɪŋ",
+          "fastIpa": "ˌʌpˈloʊdɪŋ",
+          "notes": "三音节，重音在第二音节 loʊ；up- 带次重音，读 /ʌp/。"
+        },
+        "usageNotes": "海报标音把双元音和词尾 ŋ 都写变形了，这里按美式标音 ˌʌpˈloʊdɪŋ。⚠️ 上传是 upload、下载是 download，方向别反：往外发是 up，往回拿是 down。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "power on",
+      "chinese": "开机",
+      "ipa": "ˌpaʊɚ ˈɑn",
+      "image": "vocab/phone-status/09.webp",
+      "analysis": {
+        "sense": "Turned on and running, with power flowing.",
+        "definition": "Describes a device that is switched on and working, or the action of switching it on to start it up.",
+        "examples": [
+          "Press and hold the button to power on the phone.",
+          "The screen lit up as soon as it powered on."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "power",
+            "pos": "noun",
+            "chinese": "电源；电力"
+          },
+          {
+            "word": "powerful",
+            "pos": "adjective",
+            "chinese": "强大的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "power off"
+        ],
+        "confusables": [],
+        "history": "power（电）+ on（接通），与 power off 成对，都是电子设备时代的固定搭配。",
+        "mnemonic": "power（电）+ on（接通）= 开机，通电启动。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'power on' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "说明书和设备菜单用语，日常口语也说 turn on。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国说明书里 power on 是标准说法。",
+          "evidence": [
+            "美国说明书 Press to power on",
+            "日常说 Turn your phone on"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌpaʊ ɚ ˈɑn",
+          "fastIpa": "ˌpaʊɚ ˈɑn",
+          "notes": "主重音落在 on 上，power 带次重音、词尾儿化 /ɚ/；on 美式读 /ɑn/。"
+        },
+        "usageNotes": "海报标音把 /ʊ/ 写成了 σ 形字符、on 标成长音，这里按美式标音 ˌpaʊɚ ˈɑn。⚠️ 开机完成、进入系统还可说 boot up，如 It takes a minute to boot up。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "downloading",
+      "chinese": "正在下载",
+      "ipa": "ˈdaʊnˌloʊdɪŋ",
+      "image": "vocab/phone-status/10.webp",
+      "analysis": {
+        "sense": "Receiving a file from the internet onto your device.",
+        "definition": "Describes apps, files, or videos being copied from a server or the internet down onto a phone or computer.",
+        "examples": [
+          "The update is downloading now.",
+          "Downloading the movie took ten minutes on hotel Wi-Fi."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "download",
+            "pos": "verb",
+            "chinese": "下载"
+          },
+          {
+            "word": "load",
+            "pos": "verb",
+            "chinese": "装载；加载"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "uploading"
+        ],
+        "confusables": [],
+        "history": "down（向下）+ load（装载），与 uploading 成对：把文件从服务器往自己设备上『卸』就是下载。",
+        "mnemonic": "down 是往下拿：文件从云端落到手机里，就是 downloading。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'downloading' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "应用商店和浏览器里的进度提示固定词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国应用商店下载进度显示 Downloading。",
+          "evidence": [
+            "美国应用商店提示 Downloading",
+            "日常说 It's downloading the update"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdaʊn ˌloʊ dɪŋ",
+          "fastIpa": "ˈdaʊnˌloʊdɪŋ",
+          "notes": "三音节，主重音在第一音节 daʊn，loʊ 带次重音；down 的元音是 /aʊ/。"
+        },
+        "usageNotes": "海报标音字符失真明显，这里按美式标音 ˈdaʊnˌloʊdɪŋ。⚠️ 下载完成说 download complete 或 it's downloaded，别和 uploading 弄反方向。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "restarting",
+      "chinese": "正在重启",
+      "ipa": "ˌriˈstɑrtɪŋ",
+      "image": "vocab/phone-status/11.webp",
+      "analysis": {
+        "sense": "Shutting down and starting up again right now.",
+        "definition": "Describes a device that is in the process of turning itself off and back on, usually to fix a problem or finish an update.",
+        "examples": [
+          "The phone is restarting after the update.",
+          "Restarting usually fixes a frozen screen."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "restart",
+            "pos": "verb",
+            "chinese": "重新启动"
+          },
+          {
+            "word": "start",
+            "pos": "verb",
+            "chinese": "开始；启动"
+          }
+        ],
+        "synonyms": [
+          "rebooting"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "re-（再次）+ start（启动），计算机时代的词：关掉再启动一遍就是重启。",
+        "mnemonic": "re（再）+ starting（启动）= 正在重启，关了再开。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'restarting' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "更新后和故障排查时的固定提示词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国系统提示 Restarting 是标准说法，口语也说 reboot。",
+          "evidence": [
+            "美国系统提示 Restarting",
+            "口语说 Try rebooting it"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌri ˈstɑr tɪŋ",
+          "fastIpa": "ˌriˈstɑrtɪŋ",
+          "notes": "三音节，重音在第二音节 stɑr，带儿化；re- 带次重音读 /ri/。"
+        },
+        "usageNotes": "海报标音把 re- 写成了 nɪt，这里按美式标音 ˌriˈstɑrtɪŋ。⚠️ restart 是关机再开机一气呵成，和单纯 power off 再 power on 效果相近但操作是一步。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "syncing",
+      "chinese": "正在同步",
+      "ipa": "ˈsɪŋkɪŋ",
+      "image": "vocab/phone-status/12.webp",
+      "analysis": {
+        "sense": "Making the data on two devices or accounts match.",
+        "definition": "Describes photos, contacts, or files being copied between a phone and the cloud or another device so both sides have the same data.",
+        "examples": [
+          "My photos are syncing to iCloud.",
+          "Syncing your contacts keeps them backed up."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sync",
+            "pos": "verb",
+            "chinese": "同步"
+          },
+          {
+            "word": "synchronize",
+            "pos": "verb",
+            "chinese": "使同步"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sync 是 synchronize 的缩略，源自希腊语 syn（一起）+ chronos（时间），字面『让时间一致』，引申为数据一致。",
+        "mnemonic": "sync 就是 synchronize 的短版：两边数据对齐，正在同步。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'syncing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "云服务状态提示固定词，如 Syncing with iCloud。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国云服务提示 Syncing 是标准说法。",
+          "evidence": [
+            "美国云服务提示 Syncing with iCloud",
+            "日常说 It's syncing right now"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɪŋ kɪŋ",
+          "fastIpa": "ˈsɪŋkɪŋ",
+          "notes": "两音节，重音在第一音节；y 读 /ɪ/，中间是 /ŋk/ 连读，不要读成『辛克』加元音。"
+        },
+        "usageNotes": "海报标音把 /ɪŋ/ 写成了 m，这里按美式标音 ˈsɪŋkɪŋ。⚠️ sync 拼写里是 y 不是 i，动词过去式 synced 也是 y。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "updating",
+      "chinese": "正在更新",
+      "ipa": "ˌʌpˈdeɪtɪŋ",
+      "image": "vocab/phone-status/13.webp",
+      "analysis": {
+        "sense": "Installing a newer version of software right now.",
+        "definition": "Describes a phone or app in the process of downloading and installing a newer version of its software.",
+        "examples": [
+          "Don't turn it off while it's updating.",
+          "Updating iOS can take half an hour."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "update",
+            "pos": "verb",
+            "chinese": "更新"
+          },
+          {
+            "word": "update",
+            "pos": "noun",
+            "chinese": "更新（版本）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "up（向上、到最新）+ date（日期），原义『使跟上日期』，软件时代指升级到最新版本。",
+        "mnemonic": "up + date = 跟上最新日期，正在更新。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'updating' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "系统升级界面的固定提示词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国系统升级提示 Updating 是标准说法。",
+          "evidence": [
+            "美国系统提示 Updating software",
+            "日常说 My phone is updating"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌʌp ˈdeɪ tɪŋ",
+          "fastIpa": "ˌʌpˈdeɪtɪŋ",
+          "notes": "三音节，重音在第二音节 deɪ；up- 带次重音读 /ʌp/，t 在美式口语里常读成轻快的闪音。"
+        },
+        "usageNotes": "海报标音方向对，这里按美式规范重音符号，标为 ˌʌpˈdeɪtɪŋ。⚠️ 更新中途别关机，美国提示常写 Do not turn off while updating。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "do not disturb",
+      "chinese": "勿扰模式",
+      "ipa": "du nɑt dɪˈstɝb",
+      "image": "vocab/phone-status/14.webp",
+      "analysis": {
+        "sense": "A setting that silences calls and notifications so you are not bothered.",
+        "definition": "A phone setting, often shortened to DND, that blocks or silences calls, texts, and alerts during sleep, meetings, or focus time.",
+        "examples": [
+          "I put my phone on do not disturb during dinner.",
+          "Do not disturb turns on automatically at 10 p.m."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "disturb",
+            "pos": "verb",
+            "chinese": "打扰"
+          },
+          {
+            "word": "disturbance",
+            "pos": "noun",
+            "chinese": "干扰；骚动"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "do not（不要）+ disturb（打扰），disturb 源自拉丁语 disturbare（搅乱）；酒店门牌 Do Not Disturb 后来成了手机模式名。",
+        "mnemonic": "门牌上那句『请勿打扰』搬进手机，就是勿扰模式。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'do not disturb' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "手机设置里的正式名称，口语常缩写 DND。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机设置里就叫 Do Not Disturb，缩写 DND。",
+          "evidence": [
+            "美国手机设置 Do Not Disturb",
+            "口语说 Put it on DND"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "du nɑt dɪ ˈstɝb",
+          "fastIpa": "du nɑt dɪˈstɝb",
+          "notes": "重音落在 disturb 的第二音节 stɝb，是重读儿化元音 /ɝ/；do not 连读时 not 的 t 常弱化。"
+        },
+        "usageNotes": "海报标音把 disturb 的元音标偏了，这里按美式标音 du nɑt dɪˈstɝb。⚠️ 和 silent mode 分清：勿扰模式按规则拦截通知，静音只是不出声。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "connected",
+      "chinese": "已连接",
+      "ipa": "kəˈnɛktɪd",
+      "image": "vocab/phone-status/15.webp",
+      "analysis": {
+        "sense": "Linked to Wi-Fi, Bluetooth, or another device successfully.",
+        "definition": "Describes a device that has successfully linked to a network or accessory, such as Wi-Fi, Bluetooth earbuds, or a car.",
+        "examples": [
+          "Connected to Wi-Fi.",
+          "Are your earbuds connected?"
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "connect",
+            "pos": "verb",
+            "chinese": "连接"
+          },
+          {
+            "word": "connection",
+            "pos": "noun",
+            "chinese": "连接；信号"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "disconnected"
+        ],
+        "confusables": [],
+        "history": "connect 源自拉丁语 connectere（绑在一起），connected 是其过去分词：已经绑上了，就是已连接。",
+        "mnemonic": "connect（连上）+ -ed（已完成）= 已连接。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'connected' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "Wi-Fi 和蓝牙状态提示固定词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国设备提示 Connected 是标准说法。",
+          "evidence": [
+            "美国设备提示 Connected to Wi-Fi",
+            "日常问 Is it connected?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kə ˈnɛk tɪd",
+          "fastIpa": "kəˈnɛktɪd",
+          "notes": "三音节，重音在第二音节 nɛk；开头 co- 弱读 /kə/，词尾 -ted 读 /tɪd/。"
+        },
+        "usageNotes": "海报标音把弱读元音写成了 e，这里按美式标音 kəˈnɛktɪd。⚠️ 连不上说 can't connect 或 connection failed，别说 no connect。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "vibrate",
+      "chinese": "震动",
+      "ipa": "ˈvaɪˌbreɪt",
+      "image": "vocab/phone-status/16.webp",
+      "analysis": {
+        "sense": "To shake quickly; on a phone, to buzz silently instead of ringing.",
+        "definition": "On a phone, the setting or action where the device buzzes silently to signal a call or text instead of playing a ringtone.",
+        "examples": [
+          "My phone vibrated in my pocket.",
+          "Set it to vibrate during the movie."
+        ],
+        "forms": [
+          "vibrates",
+          "vibrated",
+          "vibrating"
+        ],
+        "wordFamily": [
+          {
+            "word": "vibration",
+            "pos": "noun",
+            "chinese": "震动；振动"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 vibrare（摇动、颤动）；手机靠小马达快速摇动提醒来电，于是 vibrate 成了震动模式的代名词。",
+        "mnemonic": "手机在口袋里嗡嗡抖，就是 vibrate。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'vibrate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "手机提醒设置里的固定词，vibrate mode 即震动模式。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手机设置里 Vibrate 是标准选项名。",
+          "evidence": [
+            "美国手机设置 Vibrate on silent",
+            "日常说 It vibrated in my pocket"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvaɪ ˌbreɪt",
+          "fastIpa": "ˈvaɪˌbreɪt",
+          "notes": "两音节，重音在第一音节 vaɪ，第二音节带次重音；v 咬下唇，别读成 w。"
+        },
+        "usageNotes": "海报标音方向对，这里按美式补次重音，标为 ˈvaɪˌbreɪt。⚠️ 海报中文『振动』物理上没错，但手机设置里习惯说『震动模式』；口语里手机震一下也常说 buzz，如 My phone buzzed。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "silent mode",
+      "chinese": "静音模式",
+      "ipa": "ˈsaɪlənt ˌmoʊd",
+      "image": "vocab/phone-status/17.webp",
+      "analysis": {
+        "sense": "A setting where the phone makes no ringing or alert sounds.",
+        "definition": "A phone setting that turns off ringtone and notification sounds, so calls and texts arrive quietly, sometimes with vibration only.",
+        "examples": [
+          "I keep my phone on silent mode at work.",
+          "Silent mode is on, so I missed your call."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "silent",
+            "pos": "adjective",
+            "chinese": "安静的；无声的"
+          },
+          {
+            "word": "silence",
+            "pos": "noun",
+            "chinese": "安静；沉默"
+          },
+          {
+            "word": "mode",
+            "pos": "noun",
+            "chinese": "模式"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "silent 源自拉丁语 silere（安静），mode 源自拉丁语 modus（方式）；silent mode 字面『安静的方式』。",
+        "mnemonic": "silent（安静）+ mode（模式）= 静音模式，不出声。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'silent mode' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "手机设置和日常口语都用，如 on silent。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人日常说 on silent 或 silent mode。",
+          "evidence": [
+            "美国人说 My phone was on silent",
+            "设置项 Silent Mode"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsaɪ lənt ˌmoʊd",
+          "fastIpa": "ˈsaɪlənt ˌmoʊd",
+          "notes": "silent 重音在第一音节 saɪ，第二音节弱读 /lənt/；mode 带次重音，元音双元音 /oʊ/。"
+        },
+        "usageNotes": "海报标音把 mode 的双元音写成了 oo，这里按美式标音 ˈsaɪlənt ˌmoʊd。⚠️ 只说 on silent 也行：My phone is on silent；和 do not disturb 的区别见勿扰模式那条。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "airplane mode",
+      "chinese": "飞行模式",
+      "ipa": "ˈɛrˌpleɪn ˌmoʊd",
+      "image": "vocab/phone-status/18.webp",
+      "analysis": {
+        "sense": "A setting that turns off all wireless signals on a phone by default.",
+        "definition": "A phone setting that by default disables cellular, Wi-Fi, and Bluetooth radios, required during flights and also used to save battery or avoid interruptions.",
+        "examples": [
+          "Switch to airplane mode before takeoff.",
+          "I use airplane mode to charge my phone faster."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "airplane",
+            "pos": "noun",
+            "chinese": "飞机"
+          },
+          {
+            "word": "mode",
+            "pos": "noun",
+            "chinese": "模式"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "airplane 是美式拼法（air + plane），飞行模式随智能手机普及；断开所有无线信号，像在飞机上一样与世隔绝。",
+        "mnemonic": "上了飞机要断信号：airplane mode 一开，全部无线关闭。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'airplane mode' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "航班广播和手机设置里的固定名称。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "airplane 是美式说法，英式多说 flight mode、飞机也说 aeroplane；美国航班广播和手机设置都用 airplane mode。",
+          "evidence": [
+            "美国航班广播 Switch to airplane mode",
+            "美国手机设置 Airplane Mode"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɛr ˌpleɪn ˌmoʊd",
+          "fastIpa": "ˈɛrˌpleɪn ˌmoʊd",
+          "notes": "airplane 重音在第一音节 ɛr，第二音节带次重音；mode 带次重音读 /moʊd/。"
+        },
+        "usageNotes": "海报标音把 n 和双元音都写变形了，这里按美式标音 ˈɛrˌpleɪn ˌmoʊd。⚠️ 英式 flight mode 听懂即可，在美国开口用 airplane mode。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "no signal",
+      "chinese": "无信号",
+      "ipa": "noʊ ˈsɪɡnəl",
+      "image": "vocab/phone-status/19.webp",
+      "analysis": {
+        "sense": "Having no cellular reception, so calls and data do not work.",
+        "definition": "A status showing the phone cannot reach a cell tower, so calls, texts, and mobile data are unavailable.",
+        "examples": [
+          "There's no signal in the basement.",
+          "We lost signal driving through the mountains."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "signal",
+            "pos": "noun",
+            "chinese": "信号"
+          },
+          {
+            "word": "signal",
+            "pos": "verb",
+            "chinese": "发信号；示意"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "signal 源自拉丁语 signum（记号）；no signal 字面『没有信号』，是手机状态栏的固定提示。",
+        "mnemonic": "no（没有）+ signal（信号）= 无信号，电话打不出去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about phone status showing the English word 'no signal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "状态栏提示和日常口语都用，如 I have no signal here。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 I have no service 也很常见，no signal 同样通用。",
+          "evidence": [
+            "美国人说 I have no signal here",
+            "状态栏提示 No Signal"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "noʊ ˈsɪɡ nəl",
+          "fastIpa": "noʊ ˈsɪɡnəl",
+          "notes": "重音落在 signal 的第一音节 sɪɡ；g 要发出来，词尾 -nal 弱读 /nəl/。"
+        },
+        "usageNotes": "海报标音方向对，这里按美式规范弱读，标为 noʊ ˈsɪɡnəl。⚠️ 美国口语说『没信号』更常说 no service，如 There's no service out here；no signal 也没错。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1041 @@
+{
+  "id": "business-communication",
+  "accent": "indigo",
+  "theme": "商务沟通",
+  "themeEn": "Business Communication",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af6661d0000000026024d4f?type=video&xsec_token=ABUlGnHYo4DVNkv7PqvoZqF5O_cevMBUlGiYwXyBUl4ZM=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|商务沟通的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "terms",
+      "chinese": "条款",
+      "ipa": "tɝmz",
+      "image": "vocab/business-communication/01.webp",
+      "analysis": {
+        "sense": "The conditions stated in an agreement or contract.",
+        "definition": "The specific conditions and rules that both sides agree to in a contract, deal, or payment arrangement.",
+        "examples": [
+          "Please read the terms before you sign.",
+          "We agreed on payment terms of thirty days."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "term",
+            "pos": "noun",
+            "chinese": "术语；期限"
+          },
+          {
+            "word": "terms and conditions",
+            "pos": "noun",
+            "chinese": "条款与条件"
+          }
+        ],
+        "synonyms": [
+          "conditions"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "term 源自拉丁语 terminus『界限、终点』：划定的界限就是期限与条件；terms 复数专指合同里一条条划定的条款。",
+        "mnemonic": "terms 是合同里划好的界线：一条一条，就是条款。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Terms' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "合同与法律语境常用词；terms and conditions 是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "terms and conditions 是美国网站与合同的标准标题",
+            "payment terms 是美国发票与采购的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tɝmz",
+          "fastIpa": "tɝmz",
+          "notes": "单音节；元音 /ɝ/ 卷舌，词尾 /mz/ 连读清晰。"
+        },
+        "usageNotes": "海报标音 [/ts:rmz/] 把元音写没了，本卡按美式重标 tɝmz。⚠️ 条款义用复数 terms；单数 term 多指『术语』或『期限』。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "negotiation",
+      "chinese": "谈判",
+      "ipa": "nɪˌɡoʊʃiˈeɪʃən",
+      "image": "vocab/business-communication/02.webp",
+      "analysis": {
+        "sense": "Discussion between two sides aimed at reaching an agreement.",
+        "definition": "A formal discussion between two or more parties who are trying to reach an agreement on price, terms, salary, or other conditions.",
+        "examples": [
+          "Salary negotiation is normal after a job offer.",
+          "The negotiations lasted three weeks."
+        ],
+        "forms": [
+          "negotiations"
+        ],
+        "wordFamily": [
+          {
+            "word": "negotiate",
+            "pos": "verb",
+            "chinese": "谈判；协商"
+          },
+          {
+            "word": "negotiator",
+            "pos": "noun",
+            "chinese": "谈判者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 negotiari（做生意、处理事务），由 neg-（不）+ otium（闲暇）构成，本义是『不得闲地忙事务』，后来专指谈判协商。",
+        "mnemonic": "neg（不）+ oti（闲）：没空闲、坐下来谈条件，就是 negotiation 谈判。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Negotiation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商务和外交用语；salary negotiation、under negotiation 是美国职场高频说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "salary negotiation 是美国求职语境的固定说法",
+            "contract negotiation 是美国劳资新闻的高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "nɪ ˌɡoʊ ʃi ˈeɪ ʃən",
+          "fastIpa": "nɪˌɡoʊʃiˈeɪʃən",
+          "notes": "五个音节，主重音在第四音节 /eɪ/；第二音节次重音，词尾弱读 /ʃən/。"
+        },
+        "usageNotes": "海报标音 [/nı,gooʃi'eɪʃn/] 字形多处失真（ı、oo、词尾弱音节），本卡按美式重标 nɪˌɡoʊʃiˈeɪʃən。negotiations 复数常指一轮轮正式谈判。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "proposal",
+      "chinese": "提案",
+      "ipa": "prəˈpoʊzəl",
+      "image": "vocab/business-communication/03.webp",
+      "analysis": {
+        "sense": "A formal plan or suggestion put forward for others to consider.",
+        "definition": "A formal suggestion or plan presented to a group for discussion and approval, often in writing, such as a business or research proposal.",
+        "examples": [
+          "We submitted a proposal for the new project.",
+          "The board approved her proposal."
+        ],
+        "forms": [
+          "proposals"
+        ],
+        "wordFamily": [
+          {
+            "word": "propose",
+            "pos": "verb",
+            "chinese": "提议；求婚"
+          },
+          {
+            "word": "proposition",
+            "pos": "noun",
+            "chinese": "提议；主张"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 propose，来自拉丁语 proponere（摆到前面），pro- 向前 + ponere 放；把方案『摆到台面上』，就是提案。",
+        "mnemonic": "pro（向前）+ pose（放）：把方案摆到前面，就是 proposal 提案。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Proposal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场正式程度中等；submit a proposal、proposal deadline 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "business proposal 是美国商务写作的固定说法",
+            "marriage proposal（求婚）是美国日常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "prə ˈpoʊ zəl",
+          "fastIpa": "prəˈpoʊzəl",
+          "notes": "三个音节，重音在第二音节 /poʊ/；首音节弱读 /prə/，词尾 /zəl/ 弱读。"
+        },
+        "usageNotes": "海报标音 [/pre'poʊzl/] 把弱读元音写成 e，本卡按美式重标 prəˈpoʊzəl。⚠️ proposal 还指『求婚』，商务语境才是提案。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "contract",
+      "chinese": "合同",
+      "ipa": "ˈkɑnˌtrækt",
+      "image": "vocab/business-communication/04.webp",
+      "analysis": {
+        "sense": "A formal written agreement that is legally binding.",
+        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
+        "examples": [
+          "Read the contract carefully before you sign it.",
+          "Her contract runs through next June."
+        ],
+        "forms": [
+          "contracts"
+        ],
+        "wordFamily": [
+          {
+            "word": "contractor",
+            "pos": "noun",
+            "chinese": "承包商；合同工"
+          },
+          {
+            "word": "contractual",
+            "pos": "adjective",
+            "chinese": "合同的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "contrast"
+        ],
+        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
+        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "sign a contract 是美国日常固定搭配",
+            "contract law 是美国法学院的标准课程名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑn ˌtrækt",
+          "fastIpa": "ˈkɑnˌtrækt",
+          "notes": "两个音节，主重音在第一音节，第二音节次重音；元音 /ɑ/ 开口大。"
+        },
+        "usageNotes": "海报标音 [/'ka:ntreækt/] 元音字形失真，本卡按美式重标 ˈkɑnˌtrækt。contract 比 agreement 更正式、具法律约束力；动词 contract（收缩）重音在后。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "budget",
+      "chinese": "预算",
+      "ipa": "ˈbʌdʒɪt",
+      "image": "vocab/business-communication/05.webp",
+      "analysis": {
+        "sense": "A plan for how much money will be spent, or the amount available to spend.",
+        "definition": "A financial plan that sets how much money can be spent on something over a period, or the total amount of money available for a purpose.",
+        "examples": [
+          "We need to stay within budget this quarter.",
+          "The project budget is fifty thousand dollars."
+        ],
+        "forms": [
+          "budgets"
+        ],
+        "wordFamily": [
+          {
+            "word": "budgetary",
+            "pos": "adjective",
+            "chinese": "预算的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 bougette（小皮包），据传英国财政大臣向议会提交财政计划时把文件装在皮包里打开，budget 于是成了『预算』。",
+        "mnemonic": "财政大臣打开小皮包公布花钱计划，就是 budget 预算。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Budget' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和家庭财务通用词；within budget、over budget、budget cut 都是高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "on a budget 是美国日常固定说法",
+            "federal budget 是美国新闻的高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌ dʒɪt",
+          "fastIpa": "ˈbʌdʒɪt",
+          "notes": "两个音节，重音在第一音节；中间 /dʒ/，词尾弱读 /dʒɪt/。"
+        },
+        "usageNotes": "海报标音 [/'bʌdʒɪt/] 基本正确，本卡按美式规范为 ˈbʌdʒɪt。under budget 是『低于预算』，over budget 是『超支』，成对记。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "invoice",
+      "chinese": "账单；发票",
+      "ipa": "ˈɪnvɔɪs",
+      "image": "vocab/business-communication/06.webp",
+      "analysis": {
+        "sense": "A bill sent to a customer listing goods or services and the amount owed.",
+        "definition": "A document a seller sends to a buyer requesting payment, listing what was delivered, quantities, prices, and the total due.",
+        "examples": [
+          "Please send the invoice to our accounting team.",
+          "The invoice is due within thirty days."
+        ],
+        "forms": [
+          "invoices",
+          "invoiced",
+          "invoicing"
+        ],
+        "wordFamily": [
+          {
+            "word": "invoice",
+            "pos": "verb",
+            "chinese": "开账单；开票"
+          }
+        ],
+        "synonyms": [
+          "bill"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自法语 envois『寄出的东西』，来自 envoyer『寄送』：随货寄出的清单，后来专指请款的发票。",
+        "mnemonic": "invoice 本义是『寄出的清单』：寄给客户请款的，就是账单。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Invoice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商务财务核心词；日常小额消费美国人说 receipt（收据），不说 invoice。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "invoice number 是美国财务系统的固定字段",
+            "net 30 invoice terms 是美国 B2B 付款的常见说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪn vɔɪs",
+          "fastIpa": "ˈɪnvɔɪs",
+          "notes": "两个音节，重音在第一音节；双元音 /ɔɪ/ 滑开，词尾 /s/ 清晰。"
+        },
+        "usageNotes": "海报标音 [/'ınvɔrs/] 把 /ɔɪ/ 写成 ɔr，本卡按美式重标 ˈɪnvɔɪs。⚠️ invoice 是请款单，receipt 是付款后的收据，别混。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "agenda",
+      "chinese": "议程",
+      "ipa": "əˈdʒɛndə",
+      "image": "vocab/business-communication/07.webp",
+      "analysis": {
+        "sense": "A list of topics to be discussed at a meeting.",
+        "definition": "A plan or list of items to be dealt with at a meeting, in order; also a person's underlying goals or motives.",
+        "examples": [
+          "The first item on the agenda is the budget.",
+          "Please send the agenda before the meeting."
+        ],
+        "forms": [
+          "agendas"
+        ],
+        "wordFamily": [
+          {
+            "word": "agenda item",
+            "pos": "noun",
+            "chinese": "议程项目"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "agent"
+        ],
+        "history": "源自拉丁语 agenda『要做的事』，是 agere『做』的将来被动分词（gerundive，意为『应做的』）形式：会议上应做的事列成单子，就是议程。",
+        "mnemonic": "agenda 本义是『要做的事清单』：开会照着清单走，就是议程。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Agenda' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "会议常用词；hidden agenda 指不可告人的目的。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "meeting agenda 是美国职场邮件的固定说法",
+            "hidden agenda 是美国日常评论的高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈdʒɛn də",
+          "fastIpa": "əˈdʒɛndə",
+          "notes": "三个音节，重音在第二音节 /dʒɛn/；首尾音节都弱读 /ə/。"
+        },
+        "usageNotes": "海报标音 [/e'dʒenda/] 把弱读元音写成 e、a，本卡按美式重标 əˈdʒɛndə。agenda 与 agent 拼写接近，意思完全不同。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "agreement",
+      "chinese": "协议",
+      "ipa": "əˈɡrimənt",
+      "image": "vocab/business-communication/08.webp",
+      "analysis": {
+        "sense": "An arrangement or understanding between two or more parties.",
+        "definition": "A formal or informal understanding between parties about what each will do, sometimes written and signed, such as a rental or confidentiality agreement.",
+        "examples": [
+          "Both sides signed the agreement.",
+          "We reached an agreement on the salary."
+        ],
+        "forms": [
+          "agreements"
+        ],
+        "wordFamily": [
+          {
+            "word": "agree",
+            "pos": "verb",
+            "chinese": "同意"
+          },
+          {
+            "word": "agreeable",
+            "pos": "adjective",
+            "chinese": "令人愉快的；可接受的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 agree（同意，来自拉丁语 ad- 向 + gratus 令人愉快的，经法语进入英语）+ -ment 名词后缀；双方都『乐意接受』的安排，就是协议。",
+        "mnemonic": "agree（同意）+ -ment：双方同意下来的安排，就是 agreement 协议。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Agreement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和法律通用词；sign an agreement、reach an agreement、NDA 保密协议是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "reach an agreement 是美国新闻的固定搭配",
+            "user agreement 是美国软件产品的标准文件"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈɡri mənt",
+          "fastIpa": "əˈɡrimənt",
+          "notes": "三个音节，重音在第二音节 /ɡri/；首尾弱读，词尾 /mənt/ 轻读。"
+        },
+        "usageNotes": "海报标音 [/ə'gri:ment/] 词尾弱音节未弱读、长音符号多余，本卡按美式重标 əˈɡrimənt。agreement 范围比 contract 大：口头约定也算 agreement。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "collaboration",
+      "chinese": "合作",
+      "ipa": "kəˌlæbəˈreɪʃən",
+      "image": "vocab/business-communication/09.webp",
+      "analysis": {
+        "sense": "Working together with others to create or achieve something.",
+        "definition": "The act of working jointly with other people or organizations on a project, product, or piece of work.",
+        "examples": [
+          "The app was built in collaboration with local schools.",
+          "Good collaboration needs clear roles."
+        ],
+        "forms": [
+          "collaborations"
+        ],
+        "wordFamily": [
+          {
+            "word": "collaborate",
+            "pos": "verb",
+            "chinese": "合作；协作"
+          },
+          {
+            "word": "collaborator",
+            "pos": "noun",
+            "chinese": "合作者"
+          }
+        ],
+        "synonyms": [
+          "cooperation",
+          "teamwork"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 collaborare『一起劳动』，com-（共同）加 laborare（劳动）：一起干活，就是合作。",
+        "mnemonic": "co-（共同）+ labor（劳动）= 一起干活，合作。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Collaboration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场与学术常用词；品牌联名也叫 collaboration。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "in collaboration with 是美国正式文件的固定搭配",
+            "brand collaboration 是美国营销行业的标准说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kə ˌlæb ə ˈreɪ ʃən",
+          "fastIpa": "kəˌlæbəˈreɪʃən",
+          "notes": "五个音节，主重音在第四音节 /reɪ/；第二音节次重音，首尾弱读。"
+        },
+        "usageNotes": "海报标音 [/ke,læbe'reɪʃn/] 把弱读元音写成 e，本卡按美式重标 kəˌlæbəˈreɪʃən。collaboration 强调共同创作产出，cooperation 强调配合。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "strategy",
+      "chinese": "战略",
+      "ipa": "ˈstrætədʒi",
+      "image": "vocab/business-communication/10.webp",
+      "analysis": {
+        "sense": "A long-term plan designed to achieve a major goal.",
+        "definition": "A carefully designed plan of action for achieving a long-term aim, in business, marketing, or competition.",
+        "examples": [
+          "Our strategy is to focus on small businesses first.",
+          "They changed their pricing strategy this year."
+        ],
+        "forms": [
+          "strategies"
+        ],
+        "wordFamily": [
+          {
+            "word": "strategic",
+            "pos": "adjective",
+            "chinese": "战略的；策略性的"
+          },
+          {
+            "word": "strategist",
+            "pos": "noun",
+            "chinese": "战略家；策略师"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自希腊语 strategia『将军的指挥术』，来自 strategos『将军』：最初是带兵打仗的谋略，后来泛指一切长远规划。",
+        "mnemonic": "strategy 本义是将军的指挥术：商场如战场，战略就是长远打法。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Strategy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "商务与日常都高频；marketing strategy、pricing strategy 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "marketing strategy 是美国商学院与职场的常用词",
+            "exit strategy 是美国创业语境的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈstræt ə dʒi",
+          "fastIpa": "ˈstrætədʒi",
+          "notes": "三个音节，重音在第一音节；中间弱读 /tə/，词尾 /dʒi/。"
+        },
+        "usageNotes": "海报标音 [/'strætədʒi/] 基本正确，本卡按美式规范为 ˈstrætədʒi。strategy 是长远方向，tactics 是具体打法，两者常对照出现。plan 泛指计划，strategy 强调长远方向。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "client",
+      "chinese": "客户",
+      "ipa": "ˈklaɪənt",
+      "image": "vocab/business-communication/11.webp",
+      "analysis": {
+        "sense": "A person or company that pays for professional services.",
+        "definition": "A person or organization that buys professional services, such as legal, consulting, or design work, from a person or firm.",
+        "examples": [
+          "Our biggest client renewed the contract.",
+          "She meets clients at their offices."
+        ],
+        "forms": [
+          "clients"
+        ],
+        "wordFamily": [
+          {
+            "word": "clientele",
+            "pos": "noun",
+            "chinese": "客户群"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 cliens（受庇护者、依附者），古罗马平民依附贵族寻求庇护，后来发展为『接受专业服务的人』。",
+        "mnemonic": "古代受贵族庇护的人，今天就是接受专业服务的 client 客户。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Client' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "专业服务行业用语；client meeting、client base 是固定搭配，零售业更常用 customer。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "client meeting 是美国职场的固定说法",
+            "law firm 的客户在美国通常叫 client，很少叫 customer"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈklaɪ ənt",
+          "fastIpa": "ˈklaɪənt",
+          "notes": "两个音节，重音在第一音节；双元音 /aɪ/ 滑开，词尾弱读 /ənt/。"
+        },
+        "usageNotes": "海报标音 [/'klarənt/] 把 /aɪə/ 写成 ar，本卡按美式重标 ˈklaɪənt。client 多指专业服务的长期客户，customer 多指零售买家。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "supplier",
+      "chinese": "供应商",
+      "ipa": "səˈplaɪɚ",
+      "image": "vocab/business-communication/12.webp",
+      "analysis": {
+        "sense": "A company or person that provides goods or services to another business.",
+        "definition": "A business that sells and delivers products, parts, or services that another company needs, often under a long-term contract.",
+        "examples": [
+          "We switched to a cheaper supplier for packaging.",
+          "The factory depends on three main suppliers."
+        ],
+        "forms": [
+          "suppliers"
+        ],
+        "wordFamily": [
+          {
+            "word": "supply",
+            "pos": "verb",
+            "chinese": "供应；提供"
+          },
+          {
+            "word": "supply",
+            "pos": "noun",
+            "chinese": "供应量；存货"
+          },
+          {
+            "word": "supply chain",
+            "pos": "noun",
+            "chinese": "供应链"
+          }
+        ],
+        "synonyms": [
+          "vendor"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 supply（供应）加 -er（做事的人）构成；supply 源自拉丁语 supplere『补满、补足』——把对方缺的东西填满的人，就是 supplier。",
+        "mnemonic": "supply（供应）+ -er = 供应的人或公司，供应商。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Supplier' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "采购、供应链语境的常用词；日常口语也通用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "supply chain（供应链）是美国商务新闻的高频词",
+            "美国公司采购部门固定说法 approved supplier（合格供应商）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sə ˈplaɪ ɚ",
+          "fastIpa": "səˈplaɪɚ",
+          "notes": "三个音节，重音在第二音节 /plaɪ/；首音节弱读 /sə/，词尾儿化 /ɚ/。"
+        },
+        "usageNotes": "海报标音 [/se'plaıer/] 把弱读元音写成 e、双元音字形失真，本卡按美式重标 səˈplaɪɚ。supplier 偏长期供货关系；vendor 更泛指卖方，provider 多指服务提供方。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "partnership",
+      "chinese": "合伙关系",
+      "ipa": "ˈpɑrtnɚˌʃɪp",
+      "image": "vocab/business-communication/13.webp",
+      "analysis": {
+        "sense": "A business relationship in which two or more people or companies own and run a business together.",
+        "definition": "A legal business structure or working relationship in which partners share ownership, profits, and responsibility.",
+        "examples": [
+          "They formed a partnership to open the bakery.",
+          "The two firms announced a strategic partnership."
+        ],
+        "forms": [
+          "partnerships"
+        ],
+        "wordFamily": [
+          {
+            "word": "partner",
+            "pos": "noun",
+            "chinese": "合伙人；伙伴"
+          },
+          {
+            "word": "partner",
+            "pos": "verb",
+            "chinese": "与……合作"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 partner（合伙人）加 -ship（状态）构成；partner 源自古法语 parçonier『分份的人』——一起分担一份事业，就是合伙关系。",
+        "mnemonic": "partner 是『分份的人』：一起分担事业与利润，就是合伙关系。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Partnership' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商业与法律语境常用词；strategic partnership 是公司合作的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "strategic partnership 是美国公司新闻稿的固定说法",
+            "limited partnership（有限合伙）是美国常见的企业形式"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɑrt nɚ ˌʃɪp",
+          "fastIpa": "ˈpɑrtnɚˌʃɪp",
+          "notes": "三个音节，主重音在第一音节，第三音节次重音；中间 /nɚ/ 儿化。"
+        },
+        "usageNotes": "海报标音 [/'pa:rtnerʃıp/] 把元音写成长 a，本卡按美式重标 ˈpɑrtnɚˌʃɪp。同词在《两性关系》主题里指伴侣关系；本卡是商务义『合伙关系』，靠语境区分。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "feedback",
+      "chinese": "反馈",
+      "ipa": "ˈfidˌbæk",
+      "image": "vocab/business-communication/14.webp",
+      "analysis": {
+        "sense": "Comments or information about how well something is working or how someone performed.",
+        "definition": "Responses or evaluations given to a person or company about a product, service, or performance, used for improvement.",
+        "examples": [
+          "We ask customers for feedback after every order.",
+          "Her manager gave her helpful feedback."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "feed back",
+            "pos": "verb",
+            "chinese": "反馈；回馈"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 feed（喂、输送）加 back（回来）构成，20 世纪初电子学里指信号回输，后来泛指意见回流：把感受送回来，就是反馈。",
+        "mnemonic": "feed + back = 把信息送回来：意见回流，就是反馈。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Feedback' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场与产品语境常用词；不可数名词，不说 feedbacks。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "customer feedback 是美国产品团队的固定说法",
+            "performance feedback 是美国职场考核的标准词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfid ˌbæk",
+          "fastIpa": "ˈfidˌbæk",
+          "notes": "两个音节，主重音在第一音节，第二音节次重音；元音 /i/ 与 /æ/ 对比清晰。"
+        },
+        "usageNotes": "海报标音 [/'fi:dbæk/] 方向对，本卡按美式去掉长音符号写 ˈfidˌbæk。⚠️ feedback 不可数：说 some feedback，不说 a feedback。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "approval",
+      "chinese": "批准",
+      "ipa": "əˈpruvəl",
+      "image": "vocab/business-communication/15.webp",
+      "analysis": {
+        "sense": "Official permission or agreement for something to happen.",
+        "definition": "Formal consent or authorization from a person or organization with the power to allow a plan, request, or expense.",
+        "examples": [
+          "The project needs approval from the finance team.",
+          "We got approval to hire two more people."
+        ],
+        "forms": [
+          "approvals"
+        ],
+        "wordFamily": [
+          {
+            "word": "approve",
+            "pos": "verb",
+            "chinese": "批准；赞成"
+          },
+          {
+            "word": "approved",
+            "pos": "adjective",
+            "chinese": "已批准的"
+          }
+        ],
+        "synonyms": [
+          "authorization",
+          "consent"
+        ],
+        "antonyms": [
+          "rejection",
+          "disapproval"
+        ],
+        "confusables": [],
+        "history": "由 approve（批准）加 -al 构成；approve 源自拉丁语 approbare『证明为好』——认定是好的、放行，就是批准。",
+        "mnemonic": "approve 是『认定为好并放行』：放行的结果，就是批准。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Approval' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场流程常用词；pending approval 指待批准。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "pending approval 是美国职场系统的固定状态名",
+            "FDA approval 是美国新闻的高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈpruv əl",
+          "fastIpa": "əˈpruvəl",
+          "notes": "三个音节，重音在第二音节 /pruv/；首尾弱读，词尾 /vəl/ 轻读。"
+        },
+        "usageNotes": "海报标音 [/ə'pru:vl/] 词尾弱音节未展开、长音符号多余，本卡按美式重标 əˈpruvəl。approval 既指正式批准，也指赞同认可，靠语境区分。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "quotation",
+      "chinese": "报价",
+      "ipa": "kwoʊˈteɪʃən",
+      "image": "vocab/business-communication/16.webp",
+      "analysis": {
+        "sense": "A formal statement of how much a job or product will cost.",
+        "definition": "A written estimate from a seller stating the price for goods or work, which a buyer can accept or negotiate.",
+        "examples": [
+          "We received three quotations for the renovation.",
+          "The quotation is valid for thirty days."
+        ],
+        "forms": [
+          "quotations"
+        ],
+        "wordFamily": [
+          {
+            "word": "quote",
+            "pos": "noun",
+            "chinese": "报价；引语"
+          },
+          {
+            "word": "quote",
+            "pos": "verb",
+            "chinese": "报价；引用"
+          }
+        ],
+        "synonyms": [
+          "quote"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 quote（引用、报价）加 -ation 构成；quote 源自拉丁语 quotare『编号、标注』——把价格标出来报给对方，就是报价。",
+        "mnemonic": "quote 是把价格标出来：标出来的价格单，就是报价。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Quotation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商务书面词；美国日常口语更常直接说 quote。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "request for quotation（RFQ）是美国采购流程的固定说法",
+            "美国口语里要报价常说 Can I get a quote?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kwoʊ ˈteɪ ʃən",
+          "fastIpa": "kwoʊˈteɪʃən",
+          "notes": "三个音节，重音在第二音节 /teɪ/；首音节 /kwoʊ/ 双元音滑开，词尾弱读。"
+        },
+        "usageNotes": "海报标音 [/kwoʊ'teıʃn/] 字形失真，本卡按美式重标 kwoʊˈteɪʃən。⚠️ quotation 还指『引语』；美国口语说报价更常用 quote。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "discount",
+      "chinese": "折扣",
+      "ipa": "ˈdɪskaʊnt",
+      "image": "vocab/business-communication/17.webp",
+      "analysis": {
+        "sense": "A reduction in the price of something, often shown as a percentage or an amount taken off.",
+        "definition": "A reduction in the usual price of something; the amount taken off the original price.",
+        "examples": [
+          "Students get a ten percent discount at this store.",
+          "The store gave me a discount on my first purchase."
+        ],
+        "forms": [
+          "discounts",
+          "discounted",
+          "discounting"
+        ],
+        "wordFamily": [
+          {
+            "word": "discount code",
+            "pos": "noun",
+            "chinese": "折扣码"
+          }
+        ],
+        "synonyms": [
+          "price cut"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "discount 一般认为来自中世纪拉丁语 discomputare『从账目中扣除』（dis-『除去』加 computare『计算』），经古法语 desconter / 意大利语 scontare 进入英语：本义就是『从总价里算掉一块』，后来逐渐成为零售业表示减价的标准词。",
+        "mnemonic": "dis-（拿掉）加 count（计算）：从要算的钱里拿掉一块，就是 discount。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Discount' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "购物和商务场合全通用，是『打折』最标准的说法，美国人问折扣就问 Is there a discount?"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；美式说法 a 20% discount / 20% off 两者都常见，off 的口语感更强。",
+          "evidence": [
+            "美国结账页固定栏目 discount code",
+            "英式英语同样用 discount，无变体"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɪs kaʊnt",
+          "fastIpa": "ˈdɪskaʊnt",
+          "notes": "重音在第一音节（名词）；aʊ 双元音要滑开；注意作动词时重音可后移，但商务语境里它几乎总是名词。"
+        },
+        "usageNotes": "海报标音 [/'dıskaʊnt/] 把 /ʊ/ 写成 o 形字形，本卡按美式重标 ˈdɪskaʊnt。搭配：get a discount、a discount on bulk orders、discount code。美式口语里 20% OFF 更常说 twenty percent off——discount 是名词说法，off 是副词说法，意思相同。和 voucher（代金券）的区别是：discount 按比例减价，voucher 是凭券抵扣。deal 泛指划算的交易，和 discount（减价的幅度）不完全等同。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "investment",
+      "chinese": "投资",
+      "ipa": "ɪnˈvɛstmənt",
+      "image": "vocab/business-communication/18.webp",
+      "analysis": {
+        "sense": "Money put into something, such as a business or stocks, expecting a future return.",
+        "definition": "The act of putting money, time, or resources into a business, property, or financial asset in order to earn a profit later.",
+        "examples": [
+          "The startup raised a large investment from venture firms.",
+          "Education is an investment in your future."
+        ],
+        "forms": [
+          "investments"
+        ],
+        "wordFamily": [
+          {
+            "word": "invest",
+            "pos": "verb",
+            "chinese": "投资；投入"
+          },
+          {
+            "word": "investor",
+            "pos": "noun",
+            "chinese": "投资者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 invest（投资）加 -ment 构成；invest 源自拉丁语 investire『给……穿上衣服』——把钱『穿』到一个项目上，期待它长大回报。",
+        "mnemonic": "invest 本义是给项目『穿上』钱：钱投进去等回报，就是投资。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Investment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与日常都高频；也可指时间精力的投入。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "return on investment（ROI）是美国商务的核心指标名",
+            "investment account 是美国券商的标准账户名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈvɛst mənt",
+          "fastIpa": "ɪnˈvɛstmənt",
+          "notes": "三个音节，重音在第二音节 /vɛst/；首音节 /ɪn/，词尾弱读 /mənt/。"
+        },
+        "usageNotes": "海报标音 [/m'vestment/] 把首音节写成 m，本卡按美式重标 ɪnˈvɛstmənt。investment 不只指钱：an investment of time 也是地道说法。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "profit",
+      "chinese": "利润",
+      "ipa": "ˈprɑfɪt",
+      "image": "vocab/business-communication/19.webp",
+      "analysis": {
+        "sense": "Money a business earns after paying all its costs.",
+        "definition": "The amount of money left over when a business subtracts its costs and expenses from the money it takes in.",
+        "examples": [
+          "The store made a profit last year.",
+          "They sold the house at a profit."
+        ],
+        "forms": [
+          "profits"
+        ],
+        "wordFamily": [
+          {
+            "word": "profitable",
+            "pos": "adjective",
+            "chinese": "盈利的；有利可图的"
+          },
+          {
+            "word": "profit margin",
+            "pos": "noun",
+            "chinese": "利润率"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "loss"
+        ],
+        "confusables": [
+          "prophet"
+        ],
+        "history": "源自拉丁语 profectus（前进、进展），经法语进入英语：生意『往前走』多出来的那部分，就是利润。",
+        "mnemonic": "profit 是生意前进（progress）多赚的那一截：进账减成本，剩下才是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about business communication showing the English word 'Profit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与日常都用；make a profit（盈利）、profit margin（利润率）是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商务语境里是标准说法。",
+          "evidence": [
+            "profit margin 是美国财报与商务分析的固定说法",
+            "nonprofit（非营利组织）是美国日常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈprɑ fɪt",
+          "fastIpa": "ˈprɑfɪt",
+          "notes": "两个音节，重音在第一音节；元音 /ɑ/ 开口大，词尾弱读 /fɪt/。"
+        },
+        "usageNotes": "海报标音 [/'pra:fıt/] 把元音写成长 a，本卡按美式重标 ˈprɑfɪt。profit 与 prophet（先知）同音，拼写和意思完全不同。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,890 @@
+{
+  "id": "household-chores",
+  "accent": "emerald",
+  "theme": "做家务",
+  "themeEn": "Household Chores",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6afa5f75000000001b01ff3e?type=video&xsec_token=ABtDhg8Uu3a9jwsEiPl0oeyFlWQkRGEpLEKukRKGZGHsI=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|做家务的英语词汇",
+  "description": "本主题海报为 AI 生成：一处词头拼写损坏（相关词条已剔除），个别释义有误、标音层多处失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "sweep the floor",
+      "chinese": "扫地",
+      "ipa": "ˈswip ðə ˌflɔr",
+      "image": "vocab/household-chores/01.webp",
+      "analysis": {
+        "sense": "To clean a floor by brushing dirt and dust into a pile with a broom.",
+        "definition": "To push dust, crumbs, and dirt across a floor with a broom, usually gathering them into a dustpan afterward.",
+        "examples": [
+          "I sweep the floor after dinner every night.",
+          "Can you sweep the floor while I wash the dishes?"
+        ],
+        "forms": [
+          "swept the floor",
+          "sweeping the floor"
+        ],
+        "wordFamily": [
+          {
+            "word": "sweep",
+            "pos": "verb",
+            "chinese": "扫；清扫"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sweep 源自古英语 swāpan（扫、掠过），floor 源自古英语 flōr（地面、地板）。sweep the floor 字面就是『扫地板』，是家里最基础的家务短语之一。",
+        "mnemonic": "sweep 像扫帚横扫的动作：先 sweep（扫）再把灰扫进 dustpan（簸箕）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'sweep the floor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；和 mop the floor（拖地）常成对出现，先扫后拖。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常家务清单里 sweep the floor 是固定说法。",
+          "evidence": [
+            "美国家务清单常写 sweep and mop the floors",
+            "扫地机器人广告里也用 sweep"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈswip ðə ˌflɔr",
+          "fastIpa": "ˈswip ðə ˌflɔr",
+          "notes": "重音在 sweep，floor 次重音；中间的 the 弱读成 ðə，不要读成 ði。floor 的元音是 /ɔr/，带 r 音。"
+        },
+        "usageNotes": "海报标音 [swi:p ðe flo:r] 用长音符号和 e 拼弱读，本卡按美式重标 ˈswip ðə ˌflɔr。⚠️ sweep 是干扫（扫帚），mop the floor 是湿拖，两步别混。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "mop the floor",
+      "chinese": "拖地",
+      "ipa": "ˈmɑp ðə ˌflɔr",
+      "image": "vocab/household-chores/02.webp",
+      "analysis": {
+        "sense": "To clean a floor with a wet mop.",
+        "definition": "To wash a hard floor by pushing a wet mop back and forth over it, usually after sweeping.",
+        "examples": [
+          "She mops the floor once a week.",
+          "Please mop the floor before the guests arrive."
+        ],
+        "forms": [
+          "mopped the floor",
+          "mopping the floor"
+        ],
+        "wordFamily": [
+          {
+            "word": "mop",
+            "pos": "noun",
+            "chinese": "拖把"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "mop 一词 15 世纪前后见于英语，来源说法不一，可能与拉丁语 mappa（布巾）有关——最早的拖把就是绑在棍子上的布条。floor 源自古英语 flōr。",
+        "mnemonic": "mop（拖把）+ floor（地板）：拿拖把在地板上推来推去就是拖地。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'mop the floor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；mop 也可单独作动词，如 mop the kitchen。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国清洁用品包装和家务清单里都是 mop the floor。",
+          "evidence": [
+            "美国超市清洁区标 mop refills（拖把替换头）",
+            "家务清单常写 sweep and mop"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɑp ðə ˌflɔr",
+          "fastIpa": "ˈmɑp ðə ˌflɔr",
+          "notes": "重音在 mop，floor 次重音；mop 的元音是张大嘴的 /ɑ/，不要读成 /oʊ/。the 弱读 ðə。"
+        },
+        "usageNotes": "海报标音 [mop ðe flo:r] 把 mop 元音写成 o，本卡按美式重标 ˈmɑp ðə ˌflɔr。⚠️ 先 sweep 再 mop：没扫就拖只会把灰抹匀。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "clean the toilet",
+      "chinese": "清洁马桶",
+      "ipa": "ˈklin ðə ˌtɔɪlət",
+      "image": "vocab/household-chores/03.webp",
+      "analysis": {
+        "sense": "To wash and disinfect a toilet bowl and seat.",
+        "definition": "To scrub the inside of a toilet bowl and wipe down the seat and rim so the toilet is sanitary.",
+        "examples": [
+          "He cleans the toilet every Saturday morning.",
+          "Use a brush to clean the toilet bowl."
+        ],
+        "forms": [
+          "cleaned the toilet",
+          "cleaning the toilet"
+        ],
+        "wordFamily": [
+          {
+            "word": "toilet",
+            "pos": "noun",
+            "chinese": "马桶；厕所"
+          },
+          {
+            "word": "cleaner",
+            "pos": "noun",
+            "chinese": "清洁剂"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "clean 源自古英语 clǣne（干净的）；toilet 经法语 toilette（小布巾、梳妆）演变而来，原指梳妆打扮，后来婉指厕所和马桶。",
+        "mnemonic": "clean（清洁）+ toilet（马桶）：把马桶刷干净，短语直译即可。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'clean the toilet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；toilet 在这里指马桶本身，不是指卫生间。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国清洁剂标签上常写 toilet bowl cleaner。",
+          "evidence": [
+            "美国超市有 toilet bowl cleaner 专区",
+            "家务分工表里 clean the bathroom 包含这一项"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈklin ðə ˌtɔɪ lət",
+          "fastIpa": "ˈklin ðə ˌtɔɪlət",
+          "notes": "重音在 clean，toilet 次重音在第一音节 tɔɪ；toilet 是两个音节，别读成一个音节。the 弱读 ðə。"
+        },
+        "usageNotes": "海报标音 [kli:n ðe 'toylet] 用 oy 拼双元音，本卡按标准 IPA 重标 ˈklin ðə ˌtɔɪlət。⚠️ clean the toilet 是刷马桶，flush the toilet 是冲水，别混。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "wash dishes",
+      "chinese": "洗碗",
+      "ipa": "ˈwɑʃ ˌdɪʃɪz",
+      "image": "vocab/household-chores/04.webp",
+      "analysis": {
+        "sense": "To clean plates, bowls, and utensils by hand or in a dishwasher.",
+        "definition": "To wash dirty plates, bowls, cups, and cutlery, either by hand in the sink or by loading a dishwasher.",
+        "examples": [
+          "I'll wash dishes if you cook tonight.",
+          "We take turns washing dishes after dinner."
+        ],
+        "forms": [
+          "washed dishes",
+          "washing dishes"
+        ],
+        "wordFamily": [
+          {
+            "word": "dish",
+            "pos": "noun",
+            "chinese": "盘子；一道菜"
+          },
+          {
+            "word": "dishwasher",
+            "pos": "noun",
+            "chinese": "洗碗机"
+          }
+        ],
+        "synonyms": [
+          "do the dishes"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "wash 源自古英语 wascan（洗）；dish 经拉丁语 discus（圆盘）进入英语。wash dishes 里的 dishes 泛指一桌子餐具，不只是盘子。",
+        "mnemonic": "wash（洗）+ dishes（餐具）：饭后水槽里那一堆，全归这个短语管。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'wash dishes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；口语里 do the dishes 同样常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人饭后分工最常说的就是 wash dishes / do the dishes。",
+          "evidence": [
+            "美国家庭常说 You cook, I'll do the dishes",
+            "洗碗机广告主打 wash more dishes at once"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɑʃ ˌdɪʃ ɪz",
+          "fastIpa": "ˈwɑʃ ˌdɪʃɪz",
+          "notes": "重音在 wash，dishes 次重音；dishes 是两个音节，词尾读 /ɪz/。wash 的元音是 /ɑ/，不是 /ɔ/。"
+        },
+        "usageNotes": "海报标音字形失真（近似 [woʃ 'dʃhz]），本卡按美式重标 ˈwɑʃ ˌdɪʃɪz。⚠️ dishes 在这里泛指餐具，洗衣服是 wash clothes / do laundry。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "hang up clothes",
+      "chinese": "挂衣服",
+      "ipa": "ˌhæŋ ˈʌp ˌkloʊðz",
+      "image": "vocab/household-chores/05.webp",
+      "analysis": {
+        "sense": "To put clothes on hangers or a line so they dry or stay unwrinkled.",
+        "definition": "To hang garments on hangers in a closet, or on a clothesline to dry, instead of leaving them in a pile.",
+        "examples": [
+          "Hang up your clothes instead of throwing them on the chair.",
+          "She hung up the wet clothes to dry."
+        ],
+        "forms": [
+          "hung up clothes",
+          "hanging up clothes"
+        ],
+        "wordFamily": [
+          {
+            "word": "hang",
+            "pos": "verb",
+            "chinese": "挂"
+          },
+          {
+            "word": "hanger",
+            "pos": "noun",
+            "chinese": "衣架"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "hang 源自古英语 hangian（悬挂）；clothes 源自古英语 clāþas（布匹，cloth 的复数），后来专指衣服。hang up 里的 up 表示『挂上去并挂好』。",
+        "mnemonic": "hang（挂）+ up（上去）：把衣服挂上衣架，别堆在椅子上。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'hang up clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；父母催孩子收拾房间的高频句就是 Hang up your clothes。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国衣架包装上常写 hang up clothes to save space 一类说法。",
+          "evidence": [
+            "美国公寓衣橱广告强调 hang-up space（挂衣空间）",
+            "日常口语 Hang up your coat"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌhæŋ ˈʌp ˌkloʊðz",
+          "fastIpa": "ˌhæŋ ˈʌp ˌkloʊðz",
+          "notes": "短语动词重音在小品词 up 上：hang UP your clothes；clothes 元音是双元音 /oʊ/，词尾浊音 /ðz/，别读成 cloth（布，/klɔθ/）。"
+        },
+        "usageNotes": "海报标音 [harn ʌp kleodz] 把 ŋ 写成 rn、把 /oʊ/ 写成 eo，本卡按美式重标 ˈhæŋ ʌp ˌkloʊðz。⚠️ hang up 还可指挂电话，靠宾语区分：hang up clothes 是挂衣服。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "do laundry",
+      "chinese": "洗衣服",
+      "ipa": "ˈdu ˌlɔndri",
+      "image": "vocab/household-chores/06.webp",
+      "analysis": {
+        "sense": "To wash, dry, and fold clothes and linens.",
+        "definition": "To do the whole job of washing clothes — sorting, running the washer and dryer, and folding — not just one load.",
+        "examples": [
+          "I do laundry on Sunday afternoons.",
+          "It's your turn to do laundry this week."
+        ],
+        "forms": [
+          "did laundry",
+          "doing laundry"
+        ],
+        "wordFamily": [
+          {
+            "word": "laundry",
+            "pos": "noun",
+            "chinese": "待洗衣物；洗衣房"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "laundry 源自拉丁语 lavāre（洗），经古法语进入英语，原指洗衣的地方或洗好的衣物。do laundry 是美式家务搭配，do 后面接一整件家务活。",
+        "mnemonic": "do（做）+ laundry（一堆待洗衣物）：洗烘叠一条龙，就是 do laundry。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'do laundry' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；laundry 还可指洗衣房（laundry room）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公寓广告必写 in-unit laundry（户内洗衣机）。",
+          "evidence": [
+            "美国租房广告常标 washer/dryer in unit",
+            "日常口语 I need to do laundry tonight"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdu ˌlɔn dri",
+          "fastIpa": "ˈdu ˌlɔndri",
+          "notes": "重音在 do，laundry 次重音在第一音节 lɔn；laundry 是两个音节，au 读 /ɔ/，不要读成 /aʊ/。"
+        },
+        "usageNotes": "海报标音 [du: 'loundri] 把 laundry 元音写成 ou，本卡按美式重标 ˈdu ˌlɔndri。⚠️ laundry 是不可数名词，不说 do a laundry；一机衣服是 a load of laundry。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "declutter the desk",
+      "chinese": "整理书桌",
+      "ipa": "ˌdiˈklʌtɚ ðə ˌdɛsk",
+      "image": "vocab/household-chores/07.webp",
+      "analysis": {
+        "sense": "To remove unnecessary items from a desk so it looks tidy.",
+        "definition": "To clear away papers, gadgets, and clutter from a desk, keeping only what you actually use.",
+        "examples": [
+          "I declutter the desk before starting a big project.",
+          "Decluttering the desk took ten minutes."
+        ],
+        "forms": [
+          "decluttered the desk",
+          "decluttering the desk"
+        ],
+        "wordFamily": [
+          {
+            "word": "clutter",
+            "pos": "noun",
+            "chinese": "杂物；凌乱"
+          },
+          {
+            "word": "desk",
+            "pos": "noun",
+            "chinese": "书桌"
+          }
+        ],
+        "synonyms": [
+          "clear the desk"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "declutter 是 20 世纪出现的词：de-（去除）+ clutter（杂物，源自中古英语 clotter，结块、堆积）。先有 clutter 指一堆杂物，declutter 就是把杂物清走。",
+        "mnemonic": "de-（去掉）+ clutter（杂物）：把书桌上的杂物去掉，就是整理书桌。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'declutter the desk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；收纳整理类内容里的高频词，对象可换成 room / closet / inbox。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国收纳整理类书籍和节目把 declutter 当核心词用。",
+          "evidence": [
+            "美国书店有整排 decluttering 主题书",
+            "日常说法 declutter your closet"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌdi ˈklʌ tɚ ðə ˌdɛsk",
+          "fastIpa": "ˌdiˈklʌtɚ ðə ˌdɛsk",
+          "notes": "主重音在 clutter 的 klʌ，de- 和 desk 是次重音；词尾 -ter 弱读成 /tɚ/ 带 r 音。the 弱读 ðə。"
+        },
+        "usageNotes": "海报标音 [di:'klʌtə ðe desk] 把词尾写成 ə 无 r 音，本卡按美式重标 ˌdiˈklʌtɚ ðə ˌdɛsk。⚠️ declutter 强调『清走没用的东西』，只是摆整齐用 tidy up。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "fold clothes",
+      "chinese": "叠衣服",
+      "ipa": "ˈfoʊld ˌkloʊðz",
+      "image": "vocab/household-chores/08.webp",
+      "analysis": {
+        "sense": "To bend clean clothes into neat flat shapes for storage.",
+        "definition": "To fold shirts, pants, and towels into neat rectangles after laundry so they fit in drawers or on shelves.",
+        "examples": [
+          "Fold clothes right after the dryer stops.",
+          "He folds clothes while watching TV."
+        ],
+        "forms": [
+          "folded clothes",
+          "folding clothes"
+        ],
+        "wordFamily": [
+          {
+            "word": "fold",
+            "pos": "verb",
+            "chinese": "折叠"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "unfold clothes"
+        ],
+        "confusables": [],
+        "history": "fold 源自古英语 fealdan（折叠、对折），和德语 falten 同源。fold clothes 就是把洗好的衣服一件件对折整齐。",
+        "mnemonic": "fold（对折）+ clothes（衣服）：洗完烘完，最后一道工序是叠。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'fold clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；fold 还可指折纸、折叠椅（folding chair）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国洗衣店服务常写 wash and fold（洗加叠）。",
+          "evidence": [
+            "美国自助洗衣店招牌 wash & fold",
+            "日常口语 fold the laundry"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfoʊld ˌkloʊðz",
+          "fastIpa": "ˈfoʊld ˌkloʊðz",
+          "notes": "重音在 fold，clothes 次重音；fold 和 clothes 的元音都是双元音 /oʊ/，别读成短 o。"
+        },
+        "usageNotes": "海报标音 [fəold kleodz] 把两处 /oʊ/ 写成 əo、eo，本卡按美式重标 ˈfoʊld ˌkloʊðz。⚠️ fold clothes 是叠，iron clothes 是熨，顺序一般先熨后叠。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "disinfect counters",
+      "chinese": "消毒厨房台面",
+      "ipa": "ˌdɪsɪnˈfɛkt ˌkaʊntɚz",
+      "image": "vocab/household-chores/09.webp",
+      "analysis": {
+        "sense": "To clean kitchen counters with a disinfectant to kill germs.",
+        "definition": "To wipe down kitchen countertops with a disinfecting cleaner so bacteria on the surface are killed.",
+        "examples": [
+          "Disinfect counters after handling raw chicken.",
+          "She disinfects the counters every evening."
+        ],
+        "forms": [
+          "disinfected counters",
+          "disinfecting counters"
+        ],
+        "wordFamily": [
+          {
+            "word": "disinfectant",
+            "pos": "noun",
+            "chinese": "消毒剂"
+          },
+          {
+            "word": "counter",
+            "pos": "noun",
+            "chinese": "厨房台面"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "disinfect 由 dis-（去除）+ infect（感染，源自拉丁语 inficere，浸染、污染）构成，19 世纪卫生学兴起后成为常用词。counter 原指算账的柜台，后来指厨房台面。",
+        "mnemonic": "dis-（除掉）+ infect（感染）：把台面上的细菌除掉，就是消毒厨房台面。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'disinfect counters' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；食品安全语境高频，如处理生肉后 disinfect counters。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国消毒湿巾包装常写 disinfects hard surfaces。",
+          "evidence": [
+            "美国消毒产品标签写 kills 99.9% of germs",
+            "厨房卫生指南常提 disinfect countertops"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌdɪs ɪn ˈfɛkt ˌkaʊn tɚz",
+          "fastIpa": "ˌdɪsɪnˈfɛkt ˌkaʊntɚz",
+          "notes": "主重音在 fɛkt，counters 次重音在第一音节 kaʊn；counters 词尾是 /tɚz/ 带 r 音，别读成 tez。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『消毒柜台』不准确：counters 这里指厨房台面，不是柜台，本卡释义取『消毒厨房台面』。海报标音 [,disin'fekt 'kauntez] 把 counters 写成 kauntez，本卡按美式重标 ˌdɪsɪnˈfɛkt ˌkaʊntɚz。⚠️ wipe 是擦掉污渍，disinfect 是杀菌消毒，程度更深。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "iron clothes",
+      "chinese": "熨衣服",
+      "ipa": "ˈaɪɚn ˌkloʊðz",
+      "image": "vocab/household-chores/10.webp",
+      "analysis": {
+        "sense": "To press clothes with a hot iron to remove wrinkles.",
+        "definition": "To smooth out wrinkles in shirts, pants, and dresses by pressing them with a heated iron.",
+        "examples": [
+          "He irons his clothes the night before work.",
+          "Iron clothes on a low setting if they're delicate."
+        ],
+        "forms": [
+          "ironed clothes",
+          "ironing clothes"
+        ],
+        "wordFamily": [
+          {
+            "word": "iron",
+            "pos": "noun",
+            "chinese": "熨斗；铁"
+          },
+          {
+            "word": "ironing board",
+            "pos": "noun",
+            "chinese": "熨衣板"
+          }
+        ],
+        "synonyms": [
+          "press clothes"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "iron 源自古英语 īren / īsen（铁），熨斗因为是铁做的而得名，iron 作动词『熨』由此而来。美式发音里 iron 的 r 位置和拼写不一致，是个老牌例外。",
+        "mnemonic": "iron（铁→熨斗）+ clothes：拿铁家伙压平衣服，就是熨衣服。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'iron clothes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；正式场合也说 press，如 dry cleaners press shirts。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国干洗店服务常写 wash and press。",
+          "evidence": [
+            "美国干洗店招牌 laundry and dry cleaning",
+            "日常口语 iron a shirt"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈaɪ ɚn ˌkloʊðz",
+          "fastIpa": "ˈaɪɚn ˌkloʊðz",
+          "notes": "重音在 iron 第一音节 aɪ，clothes 次重音；iron 读两个音节 /ˈaɪɚn/，r 在元音之后，别按拼写读成 /aɪrɒn/。"
+        },
+        "usageNotes": "⚠️ 海报中文释义误印为『叠衣服』，iron clothes 是熨衣服，本卡已订正。海报标音 ['aɪen kleodz] 把 /ɚ/ 写成 e、/oʊ/ 写成 eo，本卡按美式重标 ˈaɪɚn ˌkloʊðz。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "polish furniture",
+      "chinese": "抛光家具",
+      "ipa": "ˈpɑlɪʃ ˌfɝnɪtʃɚ",
+      "image": "vocab/household-chores/11.webp",
+      "analysis": {
+        "sense": "To rub wooden furniture with polish to make it shine.",
+        "definition": "To apply furniture polish and buff wooden tables, chairs, or cabinets until the surface shines.",
+        "examples": [
+          "Polish furniture with a soft cloth.",
+          "They polish the furniture before the holidays."
+        ],
+        "forms": [
+          "polished furniture",
+          "polishing furniture"
+        ],
+        "wordFamily": [
+          {
+            "word": "polish",
+            "pos": "noun",
+            "chinese": "抛光剂；光泽"
+          },
+          {
+            "word": "furniture",
+            "pos": "noun",
+            "chinese": "家具"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "polish 源自拉丁语 polīre（磨光、使光滑）；furniture 经法语 fourniture 进入英语，原指配备的物件，后来专指家具。polish furniture 就是给木家具上光。",
+        "mnemonic": "polish（磨光）+ furniture（家具）：擦到反光，才算抛光。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'polish furniture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；furniture 是不可数名词，不说 furnitures。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市家具护理区标 furniture polish。",
+          "evidence": [
+            "美国超市清洁区有 furniture polish 专架",
+            "日常说法 polish the table"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɑ lɪʃ ˌfɝ nɪ tʃɚ",
+          "fastIpa": "ˈpɑlɪʃ ˌfɝnɪtʃɚ",
+          "notes": "主重音在 polish 第一音节 pɑ，furniture 次重音在 fɝ；furniture 是三个音节，中间是 /nɪ/，词尾 /tʃɚ/ 带 r 音。"
+        },
+        "usageNotes": "海报标音字形失真（近似 ['puich 'farnittʃə]），本卡按美式重标 ˈpɑlɪʃ ˌfɝnɪtʃɚ。⚠️ polish 是上光抛光，dust 是掸灰，先掸灰再抛光。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "dust tables",
+      "chinese": "擦桌子",
+      "ipa": "ˈdʌst ˌteɪbəlz",
+      "image": "vocab/household-chores/12.webp",
+      "analysis": {
+        "sense": "To remove dust from table surfaces with a cloth.",
+        "definition": "To wipe dust off tables and other flat surfaces, usually with a dry or slightly damp cloth.",
+        "examples": [
+          "Dust the tables before setting out snacks.",
+          "She dusts tables and shelves every week."
+        ],
+        "forms": [
+          "dusted tables",
+          "dusting tables"
+        ],
+        "wordFamily": [
+          {
+            "word": "dust",
+            "pos": "noun",
+            "chinese": "灰尘"
+          },
+          {
+            "word": "duster",
+            "pos": "noun",
+            "chinese": "掸子；抹布"
+          },
+          {
+            "word": "table",
+            "pos": "noun",
+            "chinese": "桌子"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "dust 源自古英语 dūst（灰尘、粉末）；dust 作动词『掸灰』是名词转用。table 经拉丁语 tabula（木板）进入英语。",
+        "mnemonic": "dust（灰尘）作动词就是『去灰』：dust tables = 把桌上的灰擦掉。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'dust tables' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；dust 还可指给蛋糕撒糖粉（dust with powdered sugar），靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国清洁用品有 dusting spray（除尘喷雾）。",
+          "evidence": [
+            "美国家务清单常写 dust furniture",
+            "日常口语 dust the shelves"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʌst ˌteɪ bəlz",
+          "fastIpa": "ˈdʌst ˌteɪbəlz",
+          "notes": "重音在 dust，tables 次重音在第一音节 teɪ；tables 是两个音节，第二音节弱读 /bəlz/，别漏掉中间的 ə。"
+        },
+        "usageNotes": "海报标音 [dʌst 'tetblz] 把 /eɪ/ 写成 e 且漏掉弱读音节，本卡按美式重标 ˈdʌst ˌteɪbəlz。⚠️ dust tables 是掸灰擦桌，要上光是 polish furniture。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "tidy the sofa",
+      "chinese": "整理沙发",
+      "ipa": "ˈtaɪdi ðə ˌsoʊfə",
+      "image": "vocab/household-chores/13.webp",
+      "analysis": {
+        "sense": "To straighten cushions and clear items off a sofa.",
+        "definition": "To put sofa cushions back in place and remove blankets, books, or clutter so the sofa looks neat.",
+        "examples": [
+          "Tidy the sofa before your parents arrive.",
+          "He tidied the sofa and folded the blanket."
+        ],
+        "forms": [
+          "tidied the sofa",
+          "tidying the sofa"
+        ],
+        "wordFamily": [
+          {
+            "word": "tidy",
+            "pos": "adjective",
+            "chinese": "整洁的"
+          },
+          {
+            "word": "sofa",
+            "pos": "noun",
+            "chinese": "沙发"
+          }
+        ],
+        "synonyms": [
+          "straighten up the sofa"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "tidy 源自 tide（时节、时机）加 -y，原指『合时宜的』，后来引申为整洁有序；sofa 经阿拉伯语 ṣuffa（长椅）进入欧洲语言。tidy the sofa 就是把沙发收拾整齐。",
+        "mnemonic": "tidy（整洁）+ sofa（沙发）：靠垫摆正、杂物清走，沙发就 tidy 了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'tidy the sofa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；tidy up 是更口语的说法，如 tidy up the living room。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人日常更常说 couch，sofa 偏家具店和书面说法，但人人听得懂。",
+          "evidence": [
+            "美国家具店标 sofa，日常口语多说 couch",
+            "日常说法 tidy up the room"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtaɪ di ðə ˌsoʊ fə",
+          "fastIpa": "ˈtaɪdi ðə ˌsoʊfə",
+          "notes": "重音在 tidy 第一音节 taɪ，sofa 次重音在 soʊ；sofa 第二音节弱读 /fə/。the 弱读 ðə。"
+        },
+        "usageNotes": "海报标音 ['taɪdi ðe 'səofa] 把 sofa 写成 səofa，本卡按美式重标 ˈtaɪdi ðə ˌsoʊfə。⚠️ 美国口语沙发多说 couch，tidy the couch 同样成立。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "wipe windows",
+      "chinese": "擦窗户",
+      "ipa": "ˈwaɪp ˌwɪndoʊz",
+      "image": "vocab/household-chores/14.webp",
+      "analysis": {
+        "sense": "To clean window glass with a cloth or paper towel.",
+        "definition": "To wipe dirt, fingerprints, and streaks off window glass, usually with glass cleaner and a cloth.",
+        "examples": [
+          "Wipe windows with a microfiber cloth.",
+          "They wipe the windows every spring."
+        ],
+        "forms": [
+          "wiped windows",
+          "wiping windows"
+        ],
+        "wordFamily": [
+          {
+            "word": "wipe",
+            "pos": "verb",
+            "chinese": "擦拭"
+          },
+          {
+            "word": "window",
+            "pos": "noun",
+            "chinese": "窗户"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "wipe 源自古英语 wīpian（擦）；window 源自古诺斯语 vindauga，字面是『风之眼』（vindr 风 + auga 眼），维京人给墙上通风口起的名字。",
+        "mnemonic": "wipe（擦）+ windows（窗户）：玻璃上的指纹，一擦就没。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'wipe windows' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；wipe 还可指擦桌子、擦手（wipe your hands）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国玻璃清洁剂广告常说 streak-free shine。",
+          "evidence": [
+            "美国超市玻璃清洁剂标 glass cleaner",
+            "日常口语 wipe down the counters"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwaɪp ˌwɪn doʊz",
+          "fastIpa": "ˈwaɪp ˌwɪndoʊz",
+          "notes": "重音在 wipe，windows 次重音在第一音节 wɪn；windows 第二音节是双元音 /doʊz/，别读成 dooz 的长音。"
+        },
+        "usageNotes": "海报标音 [waɪp 'windooz] 把 /oʊ/ 写成 oo 长音，本卡按美式重标 ˈwaɪp ˌwɪndoʊz。⚠️ wipe 是擦拭动作本身，彻底清洗窗户也可说 clean the windows。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "scrub the sink",
+      "chinese": "刷水槽",
+      "ipa": "ˈskrʌb ðə ˌsɪŋk",
+      "image": "vocab/household-chores/15.webp",
+      "analysis": {
+        "sense": "To clean a sink by rubbing hard with a brush or sponge.",
+        "definition": "To scour the inside of a kitchen or bathroom sink with a brush or sponge to remove stains and buildup.",
+        "examples": [
+          "Scrub the sink after washing greasy pans.",
+          "She scrubbed the sink until it shone."
+        ],
+        "forms": [
+          "scrubbed the sink",
+          "scrubbing the sink"
+        ],
+        "wordFamily": [
+          {
+            "word": "scrub",
+            "pos": "verb",
+            "chinese": "用力刷洗"
+          },
+          {
+            "word": "sink",
+            "pos": "noun",
+            "chinese": "水槽"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "scrub 可能源自荷兰语 schrobben（刷洗），16 世纪进入英语，专指用力擦洗；sink 源自古英语 sincan（下沉），水槽是凹下去的盆。",
+        "mnemonic": "scrub 是『使劲刷』：水槽里的油垢，光 wipe 不够，得 scrub。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'scrub the sink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；scrub 比 wipe 力度大，用于顽固污渍。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国清洁海绵包装常写 scrub sponge。",
+          "evidence": [
+            "美国超市有 scrub brush（刷子）专区",
+            "日常口语 scrub the tub"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈskrʌb ðə ˌsɪŋk",
+          "fastIpa": "ˈskrʌb ðə ˌsɪŋk",
+          "notes": "重音在 scrub，sink 次重音；sink 词尾是 /ŋk/，n 和 k 之间不要加元音。the 弱读 ðə。"
+        },
+        "usageNotes": "海报标音 [skrʌb ðe sɪŋk] 基本正确，本卡把弱读 the 规范为 ðə，标 ˈskrʌb ðə ˌsɪŋk。⚠️ scrub 强调用力刷，wipe 只是擦，选词看污渍程度。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "take out trash",
+      "chinese": "倒垃圾",
+      "ipa": "ˌteɪk ˈaʊt ˌtræʃ",
+      "image": "vocab/household-chores/16.webp",
+      "analysis": {
+        "sense": "To carry household garbage outside to a bin or dumpster.",
+        "definition": "To take a full bag of household trash out of the kitchen and put it in an outdoor trash can or dumpster.",
+        "examples": [
+          "Take out the trash before it starts to smell.",
+          "It's his job to take out trash on Tuesdays."
+        ],
+        "forms": [
+          "took out trash",
+          "taking out trash"
+        ],
+        "wordFamily": [
+          {
+            "word": "trash",
+            "pos": "noun",
+            "chinese": "垃圾"
+          },
+          {
+            "word": "trash can",
+            "pos": "noun",
+            "chinese": "垃圾桶"
+          }
+        ],
+        "synonyms": [
+          "take out the garbage"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "take 源自古诺斯语 taka（拿、取）；trash 16 世纪见于英语，来源不确切，可能与斯堪的纳维亚语的『碎屑』有关。take out trash 就是把垃圾拎出去。",
+        "mnemonic": "take out（拿出去）+ trash（垃圾）：拎着垃圾袋出门，就是倒垃圾。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about household chores showing the English word 'take out trash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常短语；完整说法 take out the trash 更常见。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "trash 是美式日常词，英式日常更常说 rubbish；美国人倒垃圾就说 take out the trash。",
+          "evidence": [
+            "美国小区垃圾桶标 trash / recycling",
+            "美国家务分工表常写 take out the trash"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌteɪk ˈaʊt ˌtræʃ",
+          "fastIpa": "ˌteɪk ˈaʊt ˌtræʃ",
+          "notes": "短语动词重音在小品词 out 上：take OUT the trash；take 是双元音 /eɪ/，out 是 /aʊt/，trash 词尾 /ʃ/ 要发清。"
+        },
+        "usageNotes": "海报标音 [teik aʊt træʃ] 用 ei 拼双元音且多一个括号，本卡按美式重标 ˈteɪk aʊt ˌtræʃ。⚠️ 日常完整说法是 take out the trash，分类回收是 take out the recycling。"
+      }
+    }
+  ]
+}

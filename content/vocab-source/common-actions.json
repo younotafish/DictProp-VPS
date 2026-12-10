@@ -1,0 +1,1493 @@
+{
+  "id": "common-actions",
+  "accent": "amber",
+  "theme": "常见动作",
+  "themeEn": "Common Actions",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ae9310d000000000b0215cb?type=video&xsec_token=ABHmTN7Kwh5VJ-SD7jKyETNx2lXoiFljlyz5TidY6F5ds=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|常见动作的英语词汇",
+  "description": "本主题海报为 AI 生成：个别释义字形损坏、标音层多处失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "push",
+      "chinese": "推",
+      "ipa": "pʊʃ",
+      "image": "vocab/common-actions/01.webp",
+      "analysis": {
+        "sense": "To press against something so it moves away from you.",
+        "definition": "To apply force to an object so it moves away from the person pushing; the opposite of pull, and the word printed on doors everywhere.",
+        "examples": [
+          "Push the door — it doesn't pull open.",
+          "She pushed the stroller up the hill."
+        ],
+        "forms": [
+          "pushes",
+          "pushed",
+          "pushing"
+        ],
+        "wordFamily": [
+          {
+            "word": "push-up",
+            "pos": "noun",
+            "chinese": "俯卧撑"
+          },
+          {
+            "word": "pushy",
+            "pos": "adjective",
+            "chinese": "咄咄逼人的"
+          }
+        ],
+        "synonyms": [
+          "shove"
+        ],
+        "antonyms": [
+          "pull"
+        ],
+        "confusables": [
+          "bush"
+        ],
+        "history": "源自拉丁语 pulsare（敲打、推动），经古法语 pousser 进入英语。门上的 PUSH 标识是英语世界最常见的单词之一。",
+        "mnemonic": "push 是把东西推离自己：门上写 PUSH 就推，别拉。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'push' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词之一；push-up（俯卧撑）是健身固定词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；u 读短音 /ʊ/。",
+          "evidence": [
+            "美国公共场所门上 PUSH 标识",
+            "健身词 push-up"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pʊʃ",
+          "fastIpa": "pʊʃ",
+          "notes": "单音节，u 读短促的 /ʊ/，结尾 sh 读 /ʃ/。海报标音字形失真，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『推』正确。与 pull 成对：push away（推开）、push-ups（俯卧撑）。push 还可指『催促、逼迫』（Don't push me 别逼我）。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "pull",
+      "chinese": "拉",
+      "ipa": "pʊl",
+      "image": "vocab/common-actions/02.webp",
+      "analysis": {
+        "sense": "To draw something toward you or in the direction you are moving.",
+        "definition": "To exert force on an object so it moves toward you; the opposite of push, printed on doors that open toward you.",
+        "examples": [
+          "Pull the handle toward you to open it.",
+          "He pulled the suitcase behind him."
+        ],
+        "forms": [
+          "pulls",
+          "pulled",
+          "pulling"
+        ],
+        "wordFamily": [
+          {
+            "word": "pull-up",
+            "pos": "noun",
+            "chinese": "引体向上"
+          },
+          {
+            "word": "pullover",
+            "pos": "noun",
+            "chinese": "套头毛衣"
+          }
+        ],
+        "synonyms": [
+          "drag",
+          "tug"
+        ],
+        "antonyms": [
+          "push"
+        ],
+        "confusables": [
+          "pool"
+        ],
+        "history": "源自古英语 pullian（拉、拔），是英语本土词。pull-up（引体向上）就是把身体『拉』上去。",
+        "mnemonic": "pull 是把东西拉向自己：门上写 PULL 就往怀里拉。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'pull' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；u 读短音 /ʊ/，与 pool 的长音 /u/ 不同。",
+          "evidence": [
+            "美国公共场所门上 PULL 标识",
+            "健身词 pull-up"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pʊl",
+          "fastIpa": "pʊl",
+          "notes": "单音节，u 读短促的 /ʊ/，别读成 pool 的 /u/。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『拉』正确。与 push 成对。pull 还可指肌肉拉伤（pull a muscle 拉伤肌肉）、拔牙（pull a tooth）。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "cut",
+      "chinese": "切；割",
+      "ipa": "kʌt",
+      "image": "vocab/common-actions/03.webp",
+      "analysis": {
+        "sense": "To divide or open something with a sharp tool like a knife or scissors.",
+        "definition": "To use a sharp edge to slice into or through something — food, paper, hair; one of the most basic kitchen and everyday verbs.",
+        "examples": [
+          "Cut the onion into small pieces.",
+          "Can you cut this paper in half for me?"
+        ],
+        "forms": [
+          "cuts",
+          "cut",
+          "cutting"
+        ],
+        "wordFamily": [
+          {
+            "word": "cutter",
+            "pos": "noun",
+            "chinese": "切刀；切割工具"
+          },
+          {
+            "word": "haircut",
+            "pos": "noun",
+            "chinese": "理发；发型"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cat"
+        ],
+        "history": "源自中古英语 cutten（切），来源不完全确定，可能与斯堪的纳维亚语有关；动词三态同形 cut-cut-cut，是英语里最常用的『切』。",
+        "mnemonic": "cut 短促有力，就像刀落下的一瞬间：一下切开。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'cut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "厨房与日常最高频动词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；三态同形。",
+          "evidence": [
+            "美国食谱 cut into pieces",
+            "日常说法 cut it out（别闹了）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kʌt",
+          "fastIpa": "kʌt",
+          "notes": "单音节；/ʌ/ 是短促的中央元音，别读成『卡特』的 /ɑ/。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『切』正确，《常见动作》里收的是动词义。⚠️ cut 作名词是『割伤』（a paper cut 纸割伤），见《常见外伤》《各种创伤》；动词三态同形：cut, cut, cut。cut 还可指『剪头发』（get a haircut 理发）、『削减』（cut costs）。 ⚠️ 海报上只标『切』，中文释义写作『切；割』，多出的『割』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "run",
+      "chinese": "跑",
+      "ipa": "rʌn",
+      "image": "vocab/common-actions/04.webp",
+      "analysis": {
+        "sense": "To move fast on foot, faster than walking, with both feet off the ground at times.",
+        "definition": "To move at a speed faster than a walk, by taking quick steps; also to operate a machine or business, or for liquid to flow.",
+        "examples": [
+          "She runs five miles every morning.",
+          "We had to run to catch the bus."
+        ],
+        "forms": [
+          "runs",
+          "ran",
+          "run",
+          "running"
+        ],
+        "wordFamily": [
+          {
+            "word": "runner",
+            "pos": "noun",
+            "chinese": "跑步者"
+          },
+          {
+            "word": "running",
+            "pos": "noun",
+            "chinese": "跑步"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 rinnan/iernan（跑、流淌）。过去式 ran、过去分词 run，三态元音轮换。",
+        "mnemonic": "run-ran-run：元音先变成 a、再变回 u，像冲刺出去又收回来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'run' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频动词之一；义项极多，靠搭配区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 ran。",
+          "evidence": [
+            "美国日常 go for a run（去跑步）",
+            "run a business（经营生意）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rʌn",
+          "fastIpa": "rʌn",
+          "notes": "单音节，开头 r 卷舌；/ʌ/ 短促。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『跑』正确。⚠️ 不规则变化：run-ran-run。run 还可指『经营』（run a company）、『运转』（the engine is running）、『流淌』（the water is running）；go for a run 是『去跑步』的固定说法。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "walk",
+      "chinese": "走；步行",
+      "ipa": "wɔk",
+      "image": "vocab/common-actions/05.webp",
+      "analysis": {
+        "sense": "To move on foot at a moderate pace, one foot on the ground at all times.",
+        "definition": "To travel on foot at a natural pace; the most basic way humans get around, and a common form of exercise in the US.",
+        "examples": [
+          "We walk to work when the weather is nice.",
+          "Let's take a walk after dinner."
+        ],
+        "forms": [
+          "walks",
+          "walked",
+          "walking"
+        ],
+        "wordFamily": [
+          {
+            "word": "walker",
+            "pos": "noun",
+            "chinese": "步行者；助行器"
+          },
+          {
+            "word": "walkway",
+            "pos": "noun",
+            "chinese": "人行道；走道"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "woke"
+        ],
+        "history": "源自古英语 wealcan（滚动、漫游），后来专指步行。l 在词中不发音，是历史拼写遗留。",
+        "mnemonic": "walk 里的 l 不发音：读作『沃克』，一步一步走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'walk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；take a walk（散步）是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读 /wɔk/，l 不发音。",
+          "evidence": [
+            "美国日常 take a walk",
+            "遛狗 walk the dog"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wɔk",
+          "fastIpa": "wɔk",
+          "notes": "单音节，l 不发音；元音 /ɔ/ 嘴型圆。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『走』正确。⚠️ walk 里的 l 不发音。walk the dog 是『遛狗』；走路的各种方式各有专词：stroll（漫步）、stride（大步走）、march（行军式走）、tiptoe（踮脚走）、limp（一瘸一拐）、stagger（踉跄），见《步伐动词》。 ⚠️ 海报上只标『走』，中文释义写作『走；步行』，多出的『步行』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "jump",
+      "chinese": "跳",
+      "ipa": "dʒʌmp",
+      "image": "vocab/common-actions/06.webp",
+      "analysis": {
+        "sense": "To push off the ground with your feet and rise into the air.",
+        "definition": "To spring off the ground using the legs; also a sudden movement or a sharp increase in price or number.",
+        "examples": [
+          "The kids jumped into the pool.",
+          "He jumped over the fence."
+        ],
+        "forms": [
+          "jumps",
+          "jumped",
+          "jumping"
+        ],
+        "wordFamily": [
+          {
+            "word": "jumper",
+            "pos": "noun",
+            "chinese": "跳跃者"
+          },
+          {
+            "word": "jump rope",
+            "pos": "noun",
+            "chinese": "跳绳"
+          }
+        ],
+        "synonyms": [
+          "leap",
+          "hop"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "dump"
+        ],
+        "history": "来源不完全确定，可能源自拟声或低地德语的跳跃词。jump rope（跳绳）是美国儿童与健身的固定说法。",
+        "mnemonic": "jump 的 mp 收尾像落地一顿：起跳、腾空、落地。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'jump' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；jump rope 在美国指跳绳这项运动与绳子本身。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；jump rope 是美式说法（英式 skipping rope）。",
+          "evidence": [
+            "美国健身 jump rope / jump squat",
+            "日常说法 jump to conclusions（妄下结论）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dʒʌmp",
+          "fastIpa": "dʒʌmp",
+          "notes": "单音节，开头 j 读 /dʒ/；/ʌ/ 短促。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『跳』正确。jump 还可指『吓一跳』（You made me jump）、价格『跳涨』；jump to conclusions 是『没弄清就下结论』。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "swim",
+      "chinese": "游泳",
+      "ipa": "swɪm",
+      "image": "vocab/common-actions/07.webp",
+      "analysis": {
+        "sense": "To move through water by moving your arms and legs.",
+        "definition": "To propel yourself through water with body movements; a basic life skill and popular low-impact exercise in the US.",
+        "examples": [
+          "She swims laps at the pool every weekend.",
+          "Can your kids swim yet?"
+        ],
+        "forms": [
+          "swims",
+          "swam",
+          "swum",
+          "swimming"
+        ],
+        "wordFamily": [
+          {
+            "word": "swimmer",
+            "pos": "noun",
+            "chinese": "游泳者"
+          },
+          {
+            "word": "swimming pool",
+            "pos": "noun",
+            "chinese": "游泳池"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 swimman（游泳、漂浮）。不规则变化 swim-swam-swum，与 sing-sang-sung 同型。",
+        "mnemonic": "swim-swam-swum：元音轮换，像在水里换气。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'swim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；swim laps（游圈）是美国泳池固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 swam。",
+          "evidence": [
+            "美国日常 swim laps",
+            "go swimming（去游泳）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "swɪm",
+          "fastIpa": "swɪm",
+          "notes": "单音节，i 读短音 /ɪ/。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『游泳』正确。⚠️ 不规则变化：swim-swam-swum。go swimming 是『去游泳』；swimsuit 是泳衣（美式说法）。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "close",
+      "chinese": "关闭；关上",
+      "ipa": "kloʊz",
+      "image": "vocab/common-actions/08.webp",
+      "analysis": {
+        "sense": "To shut something — a door, window, book or shop — so it is no longer open.",
+        "definition": "To move something into a position that covers an opening; also for a business to stop operating for the day or permanently.",
+        "examples": [
+          "Close the door behind you, please.",
+          "The store closes at nine tonight."
+        ],
+        "forms": [
+          "closes",
+          "closed",
+          "closing"
+        ],
+        "wordFamily": [
+          {
+            "word": "closed",
+            "pos": "adjective",
+            "chinese": "关闭的"
+          },
+          {
+            "word": "closure",
+            "pos": "noun",
+            "chinese": "关闭；了结"
+          }
+        ],
+        "synonyms": [
+          "shut"
+        ],
+        "antonyms": [
+          "open"
+        ],
+        "confusables": [
+          "clothes"
+        ],
+        "history": "源自拉丁语 claudere（关闭、封锁），与 include、conclude 同源。动词读 /kloʊz/，形容词『近的』读 /kloʊs/，同形异音。",
+        "mnemonic": "close 关门读 z 音：把门推上、锁好，就是 close。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'close' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；动词词尾读浊音 /z/。",
+          "evidence": [
+            "美国日常 close the door",
+            "商店标识 Open / Closed"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kloʊz",
+          "fastIpa": "kloʊz",
+          "notes": "单音节，o 读双元音 /oʊ/，词尾 s 读浊音 /z/。⚠️ 形容词 close（近的）读 /kloʊs/ 清音，同形异音靠词性区分。海报标音方向对，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『关闭』正确，与 open 成对。⚠️ 同形异音：动词 close /kloʊz/（关），形容词 close /kloʊs/（近的，如 close friend 密友）。close 还可指商店打烊、账户注销。 ⚠️ 海报上只标『关闭』，中文释义写作『关闭；关上』，多出的『关上』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "fly",
+      "chinese": "飞；飞行",
+      "ipa": "flaɪ",
+      "image": "vocab/common-actions/09.webp",
+      "analysis": {
+        "sense": "To move through the air, like a bird or a plane; also to travel by plane.",
+        "definition": "To move through the air with wings or in an aircraft; as travel, to go somewhere by plane instead of driving.",
+        "examples": [
+          "Birds fly south for the winter.",
+          "We're flying to Chicago on Friday."
+        ],
+        "forms": [
+          "flies",
+          "flew",
+          "flown",
+          "flying"
+        ],
+        "wordFamily": [
+          {
+            "word": "flight",
+            "pos": "noun",
+            "chinese": "航班；飞行"
+          },
+          {
+            "word": "flyer",
+            "pos": "noun",
+            "chinese": "传单；飞行者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "fry"
+        ],
+        "history": "源自古英语 flēogan（飞），不规则变化 fly-flew-flown。名词 fly『苍蝇』与动词同源，指会飞的小虫；裤子门襟也叫 fly，指裤子前面那片可开合的遮片，与苍蝇义无关，不要混为一谈。",
+        "mnemonic": "fly-flew-flown：像鸟一样，元音也飞着变。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'fly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常与旅行高频；fly to + 地点是美国人说坐飞机的标准说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 flew。",
+          "evidence": [
+            "美国日常 fly home for the holidays",
+            "flight（航班）是机场高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "flaɪ",
+          "fastIpa": "flaɪ",
+          "notes": "单音节，fl 连读无元音间隔，y 读双元音 /aɪ/；与 fry 只差 l/r。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 的『飞』字字形已损坏，这里按『飞』订正。《常见动作》里收的是动词『飞』；fly 作名词另有『苍蝇』义，裤子上的『门襟』也叫 fly（your fly is down 拉链没拉），见《衣服部件》。⚠️ 不规则变化：fly-flew-flown。 ⚠️ 海报上只标『飞』，中文释义写作『飞；飞行』，多出的『飞行』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "open",
+      "chinese": "打开；开启",
+      "ipa": "ˈoʊpən",
+      "image": "vocab/common-actions/10.webp",
+      "analysis": {
+        "sense": "To move something so it is no longer closed; also for a shop to start business.",
+        "definition": "To make something accessible by moving a door, lid or cover; the opposite of close, and the word on shop signs during business hours.",
+        "examples": [
+          "Open the window — it's stuffy in here.",
+          "The bakery opens at seven in the morning."
+        ],
+        "forms": [
+          "opens",
+          "opened",
+          "opening"
+        ],
+        "wordFamily": [
+          {
+            "word": "opening",
+            "pos": "noun",
+            "chinese": "开口；开幕；职位空缺"
+          },
+          {
+            "word": "opener",
+            "pos": "noun",
+            "chinese": "开瓶器；开场白"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "close",
+          "shut"
+        ],
+        "confusables": [
+          "oven"
+        ],
+        "history": "源自古英语 open（敞开的），是英语本土词。形容词与动词同形：an open door / open the door。",
+        "mnemonic": "open 是 close 的反面：门敞开、店开张，都用它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'open' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常词；商店标识 Open/Closed。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；首音节读双元音 /oʊ/。",
+          "evidence": [
+            "美国商店标识 Open",
+            "日常说法 open a bank account（开户）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈoʊ pən",
+          "fastIpa": "ˈoʊpən",
+          "notes": "两音节，重音在第一音节；第二音节弱读 /pən/。海报标音字形失真，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『打开』正确，与 close 成对。open 还可指开户（open an account）、开店营业、职位空缺（job opening）。 ⚠️ 海报上只标『打开』，中文释义写作『打开；开启』，多出的『开启』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "eat",
+      "chinese": "吃",
+      "ipa": "it",
+      "image": "vocab/common-actions/11.webp",
+      "analysis": {
+        "sense": "To put food in your mouth, chew and swallow it.",
+        "definition": "To consume food; one of the first verbs every English learner needs, used for meals and snacks alike.",
+        "examples": [
+          "We eat dinner around six thirty.",
+          "Have you eaten yet?"
+        ],
+        "forms": [
+          "eats",
+          "ate",
+          "eaten",
+          "eating"
+        ],
+        "wordFamily": [
+          {
+            "word": "eater",
+            "pos": "noun",
+            "chinese": "吃东西的人"
+          },
+          {
+            "word": "eating out",
+            "pos": "noun",
+            "chinese": "外出就餐"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 etan（吃），与德语 essen 同源。不规则变化 eat-ate-eaten；ate 在美式口语常读 /eɪt/。",
+        "mnemonic": "eat-ate-eaten：吃完一顿，元音也换了一轮。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'eat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；ate 美式常读 /eɪt/。",
+          "evidence": [
+            "美国日常 eat out（下馆子）",
+            "Have you eaten?（你吃了吗）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "it",
+          "fastIpa": "it",
+          "notes": "单音节，ea 读长音 /i/。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『吃』正确。⚠️ 不规则变化：eat-ate-eaten。eat out 是『在外面吃/下馆子』；grab a bite 是更口语的『随便吃点』。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "hold",
+      "chinese": "拿；握住",
+      "ipa": "hoʊld",
+      "image": "vocab/common-actions/12.webp",
+      "analysis": {
+        "sense": "To have something in your hand or arms and keep it there; to support its weight without letting go.",
+        "definition": "To grip or carry something in your hands; also to keep a position, contain something, or wait — as in 'hold on' on the phone.",
+        "examples": [
+          "Hold the baby with both arms.",
+          "Can you hold my bag for a second?"
+        ],
+        "forms": [
+          "holds",
+          "held",
+          "holding"
+        ],
+        "wordFamily": [
+          {
+            "word": "hold",
+            "pos": "noun",
+            "chinese": "握法；抓握处"
+          },
+          {
+            "word": "holder",
+            "pos": "noun",
+            "chinese": "持有者；支架"
+          }
+        ],
+        "synonyms": [
+          "grip",
+          "clasp"
+        ],
+        "antonyms": [
+          "release"
+        ],
+        "confusables": [
+          "cold"
+        ],
+        "history": "源自古英语 healdan（持有、守护、照管）；从『手里拿着』到『守住、坚持住』，都是同一个『不放手』的画面。",
+        "mnemonic": "hold 的画面是双手稳稳托住：东西在手里不掉、位置不变，就是 hold。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'hold' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语最高频的手部动词之一；hold on（等一下、抓紧）是电话和日常对话的必备短语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人打电话时 Hold on a second 出现频率极高。",
+          "evidence": [
+            "Hold on! 是美国日常口头禅级短语",
+            "体育里的 hold the lead（守住领先）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "hoʊld",
+          "fastIpa": "hoʊld",
+          "notes": "只有一个音节；o 读双元音 /oʊ/ 要滑满；结尾 ld 连读，别吞掉 d。海报标音字形失真，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『拿』正确。hold 是持续地『拿着、握着』（状态），grab 是瞬间『一把抓住』（动作）；hold on 有『等一下』和『抓紧』两个高频义，靠语境区分。 ⚠️ 海报上只标『拿』，中文释义写作『拿；握住』，多出的『握住』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "drink",
+      "chinese": "喝",
+      "ipa": "drɪŋk",
+      "image": "vocab/common-actions/13.webp",
+      "analysis": {
+        "sense": "To take liquid into your mouth and swallow it.",
+        "definition": "To consume a liquid — water, coffee, juice; also, in social contexts, to drink alcohol.",
+        "examples": [
+          "Drink more water on hot days.",
+          "She drinks coffee every morning."
+        ],
+        "forms": [
+          "drinks",
+          "drank",
+          "drunk",
+          "drinking"
+        ],
+        "wordFamily": [
+          {
+            "word": "drinker",
+            "pos": "noun",
+            "chinese": "喝酒的人"
+          },
+          {
+            "word": "drinking water",
+            "pos": "noun",
+            "chinese": "饮用水"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 drincan（喝）。不规则变化 drink-drank-drunk；名词 drink 指一杯饮料，酒吧语境专指酒。",
+        "mnemonic": "drink-drank-drunk：喝下去，元音也沉下去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'drink' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；名词 a drink 在社交语境常指酒。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；nk 前读鼻音 /ŋ/。",
+          "evidence": [
+            "美国日常 grab a drink（去喝一杯）",
+            "drinking water（饮用水）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "drɪŋk",
+          "fastIpa": "drɪŋk",
+          "notes": "单音节，i 读短音 /ɪ/，n 在 k 前读鼻音 /ŋ/。海报标音把 ŋ 写成了 n，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『喝』正确。⚠️ 不规则变化：drink-drank-drunk。a drink 作名词在社交场合常指酒（Let's grab a drink 去喝一杯）；drunk 是形容词『喝醉的』。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "touch",
+      "chinese": "触摸；碰",
+      "ipa": "tʌtʃ",
+      "image": "vocab/common-actions/14.webp",
+      "analysis": {
+        "sense": "To put your hand or finger on something or someone, making physical contact, even for a moment.",
+        "definition": "To come into contact with something using your hand; figuratively, to affect someone emotionally, or to deal with a topic briefly.",
+        "examples": [
+          "Don't touch the wet paint!",
+          "The story really touched everyone in the room."
+        ],
+        "forms": [
+          "touches",
+          "touched",
+          "touching"
+        ],
+        "wordFamily": [
+          {
+            "word": "touch",
+            "pos": "noun",
+            "chinese": "触感；联系；少许"
+          },
+          {
+            "word": "touching",
+            "pos": "adjective",
+            "chinese": "感人的"
+          },
+          {
+            "word": "touchy",
+            "pos": "adjective",
+            "chinese": "敏感易怒的"
+          }
+        ],
+        "synonyms": [
+          "feel"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "tough"
+        ],
+        "history": "源自古法语 tochier（碰、敲），可能源于拟声的轻触声；从『指尖碰到』出发，引申出『心被碰到』的感动义。",
+        "mnemonic": "touch 的终点是『碰到』：指尖刚接触到的那一瞬，就是 touch；心被打动也是同一种『被碰到』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'touch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语最高频的接触类动词；keep in touch（保持联系）是告别时的标准说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人告别时 Keep in touch! 是最常见的收尾语之一。",
+          "evidence": [
+            "Keep in touch! 是美式告别标配",
+            "博物馆展品旁的 Do not touch"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tʌtʃ",
+          "fastIpa": "tʌtʃ",
+          "notes": "只有一个音节；ou 读短促的 /ʌ/，不是『奥』；结尾 tch 读 /tʃ/。海报标音字形失真，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『触摸』正确。touch 是最泛义的『碰』：只要有接触就算；tap 强调轻敲一下，stroke 强调来回抚摸。don't touch 是禁止触摸的标准告示语。 ⚠️ 海报上只标『触摸』，中文释义写作『触摸；碰』，多出的『碰』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "sleep",
+      "chinese": "睡觉",
+      "ipa": "slip",
+      "image": "vocab/common-actions/15.webp",
+      "analysis": {
+        "sense": "To rest with your eyes closed, unconscious, usually at night in bed.",
+        "definition": "To be in the natural resting state in which the body and mind recover; also the noun for that rest itself.",
+        "examples": [
+          "I didn't sleep well last night.",
+          "The baby sleeps through the night now."
+        ],
+        "forms": [
+          "sleeps",
+          "slept",
+          "sleeping"
+        ],
+        "wordFamily": [
+          {
+            "word": "sleepy",
+            "pos": "adjective",
+            "chinese": "困的"
+          },
+          {
+            "word": "asleep",
+            "pos": "adjective",
+            "chinese": "睡着的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "wake up"
+        ],
+        "confusables": [
+          "slip"
+        ],
+        "history": "源自古英语 slǣpan（睡觉）。不规则变化 sleep-slept-slept；fall asleep 是『入睡』，be asleep 是『睡着状态』。",
+        "mnemonic": "sleep-slept：睡过去，元音也短下去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'sleep' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；sleep in（睡懒觉）是美国周末固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 slept。",
+          "evidence": [
+            "美国日常 sleep in on weekends",
+            "get some sleep（睡一觉）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "slip",
+          "fastIpa": "slip",
+          "notes": "单音节，ee 读长音 /i/；与 slip（滑倒）的短音 /ɪ/ 不同。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『睡觉』正确。⚠️ 不规则变化：sleep-slept-slept。分清：go to bed（上床）、fall asleep（入睡）、sleep in（睡懒觉）；nap 是小睡一会儿。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "smell",
+      "chinese": "闻；有气味",
+      "ipa": "smɛl",
+      "image": "vocab/common-actions/16.webp",
+      "analysis": {
+        "sense": "To sense odor with your nose; also to give off a particular odor.",
+        "definition": "To detect a scent through the nose, or for something to have a scent — good or bad; one of the five senses.",
+        "examples": [
+          "Smell this flower — it's amazing.",
+          "Something smells burnt in the kitchen."
+        ],
+        "forms": [
+          "smells",
+          "smelled",
+          "smelling"
+        ],
+        "wordFamily": [
+          {
+            "word": "smelly",
+            "pos": "adjective",
+            "chinese": "有臭味的"
+          },
+          {
+            "word": "smell",
+            "pos": "noun",
+            "chinese": "气味；嗅觉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "smile"
+        ],
+        "history": "源自中古英语 smellen（闻、散发气味），来源不完全确定。美式过去式多用 smelled，英式也用 smelt。",
+        "mnemonic": "smell 是鼻子的工作：主动闻、被动有味，都是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'smell' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频感官动词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式过去式 smelled 为主。",
+          "evidence": [
+            "美国日常 smells good（闻起来香）",
+            "smell test（嗅一嗅判断）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "smɛl",
+          "fastIpa": "smɛl",
+          "notes": "单音节，e 读短音 /ɛ/。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『闻』正确。⚠️ smell 两个方向：人 smell 花（主动闻），花 smells good（散发香味，后接形容词）。It smells（有臭味）单独说多为贬义。 ⚠️ 海报上只标『闻』，中文释义写作『闻；有气味』，多出的『有气味』是 smell 的另一方向（散发气味）。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "read",
+      "chinese": "读；阅读",
+      "ipa": "rid",
+      "image": "vocab/common-actions/17.webp",
+      "analysis": {
+        "sense": "To look at written words and understand them, silently or aloud.",
+        "definition": "To interpret written text; also to say written words aloud for others, as in reading a story to a child.",
+        "examples": [
+          "She reads for an hour before bed.",
+          "Read the instructions before you start."
+        ],
+        "forms": [
+          "reads",
+          "read",
+          "reading"
+        ],
+        "wordFamily": [
+          {
+            "word": "reader",
+            "pos": "noun",
+            "chinese": "读者"
+          },
+          {
+            "word": "reading",
+            "pos": "noun",
+            "chinese": "阅读"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "reed"
+        ],
+        "history": "源自古英语 rǣdan（解读、猜测、劝告），本义是『解谜』——读懂符号就像解开谜题。过去式 read 拼写不变、读 /rɛd/。",
+        "mnemonic": "read 的老家是『解谜』：把符号解开，就是读。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'read' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 read 读 /rɛd/。",
+          "evidence": [
+            "美国日常 read the news",
+            "bedtime reading（睡前阅读）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rid",
+          "fastIpa": "rid",
+          "notes": "单音节，ea 读长音 /i/。⚠️ 过去式/过去分词仍拼 read，但读 /rɛd/（与 red 同音），靠时态语境区分。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『读』正确。⚠️ 同形异音：现在时 read /rid/，过去时 read /rɛd/。read aloud 是『朗读』；read someone's mind 是『看穿心思』。 ⚠️ 海报上只标『读』，中文释义写作『读；阅读』，多出的『阅读』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "hear",
+      "chinese": "听到；听见",
+      "ipa": "hɪr",
+      "image": "vocab/common-actions/18.webp",
+      "analysis": {
+        "sense": "To perceive sound with your ears, whether you try to or not.",
+        "definition": "To receive sound through the ears; hearing is passive — sounds reach you — unlike listening, which is active and intentional.",
+        "examples": [
+          "Did you hear that noise?",
+          "I can't hear you — you're breaking up."
+        ],
+        "forms": [
+          "hears",
+          "heard",
+          "hearing"
+        ],
+        "wordFamily": [
+          {
+            "word": "hearing",
+            "pos": "noun",
+            "chinese": "听力；听证会"
+          },
+          {
+            "word": "overhear",
+            "pos": "verb",
+            "chinese": "无意中听到"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "here"
+        ],
+        "history": "源自古英语 hīeran（听），与德语 hören 同源。不规则变化 hear-heard-heard，heard 读 /hɝd/。",
+        "mnemonic": "hear 是耳朵被动接收：声音自己找上门。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'hear' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频感官动词；电话里 I can't hear you 极常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；词尾 r 卷舌。",
+          "evidence": [
+            "美国日常 Can you hear me?",
+            "hear back from（收到回复）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "hɪr",
+          "fastIpa": "hɪr",
+          "notes": "单音节，ea 读 /ɪ/ 后接卷舌 r；与 here 同音。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『听到』正确。⚠️ 与 listen 分工：hear 是被动『听见』（声音传到耳朵），listen 是主动『倾听』。hear from someone 是『收到某人消息』。 ⚠️ 海报上只标『听到』，中文释义写作『听到；听见』，多出的『听见』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "write",
+      "chinese": "写",
+      "ipa": "raɪt",
+      "image": "vocab/common-actions/19.webp",
+      "analysis": {
+        "sense": "To form letters or words on paper or a screen with a pen or keyboard.",
+        "definition": "To produce text by hand or typing — from a quick note to a whole book; the partner skill to reading.",
+        "examples": [
+          "Write your name at the top of the form.",
+          "She writes a blog about cooking."
+        ],
+        "forms": [
+          "writes",
+          "wrote",
+          "written",
+          "writing"
+        ],
+        "wordFamily": [
+          {
+            "word": "writer",
+            "pos": "noun",
+            "chinese": "作家；写作者"
+          },
+          {
+            "word": "handwriting",
+            "pos": "noun",
+            "chinese": "笔迹；书写"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "right"
+        ],
+        "history": "源自古英语 wrītan（刻、划），最早是在木头石头上刻字。不规则变化 write-wrote-written；w 不发音。",
+        "mnemonic": "write 的 w 不发音，老家是『刻字』：刻下来、写下来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'write' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；write down（记下来）极常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；w 不发音，与 right 同音。",
+          "evidence": [
+            "美国日常 write it down",
+            "writing an email（写邮件）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "raɪt",
+          "fastIpa": "raɪt",
+          "notes": "单音节，w 不发音，i 读双元音 /aɪ/；与 right、rite 同音。海报标音方向对，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『写』正确。⚠️ 不规则变化：write-wrote-written，w 不发音。write down 是『写下来/记下』；text someone 是发短信，比 write a message 更口语。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "see",
+      "chinese": "看见；看到",
+      "ipa": "si",
+      "image": "vocab/common-actions/20.webp",
+      "analysis": {
+        "sense": "To perceive with your eyes; also to understand, or to meet someone.",
+        "definition": "To notice or observe with the eyes; seeing is passive like hearing, while watching and looking are active and intentional.",
+        "examples": [
+          "I can see the mountains from my window.",
+          "See you tomorrow!"
+        ],
+        "forms": [
+          "sees",
+          "saw",
+          "seen",
+          "seeing"
+        ],
+        "wordFamily": [
+          {
+            "word": "sight",
+            "pos": "noun",
+            "chinese": "视力；景象"
+          },
+          {
+            "word": "see-through",
+            "pos": "adjective",
+            "chinese": "透明的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "sea"
+        ],
+        "history": "源自古英语 sēon（看）。不规则变化 see-saw-seen；引申义『明白』（I see 我懂了）是日常口头禅。",
+        "mnemonic": "see 是眼睛被动接收：景象自己进入视野。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'see' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频动词之一；I see、See you 都是口头禅级说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 saw。",
+          "evidence": [
+            "美国日常 See you later",
+            "I see what you mean（我懂你的意思）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "si",
+          "fastIpa": "si",
+          "notes": "单音节，ee 读长音 /i/；与 sea 同音。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『看见』正确。⚠️ 不规则变化：see-saw-seen。与 look/watch 分工：see 被动看见，look at 主动看向，watch 持续观看（watch TV）。I see = 我明白了。 ⚠️ 海报上只标『看见』，中文释义写作『看见；看到』，多出的『看到』是同一动作的另一说法。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "listen",
+      "chinese": "听；倾听",
+      "ipa": "ˈlɪsən",
+      "image": "vocab/common-actions/21.webp",
+      "analysis": {
+        "sense": "To pay attention to sound — music, a speaker, a podcast — on purpose.",
+        "definition": "To give attention to what you hear; active and intentional, unlike hearing, which happens whether you try or not.",
+        "examples": [
+          "Listen to this song — you'll love it.",
+          "She listened carefully to the instructions."
+        ],
+        "forms": [
+          "listens",
+          "listened",
+          "listening"
+        ],
+        "wordFamily": [
+          {
+            "word": "listener",
+            "pos": "noun",
+            "chinese": "听众；倾听者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lesson"
+        ],
+        "history": "源自古英语 hlysnan（倾听），与 hear 同族但强调主动。t 在词中不发音，是历史拼写遗留。",
+        "mnemonic": "listen 里的 t 不发音：竖起耳朵主动听，就是 listen。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'listen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；listen to music/podcast 是日常搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；t 不发音。",
+          "evidence": [
+            "美国日常 listen to a podcast",
+            "Listen up!（听好了）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪ sən",
+          "fastIpa": "ˈlɪsən",
+          "notes": "两音节，重音在第一音节；t 不发音，第二音节弱读 /sən/。海报标音方向对，这里按美式标音。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『听』正确，但要与 hear 分清：listen 是主动倾听（listen to music），hear 是被动听见。listen 后接宾语必须加 to：listen to me。t 不发音，别读成『利斯腾』。 ⚠️ 海报上只标『听』，中文释义写作『听；倾听』，多出的『倾听』强调主动去听。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "talk",
+      "chinese": "说话；交谈",
+      "ipa": "tɔk",
+      "image": "vocab/common-actions/22.webp",
+      "analysis": {
+        "sense": "To speak with someone, exchanging words in conversation.",
+        "definition": "To communicate by speaking, usually informally with another person; also to discuss a topic.",
+        "examples": [
+          "We talked for hours last night.",
+          "Can I talk to you for a minute?"
+        ],
+        "forms": [
+          "talks",
+          "talked",
+          "talking"
+        ],
+        "wordFamily": [
+          {
+            "word": "talkative",
+            "pos": "adjective",
+            "chinese": "健谈的"
+          },
+          {
+            "word": "small talk",
+            "pos": "noun",
+            "chinese": "闲聊；寒暄"
+          }
+        ],
+        "synonyms": [
+          "chat",
+          "speak"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "walk"
+        ],
+        "history": "源自中古英语 talken（交谈），与 tale（故事）同源。l 不发音，与 walk 同型。small talk 是美国社交寒暄的固定说法。",
+        "mnemonic": "talk 和 tale 同源：你一言我一语讲故事，就是交谈；l 不发音。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'talk' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最高频日常动词；small talk 是美国职场社交必备词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；l 不发音，读 /tɔk/。",
+          "evidence": [
+            "美国日常 talk to you later",
+            "small talk（寒暄闲聊）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tɔk",
+          "fastIpa": "tɔk",
+          "notes": "单音节，l 不发音，元音 /ɔ/ 嘴型圆；与 walk 押韵。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『说话』正确。talk to someone 是『和某人谈』；talk about 是『谈论某事』。与 speak 分工：talk 更口语、重交流，speak 更正式、重语言能力（speak English）。 ⚠️ 海报上只标『说话』，中文释义写作『说话；交谈』，多出的『交谈』强调你来我往地聊。"
+      }
+    },
+    {
+      "id": "23",
+      "word": "dance",
+      "chinese": "跳舞",
+      "ipa": "dæns",
+      "image": "vocab/common-actions/23.webp",
+      "analysis": {
+        "sense": "To move your body rhythmically to music.",
+        "definition": "To move in rhythm to music, alone or with a partner; also the social event where people do this.",
+        "examples": [
+          "They danced all night at the wedding.",
+          "She takes dance classes on Saturdays."
+        ],
+        "forms": [
+          "dances",
+          "danced",
+          "dancing"
+        ],
+        "wordFamily": [
+          {
+            "word": "dancer",
+            "pos": "noun",
+            "chinese": "舞者"
+          },
+          {
+            "word": "dancing",
+            "pos": "noun",
+            "chinese": "跳舞"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "dense"
+        ],
+        "history": "源自古法语 danser（跳舞），更早来源不确定。美式读 /dæns/，英式读 /dɑːns/，是经典的美英发音差异词。",
+        "mnemonic": "dance 在美国读『丹斯』的 æ 音：跟着音乐跳起来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'dance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；dance class、dance floor 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用词，但发音不同：美式 /dæns/（æ 音），英式 /dɑːns/。海报标音正是美式读法。",
+          "evidence": [
+            "美国日常 dance class",
+            "美式发音 dæns 见于美国词典"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dæns",
+          "fastIpa": "dæns",
+          "notes": "单音节，a 读 /æ/（张口短元音），是美式读法；英式读 /dɑːns/。海报标音正确，与美式标音一致。"
+        },
+        "usageNotes": "海报 gloss『跳舞』正确，标音是美式 /dæns/。dance 还可作名词指舞会（school dance 学校舞会）；dance floor 是舞池。"
+      }
+    },
+    {
+      "id": "24",
+      "word": "sing",
+      "chinese": "唱歌",
+      "ipa": "sɪŋ",
+      "image": "vocab/common-actions/24.webp",
+      "analysis": {
+        "sense": "To make musical sounds with your voice, usually with words.",
+        "definition": "To produce music with the voice, following a melody; from shower singing to professional performance.",
+        "examples": [
+          "She sings in a choir on Sundays.",
+          "Let's sing Happy Birthday together."
+        ],
+        "forms": [
+          "sings",
+          "sang",
+          "sung",
+          "singing"
+        ],
+        "wordFamily": [
+          {
+            "word": "singer",
+            "pos": "noun",
+            "chinese": "歌手"
+          },
+          {
+            "word": "song",
+            "pos": "noun",
+            "chinese": "歌曲"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "sin"
+        ],
+        "history": "源自古英语 singan（唱）。不规则变化 sing-sang-sung，与 swim、drink 同型；名词 song 是唱出来的歌。",
+        "mnemonic": "sing-sang-sung：唱着唱着，元音也跟着旋律变。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'sing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；sing along（跟着唱）是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；词尾读鼻音 /ŋ/。",
+          "evidence": [
+            "美国日常 sing along",
+            "sing karaoke（唱卡拉OK）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sɪŋ",
+          "fastIpa": "sɪŋ",
+          "notes": "单音节，i 读短音 /ɪ/，词尾 ng 读鼻音 /ŋ/，不要读成 n。海报标音把 ŋ 写成了 n，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『唱歌』正确。⚠️ 不规则变化：sing-sang-sung。sing a song 是『唱一首歌』；singer 是歌手，songwriter 是词曲作者。"
+      }
+    },
+    {
+      "id": "25",
+      "word": "draw",
+      "chinese": "画；绘制",
+      "ipa": "drɔ",
+      "image": "vocab/common-actions/25.webp",
+      "analysis": {
+        "sense": "To make a picture with a pen, pencil or crayon, using lines.",
+        "definition": "To create an image by making lines on a surface; also to pull something toward you, or to attract attention.",
+        "examples": [
+          "The kids drew pictures of their family.",
+          "Can you draw a map for me?"
+        ],
+        "forms": [
+          "draws",
+          "drew",
+          "drawn",
+          "drawing"
+        ],
+        "wordFamily": [
+          {
+            "word": "drawing",
+            "pos": "noun",
+            "chinese": "图画；素描"
+          },
+          {
+            "word": "drawer",
+            "pos": "noun",
+            "chinese": "抽屉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 dragan（拉、拖），画画是『拖着笔走』，故引申为绘制。不规则变化 draw-drew-drawn；抽屉 drawer 也是『拉出来』的东西。",
+        "mnemonic": "draw 的老家是『拉』：拖着笔拉出线条，就是画。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common actions showing the English word 'draw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；drawing 是儿童与艺术语境固定词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；过去式 drew。",
+          "evidence": [
+            "美国日常 draw a picture",
+            "drawing class（绘画课）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "drɔ",
+          "fastIpa": "drɔ",
+          "notes": "单音节，aw 读 /ɔ/ 嘴型圆；与 talk、walk 押韵。海报标音带长音符号，这里按美式标音。"
+        },
+        "usageNotes": "海报 gloss『画』正确。⚠️ 不规则变化：draw-drew-drawn。draw 还可指『拉上（窗帘）』（draw the curtains）、『吸引』（draw attention）、比赛『打平』（a draw 平局）。drawer（抽屉）读 /drɔr/，与 draw 拼写相近别混。 ⚠️ 海报上只标『画』，中文释义写作『画；绘制』，多出的『绘制』是同一动作的另一说法。"
+      }
+    }
+  ]
+}

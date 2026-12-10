@@ -138,7 +138,7 @@
       "ipa": "weɪt",
       "image": "vocab/medical-checkup/03.webp",
       "analysis": {
-        "sense": "How heavy a person or thing is; at a checkup, the number measured when you step on a scale.",
+        "sense": "How heavy a person or thing is.",
         "definition": "The measure of how heavy someone or something is, measured in pounds in the US; also, importance or influence in a figurative sense.",
         "examples": [
           "The nurse recorded my weight and height at the checkup.",
@@ -165,21 +165,18 @@
           }
         ],
         "synonyms": [
-          "heaviness",
-          "body weight"
+          "heaviness"
         ],
-        "antonyms": [
-          "lightness"
-        ],
+        "antonyms": [],
         "confusables": [
-          "height"
+          "wait"
         ],
         "history": "源自古英语 gewiht，与动词 weigh（称量）同根，本义就是『称出来的分量』；gh 是历史拼写残留，现代发音里已经不发音。",
         "mnemonic": "weight 里的 gh 是『哑巴字母』：记住 weigh（称）加 t，分量就出来了，gh 不出声。",
         "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Weight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
         "register": {
           "level": "日常口语",
-          "explanation": "最日常的基础词，口语书面都用；美国称体重用 pounds（磅），诊所里常问 What's your weight?"
+          "explanation": "最日常的基础词，口语书面都用；美国以 pounds（磅）计重，诊所里常问 What's your weight?"
         },
         "americanEnglish": {
           "status": "shared",

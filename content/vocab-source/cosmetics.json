@@ -1,0 +1,1033 @@
+{
+  "id": "cosmetics",
+  "accent": "rose",
+  "theme": "化妆品",
+  "themeEn": "Cosmetics",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ad8151c000000002b01fe45?type=video&xsec_token=ABWs_qra6e8nI6d05DD0YG09Svv9OW7LJdonXeD5EhEvI=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|化妆品的英语词汇",
+  "description": "本主题海报为 AI 生成：个别释义汉字错置、标音层多处失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "sunscreen",
+      "chinese": "防晒霜",
+      "ipa": "ˈsʌnˌskrin",
+      "image": "vocab/cosmetics/01.webp",
+      "analysis": {
+        "sense": "A cream or lotion put on the skin to protect it from the sun's rays.",
+        "definition": "A topical product applied to skin to absorb or reflect ultraviolet radiation and prevent sunburn; labeled with an SPF rating.",
+        "examples": [
+          "Put on sunscreen before you go to the beach.",
+          "This sunscreen doesn't leave a white cast."
+        ],
+        "forms": [
+          "sunscreens"
+        ],
+        "wordFamily": [
+          {
+            "word": "sun",
+            "pos": "noun",
+            "chinese": "太阳"
+          },
+          {
+            "word": "screen",
+            "pos": "noun",
+            "chinese": "屏障；屏幕"
+          }
+        ],
+        "synonyms": [
+          "sunblock"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sun（太阳）+ screen（屏障）的复合词，20 世纪中期随防晒产品普及定型：给皮肤挡太阳的一层屏障，就是防晒霜。",
+        "mnemonic": "sun（太阳）+ screen（屏障）：挡在皮肤和太阳之间，就是防晒霜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'sunscreen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；SPF 30 sunscreen 是美国货架上的固定标示法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国海滩与户外用品区 sunscreen 是核心品类。",
+          "evidence": [
+            "美国产品标签 SPF 50 sunscreen",
+            "wear sunscreen 是日常固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsʌn ˌskrin",
+          "fastIpa": "ˈsʌnˌskrin",
+          "notes": "重音在 sun，screen 带次重音；sun 的 u 读 /ʌ/，screen 读 /skrin/。"
+        },
+        "usageNotes": "海报标音把词尾写成长音，标准美式为 ˈsʌnˌskrin。sunblock 是近义说法，日常两者可互换。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "lipstick",
+      "chinese": "口红",
+      "ipa": "ˈlɪpˌstɪk",
+      "image": "vocab/cosmetics/02.webp",
+      "analysis": {
+        "sense": "A colored cosmetic in stick form, applied to the lips.",
+        "definition": "A waxy, pigmented cosmetic shaped into a stick in a twist-up tube, used to color and moisturize the lips.",
+        "examples": [
+          "She reapplied her lipstick after lunch.",
+          "That red lipstick suits you."
+        ],
+        "forms": [
+          "lipsticks"
+        ],
+        "wordFamily": [
+          {
+            "word": "lip",
+            "pos": "noun",
+            "chinese": "嘴唇"
+          },
+          {
+            "word": "stick",
+            "pos": "noun",
+            "chinese": "棒；条"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lip gloss"
+        ],
+        "history": "lip（嘴唇）+ stick（棒）的复合词，19 世纪末随管状口红的发明定型：给嘴唇上色的那根棒，就是口红。",
+        "mnemonic": "lip（唇）+ stick（棒）：涂嘴唇的色棒，就是口红。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lipstick' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；matte lipstick、red lipstick 是常见搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆柜台 lipstick 是核心品类。",
+          "evidence": [
+            "美国美妆品类 matte lipstick",
+            "wear lipstick 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪp ˌstɪk",
+          "fastIpa": "ˈlɪpˌstɪk",
+          "notes": "重音在 lip，stick 带次重音；两个 i 都是短音 /ɪ/。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 ˈlɪpˌstɪk。口红管身拧出膏体，液体唇釉则说 liquid lipstick。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "foundation",
+      "chinese": "粉底",
+      "ipa": "faʊnˈdeɪʃən",
+      "image": "vocab/cosmetics/03.webp",
+      "analysis": {
+        "sense": "A skin-colored cream or liquid applied to the face as a base for makeup.",
+        "definition": "A tinted cosmetic applied over the whole face to even out skin tone and create a smooth base under other makeup; sold in liquid, cream, and powder forms.",
+        "examples": [
+          "She blends foundation with a sponge.",
+          "This foundation matches my skin tone."
+        ],
+        "forms": [
+          "foundations"
+        ],
+        "wordFamily": [
+          {
+            "word": "found",
+            "pos": "verb",
+            "chinese": "创立；建立"
+          },
+          {
+            "word": "fundamental",
+            "pos": "adjective",
+            "chinese": "根本的；基础的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "fountain"
+        ],
+        "history": "源自拉丁语 fundatio（打地基）：粉底是整个妆面的『地基』，先铺平肤色，后面的彩妆才立得住。",
+        "mnemonic": "foundation 本义是地基：妆先打地基，就是粉底。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'foundation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；liquid foundation、full-coverage foundation 按质地和遮瑕力细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆店 foundation 按色号和肤质陈列。",
+          "evidence": [
+            "美国美妆说法 shade match 指选粉底色号",
+            "full-coverage foundation 是固定品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "faʊn ˈdeɪ ʃən",
+          "fastIpa": "faʊnˈdeɪʃən",
+          "notes": "重音在第二音节；foun 读 /faʊn/，da 读 /deɪ/，tion 弱读 /ʃən/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 faʊnˈdeɪʃən。foundation 还指建筑地基和基金会，靠语境区分。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "serum",
+      "chinese": "精华液",
+      "ipa": "ˈsɪrəm",
+      "image": "vocab/cosmetics/04.webp",
+      "analysis": {
+        "sense": "A concentrated liquid skincare product applied in small amounts to treat specific skin concerns.",
+        "definition": "A lightweight, concentrated treatment with active ingredients such as vitamin C or hyaluronic acid, applied in a few drops before moisturizer.",
+        "examples": [
+          "She applies vitamin C serum every morning.",
+          "A few drops of serum go a long way."
+        ],
+        "forms": [
+          "serums",
+          "sera"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "serious"
+        ],
+        "history": "源自拉丁语 serum（乳清、浆液）：医学里指血清，护肤借用这个名字，强调高浓度、少量滴用的精华质地。",
+        "mnemonic": "serum 原是血清：借名护肤，强调高浓度小瓶精华。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'serum' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "护肤日常词；vitamin C serum、hyaluronic acid serum 按成分命名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国护肤货架 serum 是独立品类。",
+          "evidence": [
+            "美国护肤品类 vitamin C serum",
+            "apply serum 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɪ rəm",
+          "fastIpa": "ˈsɪrəm",
+          "notes": "重音在第一音节；se 读 /sɪ/，rum 弱读 /rəm/，共两个音节。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈsɪrəm。serum 一次只用几滴，涂在保湿霜之前。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "mascara",
+      "chinese": "睫毛膏",
+      "ipa": "mæˈskærə",
+      "image": "vocab/cosmetics/05.webp",
+      "analysis": {
+        "sense": "A cosmetic applied with a small brush to darken and thicken the eyelashes.",
+        "definition": "A pigmented cosmetic, usually black or brown, brushed onto the eyelashes to make them look darker, longer, and thicker.",
+        "examples": [
+          "She put on mascara before the party.",
+          "This mascara doesn't smudge."
+        ],
+        "forms": [
+          "mascaras"
+        ],
+        "wordFamily": [
+          {
+            "word": "mask",
+            "pos": "noun",
+            "chinese": "面具；面膜"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "massacre"
+        ],
+        "history": "来源说法不一，多认为经意大利语 maschera 或西班牙语 máscara（面具）而来：给睫毛『戴面具』上色，是帮助记词的画面，不必当作确切词源。",
+        "mnemonic": "mascara 和 mask 是亲戚：给睫毛戴一层面具，就是睫毛膏。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'mascara' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；waterproof mascara、volumizing mascara 按功效细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 mascara 是核心品类。",
+          "evidence": [
+            "美国美妆品类 waterproof mascara",
+            "apply mascara 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mæ ˈskæ rə",
+          "fastIpa": "mæˈskærə",
+          "notes": "重音在第二音节；两个 a 都读 /æ/，词尾弱读 /rə/。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 mæˈskærə。⚠️ massacre（屠杀）与 mascara 形近音近，别读混。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "moisturizer",
+      "chinese": "保湿霜",
+      "ipa": "ˈmɔɪstʃəˌraɪzɚ",
+      "image": "vocab/cosmetics/06.webp",
+      "analysis": {
+        "sense": "A cream or lotion applied to the skin to keep it soft and prevent dryness.",
+        "definition": "A skincare product that hydrates the skin and locks in moisture, applied after cleansing and serum, in cream, lotion, or gel form.",
+        "examples": [
+          "She uses moisturizer twice a day.",
+          "This moisturizer is good for dry skin."
+        ],
+        "forms": [
+          "moisturizers"
+        ],
+        "wordFamily": [
+          {
+            "word": "moisture",
+            "pos": "noun",
+            "chinese": "水分；湿气"
+          },
+          {
+            "word": "moisturize",
+            "pos": "verb",
+            "chinese": "保湿；滋润"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 moist（湿润）加 -izer：让皮肤保持湿润的东西，就是保湿霜；美式拼 moisturizer，英式拼 moisturiser。",
+        "mnemonic": "moist（湿润）+ izer：给皮肤补水锁水的，就是保湿霜。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'moisturizer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；daily moisturizer、tinted moisturizer 是常见品类。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "moisturizer 是美式拼写（z），英国拼 moisturiser（s）。",
+          "evidence": [
+            "美国护肤品标签拼写 moisturizer",
+            "daily moisturizer 是固定品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɔɪs tʃə ˌraɪ zɚ",
+          "fastIpa": "ˈmɔɪstʃəˌraɪzɚ",
+          "notes": "重音在第一音节；mois 读 /mɔɪs/，tur 弱读 /tʃə/，izer 读 /ˌraɪzɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈmɔɪstʃəˌraɪzɚ。⚠️ 美式拼 moisturizer 带 z，英式拼 moisturiser 带 s。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "eyeliner",
+      "chinese": "眼线笔",
+      "ipa": "ˈaɪˌlaɪnɚ",
+      "image": "vocab/cosmetics/07.webp",
+      "analysis": {
+        "sense": "A cosmetic used to draw a line along the edge of the eyelids.",
+        "definition": "A pencil, liquid, or gel cosmetic used to outline the eyes along the lash line, making them appear larger and more defined.",
+        "examples": [
+          "She drew a wing with liquid eyeliner.",
+          "This eyeliner stays on all day."
+        ],
+        "forms": [
+          "eyeliners"
+        ],
+        "wordFamily": [
+          {
+            "word": "eye",
+            "pos": "noun",
+            "chinese": "眼睛"
+          },
+          {
+            "word": "line",
+            "pos": "noun",
+            "chinese": "线条"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "eye（眼睛）+ liner（勾线工具）的复合词：沿着眼睑边缘勾一条线，就是眼线笔的全部工作。",
+        "mnemonic": "eye（眼）+ liner（勾线）：给眼睛勾边，就是眼线笔。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'eyeliner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；liquid eyeliner、pencil eyeliner、gel eyeliner 按质地细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 eyeliner 按质地陈列。",
+          "evidence": [
+            "美国美妆品类 liquid eyeliner",
+            "winged eyeliner 是固定妆容说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈaɪ ˌlaɪ nɚ",
+          "fastIpa": "ˈaɪˌlaɪnɚ",
+          "notes": "重音在 eye，liner 带次重音；两个双元音都是 /aɪ/，词尾弱读儿化 /nɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈaɪˌlaɪnɚ。画眼尾上扬的 wing 是美式妆容的标志性画法。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "toner",
+      "chinese": "爽肤水",
+      "ipa": "ˈtoʊnɚ",
+      "image": "vocab/cosmetics/08.webp",
+      "analysis": {
+        "sense": "A liquid applied to the face after cleansing to refresh the skin and prepare it for moisturizer.",
+        "definition": "A watery skincare liquid swept or patted over the face after washing, used to remove residue, rebalance the skin, and prep it for serum and moisturizer.",
+        "examples": [
+          "She pats toner on with a cotton pad.",
+          "This toner is alcohol-free."
+        ],
+        "forms": [
+          "toners"
+        ],
+        "wordFamily": [
+          {
+            "word": "tone",
+            "pos": "verb",
+            "chinese": "使紧致；调理"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "tuner"
+        ],
+        "history": "源自 tone（调理、使紧致）：早期爽肤水主打收敛紧致，名字由此而来；如今多为补水调理型。",
+        "mnemonic": "toner 来自 tone（调理）：洁面后调理皮肤的那瓶水，就是爽肤水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'toner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "护肤日常词；hydrating toner、exfoliating toner 按功效细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国护肤流程里 toner 是洁面后的固定一步。",
+          "evidence": [
+            "美国护肤说法 alcohol-free toner",
+            "apply toner 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtoʊ nɚ",
+          "fastIpa": "ˈtoʊnɚ",
+          "notes": "重音在第一音节；to 读双元音 /toʊ/，ner 弱读儿化 /nɚ/。"
+        },
+        "usageNotes": "海报标音把双元音写成 oo，应按美式重标 ˈtoʊnɚ。toner 还指打印机墨粉，靠语境区分。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "blush",
+      "chinese": "腮红",
+      "ipa": "blʌʃ",
+      "image": "vocab/cosmetics/09.webp",
+      "analysis": {
+        "sense": "A pink or red cosmetic applied to the cheeks to give them color.",
+        "definition": "A powder, cream, or liquid cosmetic brushed onto the apples of the cheeks to add a healthy flush of color; the name comes from the natural reddening of the cheeks.",
+        "examples": [
+          "She dabbed blush on her cheeks.",
+          "That peach blush looks natural."
+        ],
+        "forms": [
+          "blushes"
+        ],
+        "wordFamily": [
+          {
+            "word": "blusher",
+            "pos": "noun",
+            "chinese": "腮红（英式说法）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "brush",
+          "flush"
+        ],
+        "history": "源自古英语 blyscan（发红、发亮），与 blaze（火焰）同源：腮红就是把自然脸红的那抹红，人为刷到脸颊上。",
+        "mnemonic": "blush 本义脸红：把脸红的颜色刷上脸颊，就是腮红。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'blush' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；powder blush、cream blush 按质地细分，色号多以 peach、rose 命名。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 blush 指腮红，英国也常用 blusher。",
+          "evidence": [
+            "美国美妆品类 cream blush",
+            "apply blush 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blʌʃ",
+          "fastIpa": "blʌʃ",
+          "notes": "只有一个音节；u 读 /ʌ/，sh 读 /ʃ/，别和 brush 混读。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 blʌʃ。与《社恐》主题的 blush（脸红）同词不同义：这里是刷在脸颊上的腮红产品。英国也把腮红叫 blusher。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "cleanser",
+      "chinese": "洁面乳",
+      "ipa": "ˈklɛnzɚ",
+      "image": "vocab/cosmetics/10.webp",
+      "analysis": {
+        "sense": "A product used to wash the face and remove dirt, oil, and makeup.",
+        "definition": "A facial washing product, usually a gel, foam, or cream, that removes dirt, oil, and makeup without the harshness of regular soap.",
+        "examples": [
+          "She washes her face with a gentle cleanser.",
+          "This cleanser doesn't dry out my skin."
+        ],
+        "forms": [
+          "cleansers"
+        ],
+        "wordFamily": [
+          {
+            "word": "cleanse",
+            "pos": "verb",
+            "chinese": "清洁"
+          },
+          {
+            "word": "clean",
+            "pos": "adjective",
+            "chinese": "干净的"
+          }
+        ],
+        "synonyms": [
+          "face wash"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "cleaner"
+        ],
+        "history": "源自 cleanse（清洁）加 -er：专门负责清洁面部的产品，就是洁面乳；与 household cleaner（家用清洁剂）分工不同。",
+        "mnemonic": "cleanse（清洁）+ er：洗脸专用的清洁产品，就是洁面乳。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'cleanser' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "护肤日常词；gentle cleanser、foaming cleanser 按质地和肤质细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国护肤货架 cleanser 专指洁面产品。",
+          "evidence": [
+            "美国护肤品类 gentle cleanser",
+            "face wash 是美式同义说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈklɛn zɚ",
+          "fastIpa": "ˈklɛnzɚ",
+          "notes": "重音在第一音节；e 读短音 /ɛ/，ser 弱读儿化 /zɚ/，s 读浊音 /z/。"
+        },
+        "usageNotes": "海报标音方向对，标准美式为 ˈklɛnzɚ。⚠️ cleaner 多指家用清洁剂，洗脸的产品说 cleanser 或 face wash。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "eyeshadow",
+      "chinese": "眼影",
+      "ipa": "ˈaɪˌʃædoʊ",
+      "image": "vocab/cosmetics/11.webp",
+      "analysis": {
+        "sense": "A colored cosmetic applied to the eyelids to add color and depth.",
+        "definition": "A pigmented powder or cream applied to the eyelids and brow bone, sold in palettes of many shades to create looks from natural to dramatic.",
+        "examples": [
+          "She blended brown eyeshadow into the crease.",
+          "That eyeshadow palette has twelve shades."
+        ],
+        "forms": [
+          "eyeshadows"
+        ],
+        "wordFamily": [
+          {
+            "word": "eye",
+            "pos": "noun",
+            "chinese": "眼睛"
+          },
+          {
+            "word": "shadow",
+            "pos": "noun",
+            "chinese": "阴影；影子"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "eye（眼睛）+ shadow（阴影）的复合词：给眼睑打上一层有色『阴影』，让眼睛显得深邃，就是眼影。",
+        "mnemonic": "eye（眼）+ shadow（影）：给眼皮打阴影，就是眼影。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'eyeshadow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；eyeshadow palette（眼影盘）是美国美妆店的核心品类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 eyeshadow 多以 palette 形式出售。",
+          "evidence": [
+            "美国美妆品类 eyeshadow palette",
+            "blend eyeshadow 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈaɪ ˌʃæ doʊ",
+          "fastIpa": "ˈaɪˌʃædoʊ",
+          "notes": "重音在 eye，shadow 带次重音；sha 读 /ʃæ/，dow 读 /doʊ/。"
+        },
+        "usageNotes": "海报标音把词尾写成 oo，应按美式重标 ˈaɪˌʃædoʊ。眼影盘在美国叫 eyeshadow palette。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "brow pencil",
+      "chinese": "眉笔",
+      "ipa": "ˈbraʊ ˌpɛnsəl",
+      "image": "vocab/cosmetics/12.webp",
+      "analysis": {
+        "sense": "A pencil-shaped cosmetic used to fill in and shape the eyebrows.",
+        "definition": "A slim cosmetic pencil for drawing hair-like strokes through the brows, filling sparse areas and defining their shape; often with a spoolie brush on the other end.",
+        "examples": [
+          "She filled in her brows with a brow pencil.",
+          "This brow pencil matches my hair color."
+        ],
+        "forms": [
+          "brow pencils"
+        ],
+        "wordFamily": [
+          {
+            "word": "brow",
+            "pos": "noun",
+            "chinese": "眉毛；额头"
+          },
+          {
+            "word": "eyebrow",
+            "pos": "noun",
+            "chinese": "眉毛"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "brow（眉）+ pencil（笔）的复合词：形状像铅笔、专画眉毛，就是眉笔；brow 是 eyebrow 的日常简称。",
+        "mnemonic": "brow（眉）+ pencil（笔）：画眉毛的笔，就是眉笔。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'brow pencil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；美国美妆里 brow 单独就指眉毛，如 brow gel（眉胶）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 brow pencil 多带螺旋刷头。",
+          "evidence": [
+            "美国美妆品类 brow pencil",
+            "fill in your brows 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbraʊ ˌpɛn səl",
+          "fastIpa": "ˈbraʊ ˌpɛnsəl",
+          "notes": "重音在 brow，pencil 带次重音；brow 读双元音 /braʊ/，cil 弱读 /səl/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈbraʊˌpɛnsəl。brow 是 eyebrow 的简称，美妆语境里单独用。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "concealer",
+      "chinese": "遮瑕膏",
+      "ipa": "kənˈsilɚ",
+      "image": "vocab/cosmetics/13.webp",
+      "analysis": {
+        "sense": "A thick cosmetic used to cover dark circles, blemishes, and other imperfections.",
+        "definition": "A highly pigmented cream or liquid, thicker than foundation, dabbed onto dark circles, spots, and redness to hide them and even out the skin.",
+        "examples": [
+          "She dabbed concealer under her eyes.",
+          "This concealer covers redness well."
+        ],
+        "forms": [
+          "concealers"
+        ],
+        "wordFamily": [
+          {
+            "word": "conceal",
+            "pos": "verb",
+            "chinese": "隐藏；遮盖"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 conceal（隐藏）加 -er：专门负责把黑眼圈、痘印『藏起来』的产品，就是遮瑕膏。",
+        "mnemonic": "conceal（隐藏）+ er：把瑕疵藏起来的，就是遮瑕膏。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'concealer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；under-eye concealer、color corrector 按用途细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 concealer 是底妆核心品类。",
+          "evidence": [
+            "美国美妆说法 under-eye concealer",
+            "dab on concealer 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kən ˈsi lɚ",
+          "fastIpa": "kənˈsilɚ",
+          "notes": "重音在第二音节；con 弱读 /kən/，ceal 读 /sil/，ler 弱读儿化 /lɚ/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『速瑕膏』是错字，应订正为『遮瑕膏』。海报标音字形失真，应按美式重标 kənˈsilɚ。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "lip liner",
+      "chinese": "唇线笔",
+      "ipa": "ˈlɪp ˌlaɪnɚ",
+      "image": "vocab/cosmetics/14.webp",
+      "analysis": {
+        "sense": "A pencil used to outline the lips before applying lipstick.",
+        "definition": "A firm cosmetic pencil drawn around the edge of the lips to define their shape, prevent lipstick from bleeding, and make color last longer.",
+        "examples": [
+          "She outlined her lips with lip liner.",
+          "Lip liner keeps lipstick from feathering."
+        ],
+        "forms": [
+          "lip liners"
+        ],
+        "wordFamily": [
+          {
+            "word": "lip",
+            "pos": "noun",
+            "chinese": "嘴唇"
+          },
+          {
+            "word": "line",
+            "pos": "verb",
+            "chinese": "勾边；画线"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "eyeliner"
+        ],
+        "history": "lip（唇）+ liner（勾线工具）的复合词：先给嘴唇勾一圈边，再填口红，就是唇线笔的工作顺序。",
+        "mnemonic": "lip（唇）+ liner（勾线）：给嘴唇勾边，就是唇线笔。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lip liner' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；常与同色系 lipstick 搭配出售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 lip liner 与 lipstick 相邻陈列。",
+          "evidence": [
+            "美国美妆搭配 lip liner and lipstick",
+            "outline your lips 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪp ˌlaɪ nɚ",
+          "fastIpa": "ˈlɪp ˌlaɪnɚ",
+          "notes": "重音在 lip，liner 带次重音；lip 的 i 是短音 /ɪ/，liner 读 /laɪnɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈlɪpˌlaɪnɚ。唇线笔先勾边、口红后填色，顺序别反。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "powder",
+      "chinese": "散粉",
+      "ipa": "ˈpaʊdɚ",
+      "image": "vocab/cosmetics/15.webp",
+      "analysis": {
+        "sense": "A fine, loose cosmetic powder dusted over makeup to set it and reduce shine.",
+        "definition": "A finely milled loose or pressed powder applied over foundation to set makeup, absorb oil, and give a matte finish; also called setting powder.",
+        "examples": [
+          "She set her makeup with loose powder.",
+          "This powder controls shine all day."
+        ],
+        "forms": [
+          "powders"
+        ],
+        "wordFamily": [
+          {
+            "word": "powdery",
+            "pos": "adjective",
+            "chinese": "粉状的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "power"
+        ],
+        "history": "源自拉丁语 pulvis（灰尘、粉末），经古法语 poudre 进入英语；美妆借用本义，指细到像灰的定妆粉。",
+        "mnemonic": "powder 本义是细粉：扑在妆面上定妆控油，就是散粉。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；loose powder 是散粉，pressed powder 是粉饼，setting powder 是定妆粉总称。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 powder 指散粉或粉饼类定妆产品。",
+          "evidence": [
+            "美国美妆品类 loose powder",
+            "set your makeup with powder 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpaʊ dɚ",
+          "fastIpa": "ˈpaʊdɚ",
+          "notes": "重音在第一音节；pow 读双元音 /paʊ/，der 弱读儿化 /dɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈpaʊdɚ。与《药店》主题的 powder（粉末、药粉）同词不同义：这里专指扑脸定妆的散粉。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "lip gloss",
+      "chinese": "唇彩",
+      "ipa": "ˈlɪp ˌɡlɑs",
+      "image": "vocab/cosmetics/16.webp",
+      "analysis": {
+        "sense": "A shiny liquid cosmetic applied to the lips for gloss and light color.",
+        "definition": "A glossy liquid or gel lip product, usually sheer and shiny, applied with a wand to give lips shine and a hint of color without the opacity of lipstick.",
+        "examples": [
+          "She swiped on some lip gloss.",
+          "This lip gloss isn't sticky."
+        ],
+        "forms": [
+          "lip glosses"
+        ],
+        "wordFamily": [
+          {
+            "word": "lip",
+            "pos": "noun",
+            "chinese": "嘴唇"
+          },
+          {
+            "word": "gloss",
+            "pos": "noun",
+            "chinese": "光泽"
+          },
+          {
+            "word": "glossy",
+            "pos": "adjective",
+            "chinese": "有光泽的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lipstick"
+        ],
+        "history": "lip（唇）+ gloss（光泽）的复合词：不追求遮盖力、专给嘴唇加一层光泽，就是唇彩与口红的分工。",
+        "mnemonic": "lip（唇）+ gloss（光泽）：给嘴唇加光泽的，就是唇彩。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'lip gloss' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；clear lip gloss、tinted lip gloss 按颜色细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 lip gloss 多为刷头管装。",
+          "evidence": [
+            "美国美妆品类 tinted lip gloss",
+            "swipe on lip gloss 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪp ˌɡlɑs",
+          "fastIpa": "ˈlɪp ˌɡlɑs",
+          "notes": "重音在 lip，gloss 带次重音；gloss 的 o 读 /ɑ/ 张大嘴，词尾 s 是清音。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈlɪpˌɡlɑs。唇彩重光泽、口红重遮盖，选购时别混。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "highlighter",
+      "chinese": "高光",
+      "ipa": "ˈhaɪˌlaɪtɚ",
+      "image": "vocab/cosmetics/17.webp",
+      "analysis": {
+        "sense": "A shimmery cosmetic applied to the high points of the face to catch the light.",
+        "definition": "A light-reflecting powder, cream, or liquid dabbed on cheekbones, brow bones, and the bridge of the nose to create a glowing, lifted effect.",
+        "examples": [
+          "She swept highlighter over her cheekbones.",
+          "This highlighter gives a natural glow."
+        ],
+        "forms": [
+          "highlighters"
+        ],
+        "wordFamily": [
+          {
+            "word": "highlight",
+            "pos": "verb",
+            "chinese": "强调；突出"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 highlight（突出、打亮）加 -er：荧光笔把文字打亮，高光粉把脸颊高点打亮，同一个画面。",
+        "mnemonic": "highlighter 原是荧光笔：把脸颊高点打亮，就是高光。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'highlighter' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；powder highlighter、liquid highlighter 按质地细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 highlighter 是面部彩妆核心品类。",
+          "evidence": [
+            "美国美妆品类 liquid highlighter",
+            "glow 是高光妆效的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhaɪ ˌlaɪ tɚ",
+          "fastIpa": "ˈhaɪˌlaɪtɚ",
+          "notes": "重音在第一音节，light 带次重音；两个双元音都是 /aɪ/，词尾弱读儿化 /tɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈhaɪˌlaɪtɚ。highlighter 还指荧光笔，靠语境区分。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "nail polish",
+      "chinese": "指甲油",
+      "ipa": "ˈneɪl ˌpɑlɪʃ",
+      "image": "vocab/cosmetics/18.webp",
+      "analysis": {
+        "sense": "A colored liquid painted on the nails to decorate and protect them.",
+        "definition": "A lacquer-like cosmetic brushed onto fingernails or toenails in countless colors and finishes, from glossy red to matte nude, often with base and top coats.",
+        "examples": [
+          "She painted her nails with red nail polish.",
+          "This nail polish dries fast."
+        ],
+        "forms": [
+          "nail polishes"
+        ],
+        "wordFamily": [
+          {
+            "word": "nail",
+            "pos": "noun",
+            "chinese": "指甲；钉子"
+          },
+          {
+            "word": "polish",
+            "pos": "verb",
+            "chinese": "抛光；擦亮"
+          }
+        ],
+        "synonyms": [
+          "nail lacquer"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "nail（指甲）+ polish（抛光）的复合词：给指甲上一层有色光泽，如同给表面抛光，就是指甲油。",
+        "mnemonic": "nail（指甲）+ polish（抛光）：给指甲抛光上色，就是指甲油。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'nail polish' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；gel polish 是凝胶甲油，top coat 是亮油封层。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国以 nail polish 为主；英国也常说 nail varnish。",
+          "evidence": [
+            "美国美甲品类 gel nail polish",
+            "paint your nails 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈneɪl ˌpɑ lɪʃ",
+          "fastIpa": "ˈneɪl ˌpɑlɪʃ",
+          "notes": "重音在 nail，polish 带次重音；nail 读 /neɪl/，polish 的 o 读 /ɑ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈneɪlˌpɑlɪʃ。英国也把指甲油叫 nail varnish，美国以 nail polish 为主。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "primer",
+      "chinese": "妆前乳",
+      "ipa": "ˈpraɪmɚ",
+      "image": "vocab/cosmetics/19.webp",
+      "analysis": {
+        "sense": "A base product applied before foundation to smooth the skin and help makeup last longer.",
+        "definition": "A preparatory layer smoothed over moisturizer and under foundation to blur pores, control oil, and extend makeup wear; the makeup sense of a word that also means a first coat of paint.",
+        "examples": [
+          "She applies primer before foundation.",
+          "This primer blurs pores."
+        ],
+        "forms": [
+          "primers"
+        ],
+        "wordFamily": [
+          {
+            "word": "prime",
+            "pos": "verb",
+            "chinese": "使做好准备；打底"
+          },
+          {
+            "word": "primary",
+            "pos": "adjective",
+            "chinese": "首要的；初级的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "primary"
+        ],
+        "history": "源自拉丁语 primus（第一）：油漆的第一层底漆叫 primer，美妆借用同一逻辑——妆面的第一层打底，就是妆前乳。",
+        "mnemonic": "primer 本义是第一层：妆的第一层打底，就是妆前乳。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about cosmetics showing the English word 'primer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词；pore-filling primer、hydrating primer 按功效细分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国美妆区 primer 是底妆第一步。",
+          "evidence": [
+            "美国美妆说法 primer before foundation",
+            "makeup primer 是固定品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpraɪ mɚ",
+          "fastIpa": "ˈpraɪmɚ",
+          "notes": "重音在第一音节；pri 读双元音 /praɪ/，mer 弱读儿化 /mɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，应按美式重标 ˈpraɪmɚ。primer 还指油漆底漆，读音相同；指入门读物时读 /ˈprɪmɚ/。"
+      }
+    }
+  ]
+}

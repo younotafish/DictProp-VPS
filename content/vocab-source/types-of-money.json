@@ -1,0 +1,1076 @@
+{
+  "id": "types-of-money",
+  "accent": "amber",
+  "theme": "各种钱",
+  "themeEn": "Types of Money",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b00f239000000002a01d3af?type=video&xsec_token=ABqneS2V1aQQpzMV4RKiqRx6XSMti-bH34l27GaQZErkk=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种钱的英语词汇",
+  "description": "本主题海报为 AI 生成：个别释义汉字错置、标音层多处失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "tax",
+      "chinese": "税",
+      "ipa": "tæks",
+      "image": "vocab/types-of-money/01.webp",
+      "analysis": {
+        "sense": "Money people and businesses must pay to the government.",
+        "definition": "Money charged by a government on income, sales, property, and other things, used to pay for public services.",
+        "examples": [
+          "Sales tax is added at the register.",
+          "He files his taxes every April."
+        ],
+        "forms": [
+          "taxes"
+        ],
+        "wordFamily": [
+          {
+            "word": "tax return",
+            "pos": "noun",
+            "chinese": "报税表"
+          },
+          {
+            "word": "income tax",
+            "pos": "noun",
+            "chinese": "所得税"
+          },
+          {
+            "word": "sales tax",
+            "pos": "noun",
+            "chinese": "销售税"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 taxare（评估、估价）。先评估你值多少、赚多少，再按比例征收，tax 从『估价』变成了『税』。",
+        "mnemonic": "tax 先『评估』后征收：政府估完你的收入，再收走一笔，就是税。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'tax' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与正式都用；美国 sales tax（销售税）结账时另加，标价不含税。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国每年四月 tax season（报税季）是全民话题。",
+          "evidence": [
+            "美国结账小票 sales tax 单独一行",
+            "tax return 是美国报税固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tæks",
+          "fastIpa": "tæks",
+          "notes": "单音节 /tæks/，元音 /æ/ 嘴张大，词尾 /ks/ 两个音都要发清。"
+        },
+        "usageNotes": "海报标音把元音标错，标准美式读作 tæks。⚠️ 美国标价通常不含 sales tax，结账才加；file your taxes 是『报税』，tax refund 是退税。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "money",
+      "chinese": "钱",
+      "ipa": "ˈmʌni",
+      "image": "vocab/types-of-money/02.webp",
+      "analysis": {
+        "sense": "Coins and bills used to buy things, or wealth in general.",
+        "definition": "The medium of exchange in the form of coins and bills, and more broadly the funds a person has available to spend or save.",
+        "examples": [
+          "How much money do you need?",
+          "Money doesn't grow on trees."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "money order",
+            "pos": "noun",
+            "chinese": "汇票"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 Moneta，罗马女神朱诺的称号，她的神庙旁就是铸币厂。铸币的地方叫 Moneta，铸出来的钱就叫 money，mint（铸币厂）也同源。",
+        "mnemonic": "money 来自女神神庙旁的铸币厂：钱在神庙边上铸出来，名字就沾了神光。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'money' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最日常的词；通常不可数，日常不说 a money；moneys、monies 只在法律、金融正式文本里偶见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；make money、save money 是日常核心搭配。",
+          "evidence": [
+            "make money 是日常口语高频搭配",
+            "money order 是美国邮局汇款方式"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmʌ ni",
+          "fastIpa": "ˈmʌni",
+          "notes": "重音在第一音节，元音 /ʌ/ 短促，别读成『马尼』的长音。"
+        },
+        "usageNotes": "海报标音方向对，标准美式读作 ˈmʌni。⚠️ money 不可数：much money、a lot of money。俚语 dough、bucks 指钱属俚语层级（bucks 只数美元张数），正式场合用 money。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "cash",
+      "chinese": "现金",
+      "ipa": "kæʃ",
+      "image": "vocab/types-of-money/03.webp",
+      "analysis": {
+        "sense": "Money in the form of bills and coins, not checks or cards.",
+        "definition": "Physical money — bills and coins — as opposed to money paid by card, check, or bank transfer.",
+        "examples": [
+          "Do you take cash or card?",
+          "He paid in cash."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "cashier",
+            "pos": "noun",
+            "chinese": "收银员"
+          },
+          {
+            "word": "cash register",
+            "pos": "noun",
+            "chinese": "收银机"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自法语 caisse（钱箱），再往上是意大利语 cassa（箱子）。先指装钱的箱子，后来指箱子里的现钱本身。",
+        "mnemonic": "cash 的祖先是『钱箱』：箱子里的现钞，就是 cash。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'cash' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；pay in cash（付现金）、cash only（只收现金）是美国小店常见说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国小餐馆、农夫市场常挂 cash only。",
+          "evidence": [
+            "美国小店门口 cash only 牌子常见",
+            "pay in cash 是日常口语固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kæʃ",
+          "fastIpa": "kæʃ",
+          "notes": "单音节 /kæʃ/，元音 /æ/ 嘴张大，词尾是 /ʃ/ 不是 /tʃ/。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 kæʃ。⚠️ cash 不可数，不说 a cash；cash 与 credit 相对：pay cash 还是 put it on a credit card。俚语 dough 指钱属俚语层级，正式场合用 cash/money。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "coin",
+      "chinese": "硬币",
+      "ipa": "kɔɪn",
+      "image": "vocab/types-of-money/04.webp",
+      "analysis": {
+        "sense": "A small round piece of metal used as money.",
+        "definition": "A flat round piece of metal issued by a government as money, such as a quarter or a dime in the United States.",
+        "examples": [
+          "He dropped a coin into the tip jar.",
+          "I need coins for the parking meter."
+        ],
+        "forms": [
+          "coins"
+        ],
+        "wordFamily": [
+          {
+            "word": "coin",
+            "pos": "verb",
+            "chinese": "创造（新词）；铸币"
+          },
+          {
+            "word": "coin purse",
+            "pos": "noun",
+            "chinese": "零钱包"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 cuneus（楔子）。古代铸币的模具是楔形钢模，coin 先指模具，后来指压出来的硬币本身。",
+        "mnemonic": "coin 的祖先是铸币的楔形模具：模子压出来的圆片，就是硬币。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'coin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常词；美国硬币有 penny（1 分）、nickel（5 分）、dime（10 分）、quarter（25 分）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国停车咪表、洗衣房都说 coins。",
+          "evidence": [
+            "美国自助洗衣房 coin laundry 是固定说法",
+            "parking meter 投 coins 是日常场景"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kɔɪn",
+          "fastIpa": "kɔɪn",
+          "notes": "单音节，双元音 /ɔɪ/，别读成『康』。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 kɔɪn。⚠️ 零钱总称 change，coin 专指硬币本身：I need change for the bus（我要零钱坐车）。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "rent",
+      "chinese": "租金",
+      "ipa": "rɛnt",
+      "image": "vocab/types-of-money/05.webp",
+      "analysis": {
+        "sense": "Money paid regularly to live in a house or apartment you do not own.",
+        "definition": "A regular payment, usually monthly, made to a landlord for the use of a house, apartment, or other property.",
+        "examples": [
+          "Rent is due on the first of the month.",
+          "Their rent went up $200 this year."
+        ],
+        "forms": [
+          "rents"
+        ],
+        "wordFamily": [
+          {
+            "word": "rent",
+            "pos": "verb",
+            "chinese": "租；出租"
+          },
+          {
+            "word": "rental",
+            "pos": "adjective",
+            "chinese": "出租的；租赁的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 rente（收入、定期付款），再往上是拉丁语 reddere（交回）。定期『交回』给房东的那笔钱，就是租金。",
+        "mnemonic": "rent 是定期『交回去』的钱：每月交回房东手里，住他的房子。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'rent' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；美国租房 rent 每月一号到期，late fee 逾期费紧随其后。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房市场 rent 是核心词。",
+          "evidence": [
+            "美国租房广告 rent 标价是首要信息",
+            "rent is due 是房东催租固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɛnt",
+          "fastIpa": "rɛnt",
+          "notes": "单音节 /rɛnt/，词尾 /nt/ 要发清，别吞掉 t。"
+        },
+        "usageNotes": "海报标音方向对，标准美式写作 rɛnt。⚠️ rent 既是名词租金也是动词租：rent an apartment（租公寓）；房东叫 landlord，押金叫 security deposit。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "note",
+      "chinese": "纸币",
+      "ipa": "noʊt",
+      "image": "vocab/types-of-money/06.webp",
+      "analysis": {
+        "sense": "A piece of paper money, especially in British usage; Americans usually say bill.",
+        "definition": "Paper money issued by a bank or government. The word is standard in British English for bills; in the United States, bill is the everyday word.",
+        "examples": [
+          "He paid with a ten-pound note in London.",
+          "The Treasury reported strong demand for the $100 note."
+        ],
+        "forms": [
+          "notes"
+        ],
+        "wordFamily": [
+          {
+            "word": "banknote",
+            "pos": "noun",
+            "chinese": "纸币（正式说法）"
+          },
+          {
+            "word": "notebook",
+            "pos": "noun",
+            "chinese": "笔记本"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 nota（记号）。纸币本质是银行签发的『票据』，promissory note（本票）缩略成 note，后来在英国成了纸币的日常名。",
+        "mnemonic": "note 本义『记号、票据』：银行开的票据当钱花，英国人就叫它纸币。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'note' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "英国日常说 a £10 note；美国日常说 bill，note 指纸币只在正式金融语境（如 Federal Reserve note）出现。"
+        },
+        "americanEnglish": {
+          "status": "british-leaning",
+          "explanation": "纸币义以英国用法为主；美国真实用例是钞票上印的 Federal Reserve Note 和金融报道的 banknote，日常购物美国人说 bill 不说 note。",
+          "evidence": [
+            "美国钞票上印有 Federal Reserve Note 字样",
+            "金融报道 banknote 指各国纸币"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "noʊt",
+          "fastIpa": "noʊt",
+          "notes": "单音节，双元音 /oʊ/ 读满，别读成短促的『诺特』。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 noʊt。⚠️ 纸币义是英式日常说法，美国日常说 bill（a $20 bill），说 note 美国人多半理解成笔记/便条。note 在《音乐基础》主题里是『音符』，靠语境区分。 订单备注义见《送外卖》主题。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "loan",
+      "chinese": "贷款",
+      "ipa": "loʊn",
+      "image": "vocab/types-of-money/07.webp",
+      "analysis": {
+        "sense": "Money borrowed from a bank that must be paid back with interest.",
+        "definition": "An amount of money borrowed, usually from a bank, that is repaid over time, typically with interest added.",
+        "examples": [
+          "She took out a loan to buy a car.",
+          "His student loan payments start next month."
+        ],
+        "forms": [
+          "loans"
+        ],
+        "wordFamily": [
+          {
+            "word": "loan",
+            "pos": "verb",
+            "chinese": "借出（钱）"
+          },
+          {
+            "word": "borrower",
+            "pos": "noun",
+            "chinese": "借款人"
+          },
+          {
+            "word": "lender",
+            "pos": "noun",
+            "chinese": "贷款方；出借人"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lone"
+        ],
+        "history": "源自古诺斯语 lán（借出的东西）。维京人的词进入英语后专指借出的钱，borrow 是借入动作，loan 是借到的那笔钱。",
+        "mnemonic": "loan 是『借到的那笔钱』：borrow 是动作，loan 是到手的钱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'loan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与金融都用；student loan（学生贷款）、home loan（房贷）是美国生活核心词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国学生贷款、车贷都说 loan。",
+          "evidence": [
+            "student loan 是美国社会话题高频词",
+            "take out a loan 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "loʊn",
+          "fastIpa": "loʊn",
+          "notes": "单音节，双元音 /oʊ/ 读满，词尾 /n/ 别吞。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 loʊn。⚠️ borrow 是借入、lend 是借出、loan 是借到的钱：take out a loan（办贷款），pay off a loan（还清贷款）。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "dollar",
+      "chinese": "美元",
+      "ipa": "ˈdɑlɚ",
+      "image": "vocab/types-of-money/08.webp",
+      "analysis": {
+        "sense": "The unit of money used in the United States and several other countries.",
+        "definition": "The basic unit of currency in the United States, worth 100 cents; also the name of the currency unit in Canada, Australia, and other countries.",
+        "examples": [
+          "It costs twenty dollars.",
+          "The dollar rose against the euro today."
+        ],
+        "forms": [
+          "dollars"
+        ],
+        "wordFamily": [
+          {
+            "word": "dollar bill",
+            "pos": "noun",
+            "chinese": "美元钞票"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自德语 Taler（一种银币），得名于产银的 Joachimsthal（约阿希姆斯谷）。这个词随银币传遍欧洲，英语里拼成 dollar，后来成了美国货币名。",
+        "mnemonic": "dollar 的祖先是山谷里铸的银币 Taler，音近形近，一路传到美国。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'dollar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常与财经都用；口语里一美元常说 a buck（俚语层级，见用法说明），正式场合仍用 dollar。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美元是美国法定货币，dollar 也是加拿大、澳大利亚等国的货币单位名。",
+          "evidence": [
+            "美国价格标签与账单都以 dollars 计价",
+            "the U.S. dollar 是全球外汇报道的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɑ lɚ",
+          "fastIpa": "ˈdɑlɚ",
+          "notes": "重音在第一音节，第二音节是弱读的 /lɚ/ 带儿化，别把尾音读成清晰的『勒』。"
+        },
+        "usageNotes": "海报标音把首元音拉长、词尾也标错，标准美式读作 ˈdɑlɚ。符号是 $，写在数字前（$20）。⚠️ 口语俚语 buck 指一美元（twenty bucks = 二十美元），属日常俚语层级，正式写作不用。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "debt",
+      "chinese": "债务",
+      "ipa": "dɛt",
+      "image": "vocab/types-of-money/09.webp",
+      "analysis": {
+        "sense": "Money that you owe to a person, bank, or company and must pay back.",
+        "definition": "An amount of money owed to someone else, such as a loan balance or credit card balance that has to be repaid.",
+        "examples": [
+          "He is still paying off his student loan debt.",
+          "The company has very little debt."
+        ],
+        "forms": [
+          "debts"
+        ],
+        "wordFamily": [
+          {
+            "word": "debtor",
+            "pos": "noun",
+            "chinese": "债务人；欠债的人"
+          },
+          {
+            "word": "indebted",
+            "pos": "adjective",
+            "chinese": "欠债的；感激的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 debitum（欠下的东西）。拼写里的 b 是 16 世纪学者为显示拉丁词源硬加回去的，从来不发音，所以 debt 读作 /dɛt/。",
+        "mnemonic": "debt 里的 b 是『欠着不读』的字母——欠债的人连发音都省了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'debt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与财经都常用；in debt（负债中）、pay off debt（还清债务）是高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国个人理财语境里 credit card debt、student loan debt 天天出现。",
+          "evidence": [
+            "美国理财报道高频词 credit card debt",
+            "in debt 是日常口语固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɛt",
+          "fastIpa": "dɛt",
+          "notes": "单音节 /dɛt/，b 完全不发音，千万别读成『德布特』。"
+        },
+        "usageNotes": "海报标音方向对，标准美式写作 dɛt。⚠️ 海报中文误印『便务』，正确写法是『债务』。b 不发音；in debt 是『欠着债』，和 loan（借入的那笔贷款）角度不同。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "euro",
+      "chinese": "欧元",
+      "ipa": "ˈjʊroʊ",
+      "image": "vocab/types-of-money/10.webp",
+      "analysis": {
+        "sense": "The unit of money used in many countries of the European Union.",
+        "definition": "The official currency of the eurozone countries in Europe, introduced in 1999 and used as cash from 2002.",
+        "examples": [
+          "The hotel costs 120 euros a night.",
+          "She exchanged dollars for euros at the airport."
+        ],
+        "forms": [
+          "euros"
+        ],
+        "wordFamily": [
+          {
+            "word": "eurozone",
+            "pos": "noun",
+            "chinese": "欧元区"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "1995 年欧盟为统一货币定名时取 Europe 的词头造的新词，1999 年正式启用、2002 年纸币硬币流通，是货币史上少见的『先有名字、后有钱』。",
+        "mnemonic": "euro 就是 Europe 的头四个字母：欧洲的钱，名字直接截自欧洲。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'euro' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与旅行语境常用；符号 € 写在数字前或后各国习惯不一，英语文本多写 €120。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人去欧洲旅行、看汇率时都说 euros。",
+          "evidence": [
+            "美国机场兑换柜台标价含 euros",
+            "汇率报道 the euro fell 是固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈjʊ roʊ",
+          "fastIpa": "ˈjʊroʊ",
+          "notes": "重音在第一音节，开头是 /j/ 加 /ʊ/，别读成『欧罗』；词尾双元音 /oʊ/ 读满。"
+        },
+        "usageNotes": "海报标音首元音标错、词尾字形不规范，标准美式读作 ˈjʊroʊ。复数加 s：euros；符号 €。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "prize",
+      "chinese": "奖金/奖品",
+      "ipa": "praɪz",
+      "image": "vocab/types-of-money/11.webp",
+      "analysis": {
+        "sense": "Something won in a competition, game, or lottery.",
+        "definition": "Money or an object given to the winner of a competition, contest, or lottery, such as first prize or a cash prize.",
+        "examples": [
+          "She won first prize in the contest.",
+          "The lottery prize was ten million dollars."
+        ],
+        "forms": [
+          "prizes"
+        ],
+        "wordFamily": [
+          {
+            "word": "prize",
+            "pos": "verb",
+            "chinese": "珍视；高度重视"
+          },
+          {
+            "word": "prizewinner",
+            "pos": "noun",
+            "chinese": "获奖者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "price"
+        ],
+        "history": "与 price 同源，都来自拉丁语 pretium（价值）。中世纪拼写分家：price 管价格，prize 管奖赏，读音也分开。",
+        "mnemonic": "prize 和 price 是分家的兄弟：一个是赢来的奖，一个是标的价格。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'prize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与正式都用；win a prize、first prize 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国彩票、竞赛都说 prize。",
+          "evidence": [
+            "美国彩票 grand prize 是固定说法",
+            "Nobel Prize 是全球通用名称"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "praɪz",
+          "fastIpa": "praɪz",
+          "notes": "单音节，双元音 /aɪ/ 加浊音 /z/ 结尾，与 price 的清音 /s/ 相对。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 praɪz。⚠️ prize 词尾浊音 /z/、price 词尾清音 /s/，一字之差意思全变；prize 靠赢，bonus 靠雇主多发。 award 偏正式授予的奖项/荣誉（如 an award for bravery），prize 是竞赛、抽奖里赢来的奖金奖品，两者不完全等同。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "yuan",
+      "chinese": "人民币/元",
+      "ipa": "juˈɑn",
+      "image": "vocab/types-of-money/12.webp",
+      "analysis": {
+        "sense": "The unit of money used in China; the currency is the renminbi.",
+        "definition": "The basic unit of China's currency, the renminbi; one yuan is divided into ten jiao, and its symbol is ¥.",
+        "examples": [
+          "The meal cost eighty yuan.",
+          "The yuan strengthened against the dollar."
+        ],
+        "forms": [
+          "yuan"
+        ],
+        "wordFamily": [
+          {
+            "word": "renminbi",
+            "pos": "noun",
+            "chinese": "人民币（货币名称）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "来自中文『元』，本指圆形钱币，与日元 yen、韩元 won 同源。英语按拼音拼作 yuan，货币体系名 renminbi（人民币）也直接借入英语财经报道。",
+        "mnemonic": "yuan 就是拼音『元』：和 yen、won 一家，都是圆形钱币的后代。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'yuan' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与旅行语境常用；复数不加 s，eighty yuan 就是八十元。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国财经报道谈人民币汇率都说 yuan。",
+          "evidence": [
+            "美国财经新闻 the Chinese yuan 是固定说法",
+            "汇率牌价 USD/CNY 对应 yuan"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ju ˈɑn",
+          "fastIpa": "juˈɑn",
+          "notes": "两音节，重音在第二音节 /ɑn/，开头 /ju/ 像『由』，别读成『远』。"
+        },
+        "usageNotes": "海报标音方向对，标准美式读作 juˈɑn。⚠️ yuan 是单位『元』，renminbi 是货币名『人民币』；复数不变，符号 ¥ 与日元共用。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "allowance",
+      "chinese": "津贴",
+      "ipa": "əˈlaʊəns",
+      "image": "vocab/types-of-money/13.webp",
+      "analysis": {
+        "sense": "Money given regularly for a specific purpose, such as living expenses or a child's weekly spending money.",
+        "definition": "A sum of money given regularly for a particular purpose; in American families it often means the spending money parents give children, and in tax it means an amount you may deduct.",
+        "examples": [
+          "She gets a weekly allowance of ten dollars.",
+          "The job includes a travel allowance."
+        ],
+        "forms": [
+          "allowances"
+        ],
+        "wordFamily": [
+          {
+            "word": "allow",
+            "pos": "verb",
+            "chinese": "允许；给予"
+          },
+          {
+            "word": "allowable",
+            "pos": "adjective",
+            "chinese": "可扣除的；容许的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 allow（给予、拨给）加 -ance 构成，allow 源自古法语 alouer（分配、拨付）。定期『拨给』的一笔钱，就是津贴。",
+        "mnemonic": "allowance 是『拨给的钱』：allow 是拨付，定期拨到手的就是津贴。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'allowance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与正式都用；美国孩子零花钱就叫 allowance，税务里指可扣除额度。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国家庭给孩子 allowance 是常见育儿话题。",
+          "evidence": [
+            "美国育儿报道 kids' allowance 是固定话题",
+            "tax allowance 是报税常见概念"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈlaʊ əns",
+          "fastIpa": "əˈlaʊəns",
+          "notes": "重音在第二音节 /laʊ/，首尾音节都弱读，三音节 ə-ˈlaʊ-əns。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 əˈlaʊəns。⚠️ 美国日常 allowance 常指给孩子的零花钱，职场指津贴补贴，税务指扣除额度，靠语境区分。 行李限额义（baggage allowance）见《机场值机》主题，靠语境区分。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "yen",
+      "chinese": "日元",
+      "ipa": "jɛn",
+      "image": "vocab/types-of-money/14.webp",
+      "analysis": {
+        "sense": "The unit of money used in Japan.",
+        "definition": "The official currency of Japan; its symbol is ¥ and the plural form is also yen.",
+        "examples": [
+          "The ramen cost 900 yen.",
+          "The yen weakened against the dollar."
+        ],
+        "forms": [
+          "yen"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自日语『円』（en，圆）。1871 年日本仿西方币制发行圆形硬币定名 yen，英语按当时的发音拼写沿用至今；和人民币的『元』同源于圆形钱币。",
+        "mnemonic": "yen 和『元』是亲戚：都是圆形钱币得名，日语 en 传到英语成了 yen。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'yen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与旅行语境常用；复数不加 s，900 yen 就是九百日元。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人去日本旅行、看汇率都说 yen。",
+          "evidence": [
+            "美国汇率报道 the Japanese yen 是固定说法",
+            "赴日旅行价格都以 yen 计"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "jɛn",
+          "fastIpa": "jɛn",
+          "notes": "单音节 /jɛn/，开头 /j/ 是『耶』的起音，别读成『延』的长音。"
+        },
+        "usageNotes": "海报标音方向对，标准美式写作 jɛn。⚠️ 复数不变：1,000 yen，不写 yens。符号 ¥ 与人民币共用，靠语境区分。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "savings",
+      "chinese": "储蓄",
+      "ipa": "ˈseɪvɪŋz",
+      "image": "vocab/types-of-money/15.webp",
+      "analysis": {
+        "sense": "Money you have saved, usually in a bank account.",
+        "definition": "Money set aside and kept, typically in a savings account, rather than spent; the total amount a person has saved.",
+        "examples": [
+          "He put his savings into a high-yield account.",
+          "They used their savings for a down payment."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "save",
+            "pos": "verb",
+            "chinese": "存钱；节省；拯救"
+          },
+          {
+            "word": "savings account",
+            "pos": "noun",
+            "chinese": "储蓄账户"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 save（保存）加 -ing 再加 s 构成，save 源自拉丁语 salvus（安全的）。把钱『保安全』存起来，就是储蓄。",
+        "mnemonic": "savings 是『保安全的钱』：save 是保住，存进银行保住的钱叫储蓄。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'savings' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与金融都用；savings account（储蓄账户）是美国银行标配账户。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国银行 savings account 与 checking account 成对出现。",
+          "evidence": [
+            "美国银行 savings account 是标准账户名",
+            "retirement savings 是美国理财高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈseɪ vɪŋz",
+          "fastIpa": "ˈseɪvɪŋz",
+          "notes": "重音在第一音节，双元音 /eɪ/ 读满，词尾 /ŋz/ 两个音发清。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 ˈseɪvɪŋz。⚠️ savings 形式带 s、常作总称指全部存款，不说 a saving 指一笔存款。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "fund",
+      "chinese": "基金/资金",
+      "ipa": "fʌnd",
+      "image": "vocab/types-of-money/16.webp",
+      "analysis": {
+        "sense": "Money collected or set aside for a particular purpose, or an investment pool.",
+        "definition": "A sum of money saved or collected for a specific purpose; in investing, a pool of money managed for many investors, such as a mutual fund.",
+        "examples": [
+          "They set up a fund for his college education.",
+          "She invests in index funds."
+        ],
+        "forms": [
+          "funds"
+        ],
+        "wordFamily": [
+          {
+            "word": "fund",
+            "pos": "verb",
+            "chinese": "资助；拨款"
+          },
+          {
+            "word": "funding",
+            "pos": "noun",
+            "chinese": "资金；经费"
+          },
+          {
+            "word": "mutual fund",
+            "pos": "noun",
+            "chinese": "共同基金"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 fundus（底部、根基）。先指土地根基，后指『打底的本钱』，再演变为专款专用的资金池和投资基金。",
+        "mnemonic": "fund 是『打底的钱』：根基 fundus 在底下撑着，基金在底下撑着项目。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'fund' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与日常都用；mutual fund、index fund 是美国人退休投资的标配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 401(k) 里 index funds 是核心选项。",
+          "evidence": [
+            "美国退休账户 index fund 是固定选项",
+            "emergency fund 是美国理财建议高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fʌnd",
+          "fastIpa": "fʌnd",
+          "notes": "单音节 /fʌnd/，元音 /ʌ/ 短促，词尾 /nd/ 发清。"
+        },
+        "usageNotes": "海报标音正确，标准美式读作 fʌnd。⚠️ funds 复数常泛指『资金』（raise funds 筹款），单数 fund 多指具体的基金或专款；emergency fund 是应急储备金。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "profit",
+      "chinese": "利润",
+      "ipa": "ˈprɑfɪt",
+      "image": "vocab/types-of-money/17.webp",
+      "analysis": {
+        "sense": "Money a business earns after paying all its costs.",
+        "definition": "The amount of money left over when a business subtracts its costs and expenses from the money it takes in.",
+        "examples": [
+          "The store made a profit last year.",
+          "They sold the house at a profit."
+        ],
+        "forms": [
+          "profits"
+        ],
+        "wordFamily": [
+          {
+            "word": "profitable",
+            "pos": "adjective",
+            "chinese": "盈利的；有利可图的"
+          },
+          {
+            "word": "profit margin",
+            "pos": "noun",
+            "chinese": "利润率"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "loss"
+        ],
+        "confusables": [
+          "prophet"
+        ],
+        "history": "源自拉丁语 profectus（前进、进展），经法语进入英语：生意『往前走』多出来的那部分，就是利润。",
+        "mnemonic": "profit 是生意前进（progress）多赚的那一截：进账减成本，剩下才是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'profit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "财经与日常都用；make a profit（盈利）、profit margin（利润率）是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司财报核心词就是 profit。",
+          "evidence": [
+            "美国上市公司财报标题常用 profit rose/fell",
+            "profit margin 是美国商业报道高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈprɑ fɪt",
+          "fastIpa": "ˈprɑfɪt",
+          "notes": "重音在第一音节，首元音是短促的 /ɑ/，别拉长成『普罗菲特』。"
+        },
+        "usageNotes": "海报标音把首元音拉长，标准美式读作 ˈprɑfɪt。⚠️ profit 是扣完成本剩下的，revenue（营收）是总进账，两者别混；反义词 loss（亏损）。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "income",
+      "chinese": "收入",
+      "ipa": "ˈɪnkʌm",
+      "image": "vocab/types-of-money/18.webp",
+      "analysis": {
+        "sense": "Money that a person or business receives, especially from work.",
+        "definition": "Money received regularly from work, investments, or other sources, before taxes and expenses are taken out.",
+        "examples": [
+          "Their household income is about $120,000.",
+          "You have to report all income on your tax return."
+        ],
+        "forms": [
+          "incomes"
+        ],
+        "wordFamily": [
+          {
+            "word": "income tax",
+            "pos": "noun",
+            "chinese": "所得税"
+          },
+          {
+            "word": "gross income",
+            "pos": "noun",
+            "chinese": "总收入；税前收入"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 in（进来）加 come（来）构成，14 世纪先指『到来』，后来专指『进来的钱』，构词和中文『收入』完全对应。",
+        "mnemonic": "income 就是『进来的钱』：in + come，钱进来叫收入。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'income' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与财经都用；income tax（所得税）、gross income（税前收入）是美国生活高频词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国报税季 income 是核心词。",
+          "evidence": [
+            "美国税表上 total income 是固定栏目",
+            "household income 是美国统计报道高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪn kʌm",
+          "fastIpa": "ˈɪnkʌm",
+          "notes": "重音在第一音节，第二音节 /kʌm/ 别弱读成 /kəm/ 到听不见。"
+        },
+        "usageNotes": "海报标音把首音节标错，标准美式读作 ˈɪnkʌm。⚠️ income 是总进账，扣完税和开支剩下的不叫 income；gross income 税前、net income 税后到手。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "wage",
+      "chinese": "工资",
+      "ipa": "weɪdʒ",
+      "image": "vocab/types-of-money/19.webp",
+      "analysis": {
+        "sense": "Money paid to a worker, usually by the hour or by the week.",
+        "definition": "Payment for work, typically calculated by the hour or week and paid regularly, especially for hourly or manual jobs.",
+        "examples": [
+          "He earns a wage of $18 an hour.",
+          "The minimum wage went up this year."
+        ],
+        "forms": [
+          "wages"
+        ],
+        "wordFamily": [
+          {
+            "word": "minimum wage",
+            "pos": "noun",
+            "chinese": "最低工资"
+          },
+          {
+            "word": "hourly wage",
+            "pos": "noun",
+            "chinese": "时薪"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 wage（抵押、保证），中世纪指雇主预付的保证金，后来变成按工时结算的报酬。",
+        "mnemonic": "wage 最早是『保证金』：干多少活、结多少钱，按小时算的工资就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'wage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与职场都用；美国说时薪工作用 wage，年薪制白领多用 salary。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；minimum wage（最低工资）是美国政策报道核心词。",
+          "evidence": [
+            "美国各州 minimum wage 是新闻高频词",
+            "hourly wage 是美国招聘信息固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "weɪdʒ",
+          "fastIpa": "weɪdʒ",
+          "notes": "单音节，双元音 /eɪ/ 加 /dʒ/ 结尾，别读成『韦格』。"
+        },
+        "usageNotes": "海报标音字形不规范，标准美式读作 weɪdʒ。⚠️ wage 多指按小时/周结的工资（minimum wage 最低工资），salary 指按年谈、按月发的固定薪水，两者别混用。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "salary",
+      "chinese": "薪水",
+      "ipa": "ˈsælɚi",
+      "image": "vocab/types-of-money/20.webp",
+      "analysis": {
+        "sense": "Fixed pay received regularly for a job, usually stated per year.",
+        "definition": "A fixed amount of money paid regularly by an employer for work, usually quoted as a yearly figure and paid monthly or biweekly.",
+        "examples": [
+          "Her starting salary is ninety thousand dollars.",
+          "The company pays her salary every two weeks."
+        ],
+        "forms": [
+          "salaries"
+        ],
+        "wordFamily": [
+          {
+            "word": "salaried",
+            "pos": "adjective",
+            "chinese": "拿固定薪水的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "celery"
+        ],
+        "history": "源自拉丁语 salarium，民间说法称罗马士兵领钱买盐（sal 是盐），但这多半是传说；可以确定的是它很早就指固定发放的报酬。",
+        "mnemonic": "传说 salary 和盐有关：古代拿钱买盐，今天拿固定薪水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about types of money showing the English word 'salary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；starting salary、salary range、annual salary 是美国求职高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 offer 里 base salary 是标准术语。",
+          "evidence": [
+            "美国招聘信息 salary range 是固定栏目",
+            "base salary 是美国薪酬谈判核心词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsæ lɚ i",
+          "fastIpa": "ˈsælɚi",
+          "notes": "重音在第一音节，三音节 ˈsæ-lɚ-i，第二音节弱读儿化，别读成『萨拉里』三个重音。"
+        },
+        "usageNotes": "海报标音首元音标错，标准美式读作 ˈsælɚi。⚠️ salary 按年/月固定发放，wage 按小时算；问年薪说 What's your salary? 在美国属私人话题，慎问。"
+      }
+    }
+  ]
+}

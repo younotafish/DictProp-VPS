@@ -1,0 +1,987 @@
+{
+  "id": "returns-and-exchanges",
+  "accent": "rose",
+  "theme": "退换货",
+  "themeEn": "Returns and Exchanges",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6adffe2300000000230379d4?type=video&xsec_token=ABBTZLcFi_ObBgSG2qoVhN4aT5h-t_gPt-G84wEnCqtyY=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|退换货的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处字符失真、个别释义有误，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "oversize",
+      "chinese": "过大；特大号",
+      "ipa": "ˈoʊvɚˌsaɪz",
+      "image": "vocab/returns-and-exchanges/01.webp",
+      "analysis": {
+        "sense": "Larger than the usual size; in clothing, a deliberately loose, extra-large fit, and in shipping, a package bigger than standard limits.",
+        "definition": "Bigger than normal: an oversize shirt is cut loose on purpose, while an oversize package may cost extra to ship or be refused for return pickup.",
+        "examples": [
+          "This hoodie has an oversize fit.",
+          "Oversize items may not qualify for free return shipping."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "size",
+            "pos": "noun",
+            "chinese": "尺码"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "oversize 是 over-（超过）加 size（尺寸，源自古法语 assise『定额、规格』）：超过常规规格，就是特大号。",
+        "mnemonic": "over（超过）+ size（尺码）= 尺码超标，就是过大、特大号。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'oversize' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "服装版型和物流规格都用；日常说衣服太大了美国人更常说 too big。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装的 oversize fit 和快递的 oversize package 都是固定说法。",
+          "evidence": [
+            "美国服装商品页的 oversize fit 说明",
+            "快递公司的 oversize package 附加费"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈoʊ vɚ ˌsaɪz",
+          "fastIpa": "ˈoʊvɚˌsaɪz",
+          "notes": "主重音在第一音节，size 带次重音；中间音节弱读儿化音 /vɚ/，size 是双元音 /aɪ/。"
+        },
+        "usageNotes": "海报标音 ['ooversarz] 多处误标，本卡订正为 ˈoʊvɚˌsaɪz。⚠️ 海报把 oversize 译成『过大』不完全准确：oversize 指特大号或宽松版型（多为设计如此），衣服不合身想退货时口语说 It's too big 更自然；oversized 是同义变体。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "return",
+      "chinese": "退货",
+      "ipa": "rɪˈtɝn",
+      "image": "vocab/returns-and-exchanges/02.webp",
+      "analysis": {
+        "sense": "Sending an item back to the store, usually to get your money back or exchange it.",
+        "definition": "The act of giving back a purchased product within the store's return window, often with a return label and the original receipt.",
+        "examples": [
+          "I need to return these shoes; they're too small.",
+          "Free returns within 30 days."
+        ],
+        "forms": [
+          "returns"
+        ],
+        "wordFamily": [
+          {
+            "word": "return policy",
+            "pos": "noun",
+            "chinese": "退货政策"
+          },
+          {
+            "word": "return label",
+            "pos": "noun",
+            "chinese": "退货标签"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "return 经古法语 retourner 来自拉丁语 re-（回）加 tornare（转动），本义是『转回来』，商品转回商家手里就是退货。",
+        "mnemonic": "re-（回）+ turn（转）：把商品转回去，就是 return 退货。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'return' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物核心词；名词和动词同形，free returns（免费退货）是美国电商常见卖点。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商家普遍提供 30 天左右的 return window（退货期限）。",
+          "evidence": [
+            "美国电商的 free returns 卖点",
+            "包裹里的 return label 退货标签"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈtɝn",
+          "fastIpa": "rɪˈtɝn",
+          "notes": "重音在第二音节；turn 的元音是重读儿化音 /ɝ/，第一音节弱读 /rɪ/。"
+        },
+        "usageNotes": "海报标音 [n 'tə:rn] 与实际读音相去甚远，本卡订正为 rɪˈtɝn。⚠️ return 是退货动作，refund 是退回的钱：先 return 商品，商家收到后才 refund。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "exchange",
+      "chinese": "换货",
+      "ipa": "ɪksˈtʃeɪndʒ",
+      "image": "vocab/returns-and-exchanges/03.webp",
+      "analysis": {
+        "sense": "Returning an item and getting a different size, color or product instead of your money back.",
+        "definition": "Swapping a purchased item for another one, typically because the size or color was wrong.",
+        "examples": [
+          "Can I exchange this shirt for a medium?",
+          "Exchanges are free within 30 days."
+        ],
+        "forms": [
+          "exchanges"
+        ],
+        "wordFamily": [
+          {
+            "word": "exchange rate",
+            "pos": "noun",
+            "chinese": "汇率"
+          }
+        ],
+        "synonyms": [
+          "swap"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "exchange 经古法语 eschangier 来自拉丁语 ex-（出）加 cambiare（交换、易货），本义就是以物换物，退换货场景里指换一件新的。",
+        "mnemonic": "ex-（换出）+ change（改变）：把手里的换成另一件，就是 exchange。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'exchange' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物场景常用；和 return、refund 组成退换货三件套。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装店柜台常设 returns and exchanges 区域。",
+          "evidence": [
+            "美国服装店的 returns & exchanges 柜台",
+            "订单页的 exchange for a different size 选项"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪks ˈtʃeɪndʒ",
+          "fastIpa": "ɪksˈtʃeɪndʒ",
+          "notes": "重音在第二音节；中间是 /tʃ/ 的音，词尾 -ge 读 /dʒ/。"
+        },
+        "usageNotes": "海报标音 [ɪks 'tʃeɪndʒ] 方向接近，本卡规范为 ɪksˈtʃeɪndʒ。⚠️ exchange 是换货不退钱，refund 是退钱不要货；另外 exchange rate 是汇率，和换货无关。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "refund",
+      "chinese": "退款",
+      "ipa": "ˈriˌfʌnd",
+      "image": "vocab/returns-and-exchanges/04.webp",
+      "analysis": {
+        "sense": "Money given back to a buyer who returns an item or cancels an order.",
+        "definition": "The amount a store returns to your original payment method when you send something back or a purchase is canceled.",
+        "examples": [
+          "I got a full refund for the damaged shoes.",
+          "Refunds take five to seven business days to appear."
+        ],
+        "forms": [
+          "refunds"
+        ],
+        "wordFamily": [
+          {
+            "word": "refundable",
+            "pos": "adjective",
+            "chinese": "可退款的"
+          },
+          {
+            "word": "non-refundable",
+            "pos": "adjective",
+            "chinese": "不可退款的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "refund 来自拉丁语 refundere，由 re-（回）加 fundere（倾倒）构成，本义是『把倒出去的再倒回来』，钱退回买家手里就是 refund。",
+        "mnemonic": "re-（回来）+ fund（资金）：钱流回你手里，就是退款。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'refund' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物与客服场景的核心词；名词指退回的钱，动词指退款这个动作。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商家退货政策里 full refund、refund to original payment method 是固定说法。",
+          "evidence": [
+            "美国商家退货页的 refund policy",
+            "银行账单上的 refund 入账记录"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈri ˌfʌnd",
+          "fastIpa": "ˈriˌfʌnd",
+          "notes": "名词重音在第一音节，第二音节带次重音；作动词时重音也可落在第二音节。"
+        },
+        "usageNotes": "海报标音 ['ri:fʌnd] 方向接近，本卡规范为 ˈriˌfʌnd。⚠️ refund 是把钱退回原支付方式；换成店内余额叫 store credit，不算真正的 refund，下单前看清退货政策。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "defective",
+      "chinese": "有缺陷的",
+      "ipa": "dɪˈfɛktɪv",
+      "image": "vocab/returns-and-exchanges/05.webp",
+      "analysis": {
+        "sense": "Having a fault or flaw that stops a product from working properly.",
+        "definition": "Made with a defect, so the item does not work as it should and can usually be returned, replaced or repaired under warranty.",
+        "examples": [
+          "The blender was defective, so they sent a replacement.",
+          "Defective items can be returned within 90 days."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "defect",
+            "pos": "noun",
+            "chinese": "缺陷"
+          }
+        ],
+        "synonyms": [
+          "faulty"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "defective 来自拉丁语 defectivus，源自动词 deficere（缺失、失效）：天生缺了一块、带毛病的，就是 defective。",
+        "mnemonic": "defect（缺陷）+ -ive：带着缺陷出厂的，就是有缺陷的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'defective' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "售后与产品质量场景的标准词；退货理由里选 defective 通常免退货运费。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商家退货理由选项里 defective 是固定一项。",
+          "evidence": [
+            "美国电商退货理由里的 defective 选项",
+            "召回通知里的 defective product"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪ ˈfɛk tɪv",
+          "fastIpa": "dɪˈfɛktɪv",
+          "notes": "重音在第二音节；第一音节弱读 /dɪ/，词尾 -tive 读 /tɪv/。"
+        },
+        "usageNotes": "海报标音 [dr'fektrv] 多处误标，本卡订正为 dɪˈfɛktɪv。⚠️ defective 指产品本身有缺陷，和 damaged（运输或使用中损坏）不同：选对退货理由，商家才免运费并全额退款。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "damaged",
+      "chinese": "损坏的",
+      "ipa": "ˈdæmɪdʒd",
+      "image": "vocab/returns-and-exchanges/06.webp",
+      "analysis": {
+        "sense": "Harmed or broken, often during shipping or handling, so the item is no longer in good condition.",
+        "definition": "Physically hurt or spoiled, for example a box crushed in transit or a screen cracked before you opened the package.",
+        "examples": [
+          "The box arrived damaged, but the laptop was fine.",
+          "Take photos if the item is damaged."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "damage",
+            "pos": "noun",
+            "chinese": "损坏；损害"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "damaged 来自 damage，源自古法语 damage，再往上是拉丁语 damnum（损失）：造成损失的破损，就是 damaged。",
+        "mnemonic": "damage（损害）+ -ed：已经受过损害的，就是损坏的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'damaged' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "收货与退货场景常用；和 defective 一起是退货理由的两大项。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国快递索赔和退货流程里 damaged in transit 是固定说法。",
+          "evidence": [
+            "美国快递的 damaged package 索赔流程",
+            "退货理由里的 item arrived damaged"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdæ mɪdʒd",
+          "fastIpa": "ˈdæmɪdʒd",
+          "notes": "重音在第一音节；da 的元音是 /æ/，词尾 -ged 读 /dʒd/，不要多加元音。"
+        },
+        "usageNotes": "海报标音 ['deemɪdsd] 把 /æ/ 误标成 ee、词尾误标，本卡订正为 ˈdæmɪdʒd。⚠️ damaged 是后天损坏（多为运输造成），defective 是出厂缺陷；收货发现 damaged 先拍照留证再联系商家。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "faulty",
+      "chinese": "有故障的",
+      "ipa": "ˈfɔlti",
+      "image": "vocab/returns-and-exchanges/07.webp",
+      "analysis": {
+        "sense": "Not working correctly because of a fault, especially in a machine, device or system.",
+        "definition": "Having a fault that makes something unreliable or unsafe, such as faulty wiring or a faulty battery.",
+        "examples": [
+          "The faulty charger stopped working after a week.",
+          "Faulty wiring can be a fire hazard."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "fault",
+            "pos": "noun",
+            "chinese": "故障；过错"
+          }
+        ],
+        "synonyms": [
+          "defective"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "faulty 是 fault 加 -y：fault 经古法语 faute 来自拉丁语 fallita（失误），源自动词 fallere（欺骗、出错）；带毛病的就是 faulty。",
+        "mnemonic": "fault（故障）+ -y（带……的）= 带故障的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'faulty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "电器、线路、产品质量场景都用；退货时和 defective 意思接近。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 faulty wiring、faulty equipment 非常自然，退货理由里更常见 defective。",
+          "evidence": [
+            "美国房屋检查报告里的 faulty wiring",
+            "产品召回里的 faulty battery"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfɔl ti",
+          "fastIpa": "ˈfɔlti",
+          "notes": "重音在第一音节；fau 的元音是 /ɔ/，词尾 -ty 读 /ti/。"
+        },
+        "usageNotes": "海报标音 ['foulti] 把 /ɔ/ 误标成 ou，本卡订正为 ˈfɔlti。⚠️ faulty 和 defective 都能指有毛病：faulty 偏『运转出故障』，defective 偏『出厂有缺陷』，退货选理由时以后者更常见。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "receipt",
+      "chinese": "收据；购物小票",
+      "ipa": "rɪˈsit",
+      "image": "vocab/returns-and-exchanges/08.webp",
+      "analysis": {
+        "sense": "The paper or digital record a store gives you as proof that you paid for something.",
+        "definition": "A receipt is the printed or emailed record of a purchase, listing what you bought and what you paid; stores usually ask for it when you return or exchange an item.",
+        "examples": [
+          "Keep your receipt in case you need to return the shoes.",
+          "The store emailed me a digital receipt."
+        ],
+        "forms": [
+          "receipts"
+        ],
+        "wordFamily": [
+          {
+            "word": "receive",
+            "pos": "verb",
+            "chinese": "收到；接收"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "recipe"
+        ],
+        "history": "源自拉丁语 receptum（收到的东西），与 receive 同根；拼写里的 p 是拉丁词源留下的，不发音。",
+        "mnemonic": "receipt 里 p 是哑巴：付过钱的凭证，就是购物小票。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'receipt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物日常词；纸质小票和 email receipt（电子小票）在美国都常见，退货保修都要留。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商店退货时常问 Do you have your receipt?",
+          "evidence": [
+            "美国商店柜台的 receipt 小票",
+            "邮箱里的 e-receipt 电子收据"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈsit",
+          "fastIpa": "rɪˈsit",
+          "notes": "重音在第二音节；p 不发音，第一音节弱读 /rɪ/。"
+        },
+        "usageNotes": "海报标音 [n'sitt] 把首音节误标成 n，本卡订正为 rɪˈsit。⚠️ 图上 gloss 只写『收据』，本卡扩为『收据；购物小票』：日常购物的小票就叫 receipt，退货和保修都要用；没有 receipt 时商家可能只给 store credit 而不退现金。与《行李寄存》主题里的 receipt（寄存凭证）同词不同义，靠场景区分。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "invoice",
+      "chinese": "账单；发票",
+      "ipa": "ˈɪnvɔɪs",
+      "image": "vocab/returns-and-exchanges/09.webp",
+      "analysis": {
+        "sense": "A bill sent to a customer listing goods or services and the amount owed.",
+        "definition": "A document a seller sends to a buyer requesting payment, listing what was delivered, quantities, prices, and the total due.",
+        "examples": [
+          "Please send the invoice to our accounting team.",
+          "The invoice is due within thirty days."
+        ],
+        "forms": [
+          "invoices",
+          "invoiced",
+          "invoicing"
+        ],
+        "wordFamily": [
+          {
+            "word": "invoice",
+            "pos": "verb",
+            "chinese": "开账单；开票"
+          }
+        ],
+        "synonyms": [
+          "bill"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自法语 envois『寄出的东西』，来自 envoyer『寄送』：随货寄出的清单，后来专指请款的发票。",
+        "mnemonic": "invoice 本义是『寄出的清单』：寄给客户请款的，就是账单。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'invoice' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商务财务核心词；日常小额消费美国人说 receipt（收据），不说 invoice。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国企业采购和自由职业者收款都用 invoice。",
+          "evidence": [
+            "美国企业采购的 invoice 付款流程",
+            "自由职业者开出的 invoice 账单"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪn vɔɪs",
+          "fastIpa": "ˈɪnvɔɪs",
+          "notes": "重音在第一音节；第二音节 voice 的元音是双元音 /ɔɪ/，但词尾读清辅音 /s/。"
+        },
+        "usageNotes": "海报标音 ['mvors] 多处误标，本卡订正为 ˈɪnvɔɪs。⚠️ 图上 gloss『发票』在前，本卡 chinese 改为『账单；发票』：美国 invoice 是企业采购的应付账单，不等于中国税务发票；日常购物退货要的是 receipt（购物小票），两者不要混。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "warranty",
+      "chinese": "保修",
+      "ipa": "ˈwɔrənti",
+      "image": "vocab/returns-and-exchanges/10.webp",
+      "analysis": {
+        "sense": "A written promise from the maker or seller to repair or replace a product free of charge if it breaks within a set period.",
+        "definition": "Coverage that comes with a product, usually for one or more years, under which defects are fixed or the item is replaced at no cost.",
+        "examples": [
+          "The laptop comes with a one-year warranty.",
+          "Is the screen still under warranty?"
+        ],
+        "forms": [
+          "warranties"
+        ],
+        "wordFamily": [
+          {
+            "word": "extended warranty",
+            "pos": "noun",
+            "chinese": "延保"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "warranty 经古法语 warantie 来自日耳曼语的『担保、保证』，和 guarantee 是亲戚；现代指厂家对产品质量的书面承诺。",
+        "mnemonic": "warranty 是厂家拍胸脯的『保证书』：保修期内坏了它负责修或换。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'warranty' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "购物与售后场景通用；电子产品、家电、汽车都带 warranty。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商品说明里 limited warranty、under warranty 是固定说法。",
+          "evidence": [
+            "美国电子产品的一年 limited warranty",
+            "客服问的 Is it under warranty?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwɔ rən ti",
+          "fastIpa": "ˈwɔrənti",
+          "notes": "重音在第一音节；第一音节元音是 /ɔ/，中间音节弱读 /rən/。"
+        },
+        "usageNotes": "海报标音 ['wo:renti] 元音标错，本卡订正为 ˈwɔrənti。⚠️ warranty 是厂家保修承诺，人为损坏通常不在保修内；结账时推销的 extended warranty（延保）要另外付费，看清再买。guarantee 更泛指保证、担保，厂家保修承诺说 warranty。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "deadline",
+      "chinese": "截止日期",
+      "ipa": "ˈdɛdˌlaɪn",
+      "image": "vocab/returns-and-exchanges/11.webp",
+      "analysis": {
+        "sense": "The last time by which something must be finished or submitted.",
+        "definition": "A fixed time or date by which a task, application, or payment must be completed, after which it is late or no longer accepted.",
+        "examples": [
+          "The deadline for the report is Friday at 5 p.m.",
+          "We moved the deadline up by two days."
+        ],
+        "forms": [
+          "deadlines"
+        ],
+        "wordFamily": [
+          {
+            "word": "dead",
+            "pos": "adjective",
+            "chinese": "死的；无生气的"
+          },
+          {
+            "word": "line",
+            "pos": "noun",
+            "chinese": "线；界线"
+          }
+        ],
+        "synonyms": [
+          "due date"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "headline"
+        ],
+        "history": "据传源自美国南北战争时期战俘营里的一条『死线』，越线者会被射杀，后来引申为不可逾越的最后期限；这一说法流传很广，但细节未必完全确凿。",
+        "mnemonic": "dead（死）+ line（线）：过了这条线就『死』了，就是最后期限。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'deadline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "职场高频词；meet/miss/extend a deadline 是最常用的三个动词搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商家政策里 return deadline、claim deadline 都是固定说法。",
+          "evidence": [
+            "美国商家退货政策的 return deadline",
+            "索赔通知里的 filing deadline"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɛd ˌlaɪn",
+          "fastIpa": "ˈdɛdˌlaɪn",
+          "notes": "主重音在第一音节，line 带次重音；line 是双元音 /aɪ/，不要读成 lam。"
+        },
+        "usageNotes": "海报标音 ['dedlam] 把 line 误标成 lam，本卡订正为 ˈdɛdˌlaɪn。⚠️ 退货看的是 return deadline：多从签收日算起，过期商家有权拒绝退货或只给 store credit。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "unopened",
+      "chinese": "未开封的",
+      "ipa": "ʌnˈoʊpənd",
+      "image": "vocab/returns-and-exchanges/12.webp",
+      "analysis": {
+        "sense": "Still sealed in its original packaging, never opened.",
+        "definition": "Describing a product whose box or seal has not been broken, which many stores require for a full refund.",
+        "examples": [
+          "Unopened items can be returned for a full refund.",
+          "The headphones are still unopened."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "open",
+            "pos": "verb",
+            "chinese": "打开"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "opened"
+        ],
+        "confusables": [],
+        "history": "unopened 是 un-（不、未）加 open（打开，源自古英语 openian）加 -ed：没有被打开过的，就是未开封的。",
+        "mnemonic": "un-（未）+ opened（打开过的）= 没打开过，未开封。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'unopened' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "退货政策里的关键条件词；食品、化妆品、电子产品常要求 unopened 才全额退。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国商家退货政策固定写法 unopened items。",
+          "evidence": [
+            "美国商家政策里的 unopened and unused",
+            "二手平台标注的 brand new, unopened"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌn ˈoʊ pənd",
+          "fastIpa": "ʌnˈoʊpənd",
+          "notes": "重音在第二音节 open 上；un- 读 /ʌn/，open 的元音是双元音 /oʊ/，词尾 -ed 读 /ənd/。"
+        },
+        "usageNotes": "海报标音 [ʌn'oppand] 中 open 部分误标，本卡订正为 ʌnˈoʊpənd。⚠️ unopened 是没拆封，unused 是没使用过：退货政策常把两者并列，拆了封即使没用也可能被收 restocking fee（退货手续费）。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "unused",
+      "chinese": "未使用的",
+      "ipa": "ʌnˈjuzd",
+      "image": "vocab/returns-and-exchanges/13.webp",
+      "analysis": {
+        "sense": "Not used at all; in the same condition as when it was bought.",
+        "definition": "Describing an item that has never been worn or used, often required along with original tags for a return.",
+        "examples": [
+          "The shoes are unused and still have the tags on.",
+          "Unused items may be returned within 60 days."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "use",
+            "pos": "verb",
+            "chinese": "使用"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "used"
+        ],
+        "confusables": [],
+        "history": "unused 是 un-（未）加 used（用过的，源自拉丁语 usus『使用』）：从未被用过的，就是未使用的。",
+        "mnemonic": "un-（未）+ used（用过的）= 没用过，未使用。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'unused' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "退货与二手交易常用；和 unopened、with tags 一起构成全额退货条件。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国退货政策固定搭配 unused, with original tags。",
+          "evidence": [
+            "美国服装退货政策的 unused with tags",
+            "二手平台的 unused 品相标注"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌn ˈjuzd",
+          "fastIpa": "ʌnˈjuzd",
+          "notes": "重音在第二音节；use 作形容词 unused 时读 /juzd/，s 发浊音 /z/，不要读成 /s/。"
+        },
+        "usageNotes": "海报标音 [ʌn'ju:zd] 方向接近，本卡规范为 ʌnˈjuzd。⚠️ unused 的 s 读 /z/；和 unopened 分清：拆封但没用是 unused but opened，可能影响退款金额。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "tag",
+      "chinese": "标签；吊牌",
+      "ipa": "tæɡ",
+      "image": "vocab/returns-and-exchanges/14.webp",
+      "analysis": {
+        "sense": "A small label attached to clothing or a product, showing its price, size, or brand.",
+        "definition": "A tag is a small label attached to an item for sale; on clothing it shows the price and size, and stores often require the tags to still be attached for a return.",
+        "examples": [
+          "The price tag says forty dollars.",
+          "Keep the tags on until you're sure the size fits."
+        ],
+        "forms": [
+          "tags",
+          "tagged",
+          "tagging"
+        ],
+        "wordFamily": [
+          {
+            "word": "price tag",
+            "pos": "noun",
+            "chinese": "价签"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "来源不完全确定，一般认为与斯堪的纳维亚语中『小片、尖端』一类词有关，16 世纪起指挂在物品上的小标签。",
+        "mnemonic": "tag 是挂在衣服上的小牌：价钱尺码都写在上面，退货前别摘。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'tag' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "购物日常词；price tag（价签）、tags still attached（吊牌未摘）是退货政策里的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国服装退货常要求 tags still attached（吊牌未摘）。",
+          "evidence": [
+            "美国服装吊牌上的 price tag",
+            "退货政策里的 with original tags"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tæɡ",
+          "fastIpa": "tæɡ",
+          "notes": "单音节词；元音是 /æ/，要张大嘴，词尾 g 读清。"
+        },
+        "usageNotes": "海报标音实印 [tæeg]，多出一个 e，本卡订正为 tæɡ。⚠️ 图上 gloss 只写『标签』，本卡扩为『标签；吊牌』：退货前别摘 tag，很多商家规定吊牌摘掉只能换不能退；tag 还可指社交媒体的话题标签，靠语境区分。与《行李寄存》主题里的 tag（行李牌）同词不同义，靠场景区分。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "claim",
+      "chinese": "索赔",
+      "ipa": "kleɪm",
+      "image": "vocab/returns-and-exchanges/15.webp",
+      "analysis": {
+        "sense": "A formal request for money or a replacement because a product was damaged, lost or defective.",
+        "definition": "A demand made to a seller, carrier or insurer for compensation, usually by filling out a claim form with proof of purchase.",
+        "examples": [
+          "I filed a claim for the package that never arrived.",
+          "The claim was approved within a week."
+        ],
+        "forms": [
+          "claims"
+        ],
+        "wordFamily": [
+          {
+            "word": "claim form",
+            "pos": "noun",
+            "chinese": "索赔表"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "claim 经古法语 clamer 来自拉丁语 clamare（呼喊、宣称）：大声宣称『这是我应得的』，后来固定指正式提出索赔或权利主张。",
+        "mnemonic": "claim 是站出来『宣称应得』：包裹丢了、货坏了，就 file a claim 索赔。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'claim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "售后、保险、快递索赔场景的标准词；动词和名词同形。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国快递和保险流程里 file a claim 是固定搭配。",
+          "evidence": [
+            "美国快递公司的 file a claim 页面",
+            "保险公司的 claim form 索赔表"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kleɪm",
+          "fastIpa": "kleɪm",
+          "notes": "单音节词；ai 是双元音 /eɪ/，词尾 m 要闭口读清。"
+        },
+        "usageNotes": "海报标音 [klerm] 把双元音误标成 er，本卡订正为 kleɪm。⚠️ claim 是正式索赔（要填表、交证据），和随口抱怨 complaint 不同；索赔有 deadline，过期不候。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "compensate",
+      "chinese": "赔偿",
+      "ipa": "ˈkɑmpənseɪt",
+      "image": "vocab/returns-and-exchanges/16.webp",
+      "analysis": {
+        "sense": "To give someone money or something else to make up for loss, damage, or suffering; also, to counterbalance a weakness.",
+        "definition": "To pay or give something of value to make up for loss or injury; in American workplaces it also connects to pay and benefits (compensation).",
+        "examples": [
+          "The airline compensated us for the lost luggage.",
+          "Nothing can compensate for the time we lost."
+        ],
+        "forms": [
+          "compensated",
+          "compensating",
+          "compensates"
+        ],
+        "wordFamily": [
+          {
+            "word": "compensation",
+            "pos": "noun",
+            "chinese": "补偿；赔偿；（美）薪酬"
+          }
+        ],
+        "synonyms": [
+          "make up for"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 compensare（称量抵平），由 com-（一起）加 pensare（称重）构成；本义是把天平两端称到一样平——补偿的本质就是『把亏掉的那一边补到平衡』。",
+        "mnemonic": "compensate 的画面是一杆天平：亏多少，就往另一边添多少，直到两边一样平——补平就是补偿。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'compensate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面都通用；美国职场里 compensation 更是『薪酬总包』的固定说法，与本词同根。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用动词；注意名词 compensation 在美国职场专指薪酬福利，这是美式语境的高频义，本卡读音按美式 ˈkɑmpənseɪt。海报标音词尾多出一个 r 音，已订正。",
+          "evidence": [
+            "美国航空、酒店理赔场景的常用动词，如 compensated for the delay",
+            "职场词 workers' compensation（工伤赔偿）在美国通用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑm pən seɪt",
+          "fastIpa": "ˈkɑmpənseɪt",
+          "notes": "重音在第一音节；-sate 读 /seɪt/，别按海报标音读出词尾的 r。"
+        },
+        "usageNotes": "搭配 compensate someone for something；退换货场景里它管的是『用钱或行动补亏』，如商家为损坏的商品赔偿运费。和 refund 分清：refund 是退回货款，compensate 是额外补偿损失。reimburse 是报销已垫付的钱，repay 是偿还借款，都不等于赔偿损失。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "replacement",
+      "chinese": "替换品",
+      "ipa": "rɪˈpleɪsmənt",
+      "image": "vocab/returns-and-exchanges/17.webp",
+      "analysis": {
+        "sense": "A new item sent to take the place of one that was defective, damaged or wrong.",
+        "definition": "Something provided instead of the original, for example a working unit shipped after you return a faulty one.",
+        "examples": [
+          "They shipped a replacement the same day.",
+          "The replacement arrived in a plain box."
+        ],
+        "forms": [
+          "replacements"
+        ],
+        "wordFamily": [
+          {
+            "word": "replace",
+            "pos": "verb",
+            "chinese": "替换"
+          },
+          {
+            "word": "replacement part",
+            "pos": "noun",
+            "chinese": "替换零件"
+          }
+        ],
+        "synonyms": [
+          "substitute"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "replacement 是 re-（重新）加 place（放置，源自拉丁语 platea『开阔地』经法语进入英语）加 -ment：重新放一个顶替原来的，就是替换品。",
+        "mnemonic": "re-（重新）+ place（放）= 重新放一个，就是替换品。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'replacement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "售后场景常用；商家寄 replacement 往往不要求先退回坏的那件。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国客服常用 send a replacement 表示补发新品。",
+          "evidence": [
+            "美国客服邮件里的 replacement order",
+            "保修流程里的 replacement unit"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈpleɪs mənt",
+          "fastIpa": "rɪˈpleɪsmənt",
+          "notes": "重音在第二音节；第一音节弱读 /rɪ/，place 是双元音 /eɪ/，词尾 -ment 弱读 /mənt/。"
+        },
+        "usageNotes": "海报标音 [n'plersment] 把首音节误标成 n、双元音误标，本卡订正为 rɪˈpleɪsmənt。⚠️ replacement 是补发的替换品，exchange 是你主动换货：前者多因质量问题由商家提出，后者多因尺码颜色由买家提出。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "mismatch",
+      "chinese": "不匹配",
+      "ipa": "ˈmɪsˌmætʃ",
+      "image": "vocab/returns-and-exchanges/18.webp",
+      "analysis": {
+        "sense": "A failure to match: the item received is different from what was ordered or described.",
+        "definition": "A situation where two things do not correspond, such as receiving the wrong color or a product that does not match its listing photos.",
+        "examples": [
+          "There was a mismatch between the photo and the actual color.",
+          "The size chart mismatch caused a lot of returns."
+        ],
+        "forms": [
+          "mismatches"
+        ],
+        "wordFamily": [
+          {
+            "word": "match",
+            "pos": "verb",
+            "chinese": "匹配；相符"
+          },
+          {
+            "word": "mismatched",
+            "pos": "adjective",
+            "chinese": "不匹配的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "match"
+        ],
+        "confusables": [],
+        "history": "mismatch 是 mis-（错）加 match（匹配，源自古英语 gemæcca『配偶、配对者』）：配错了对，就是不匹配。",
+        "mnemonic": "mis-（错）+ match（配对）= 配错了，不匹配。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'mismatch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "购物与日常都可用；退货理由里指实物与描述不符。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国电商退货理由里 item doesn't match description 是常见说法。",
+          "evidence": [
+            "美国电商退货理由的 doesn't match description",
+            "订单核对时的 mismatch 提示"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɪs ˌmætʃ",
+          "fastIpa": "ˈmɪsˌmætʃ",
+          "notes": "名词主重音在第一音节，第二音节带次重音；match 的元音是 /æ/，词尾是 /tʃ/。"
+        },
+        "usageNotes": "海报标音 ['mismeetʃ] 把 /æ/ 误标成 ee，本卡订正为 ˈmɪsˌmætʃ。⚠️ 退货时说实物与描述不符，美国人更常说 It doesn't match the description；mismatch 作名词指这种不匹配本身。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "broken",
+      "chinese": "破碎的；坏了的",
+      "ipa": "ˈbroʊkən",
+      "image": "vocab/returns-and-exchanges/19.webp",
+      "analysis": {
+        "sense": "Damaged and no longer in one piece, or not working at all.",
+        "definition": "Physically cracked or shattered, or a device that has stopped functioning and needs repair or replacement.",
+        "examples": [
+          "The mug arrived broken.",
+          "My phone screen is broken."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "break",
+            "pos": "verb",
+            "chinese": "打破；弄坏"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "intact"
+        ],
+        "confusables": [],
+        "history": "broken 是 break 的过去分词，源自古英语 brocen：被打破、弄坏之后的状态，就是 broken。",
+        "mnemonic": "break（打破）的完成状态就是 broken：碎了，或者彻底坏了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about returns and exchanges showing the English word 'broken' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；东西碎了、电器坏了都可以用 broken。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 broken screen、arrived broken 非常自然。",
+          "evidence": [
+            "美国收货评价里的 arrived broken",
+            "维修店的 broken screen 更换服务"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbroʊ kən",
+          "fastIpa": "ˈbroʊkən",
+          "notes": "重音在第一音节；bro 的元音是双元音 /oʊ/，词尾 -ken 弱读 /kən/。"
+        },
+        "usageNotes": "海报标音 ['brookən] 把双元音误标成长音，本卡订正为 ˈbroʊkən。⚠️ 海报只译『破碎的』：broken 还指电器『坏了、不工作』，如 broken charger；出厂缺陷用 defective，运输损坏用 damaged。"
+      }
+    }
+  ]
+}

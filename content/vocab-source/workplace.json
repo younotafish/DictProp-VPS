@@ -1,0 +1,1032 @@
+{
+  "id": "workplace",
+  "accent": "indigo",
+  "theme": "职场",
+  "themeEn": "The Workplace",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b175b9000000000150258c2?type=video&xsec_token=ABVcNngpmum8yBERXikD_hfWHn8vRXoSFXmHoQajfXv0w=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|职场的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "attendance",
+      "chinese": "出勤",
+      "ipa": "əˈtɛndəns",
+      "image": "vocab/workplace/01.webp",
+      "analysis": {
+        "sense": "Being present at work, school, or an event, or the record of who is present.",
+        "definition": "The act of being present at a place such as work or class, or an official record showing who showed up and when.",
+        "examples": [
+          "Attendance is tracked through the badge reader.",
+          "Her attendance has been perfect all year."
+        ],
+        "forms": [
+          "attendances"
+        ],
+        "wordFamily": [
+          {
+            "word": "attend",
+            "pos": "verb",
+            "chinese": "出席；参加"
+          },
+          {
+            "word": "attendant",
+            "pos": "noun",
+            "chinese": "服务员；乘务员"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "absence"
+        ],
+        "confusables": [],
+        "history": "源自 attend，来自拉丁语 attendere（把注意力伸向、留意），-ance 是名词后缀；从『留意到场』发展为『出勤、出席』。",
+        "mnemonic": "attend（出席）+ -ance，出席这件事的记录就是 attendance。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'attendance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和学校行政用语；attendance record、perfect attendance 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司考勤系统里 attendance 是标准词。",
+          "evidence": [
+            "美国公司用 attendance tracking 记录出勤",
+            "学校 perfect attendance award 是常见奖项"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈtɛn dəns",
+          "fastIpa": "əˈtɛndəns",
+          "notes": "三音节，重音在第二音节 ˈtɛn；首尾两个音节都弱读成 ə，别把 a 读成 /æ/。"
+        },
+        "usageNotes": "海报标音 [ə'tendəns] 方向对，本卡按美式写 əˈtɛndəns。attendance 指『出勤/出席』本身或考勤记录；请假缺勤是 absence，迟到是 tardiness，美国学校和公司都常用这两个对照词。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "deadline",
+      "chinese": "截止日期",
+      "ipa": "ˈdɛdˌlaɪn",
+      "image": "vocab/workplace/02.webp",
+      "analysis": {
+        "sense": "The last time by which something must be finished or submitted.",
+        "definition": "A fixed time or date by which a task, application, or payment must be completed, after which it is late or no longer accepted.",
+        "examples": [
+          "The deadline for the report is Friday at 5 p.m.",
+          "We moved the deadline up by two days."
+        ],
+        "forms": [
+          "deadlines"
+        ],
+        "wordFamily": [
+          {
+            "word": "dead",
+            "pos": "adjective",
+            "chinese": "死的；无生气的"
+          },
+          {
+            "word": "line",
+            "pos": "noun",
+            "chinese": "线；界线"
+          }
+        ],
+        "synonyms": [
+          "due date"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "headline"
+        ],
+        "history": "据传源自美国南北战争时期战俘营里的一条『死线』，越线者会被射杀，后来引申为不可逾越的最后期限；这一说法流传很广，但细节未必完全确凿。",
+        "mnemonic": "dead（死）+ line（线）：过了这条线就『死』了，就是最后期限。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'deadline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "职场高频词；meet/miss/extend a deadline 是最常用的三个动词搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国职场和学校都用 deadline 指最后期限。",
+          "evidence": [
+            "美国大学申请页标注 application deadline",
+            "meet the deadline 是美国职场固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɛd ˌlaɪn",
+          "fastIpa": "ˈdɛdˌlaɪn",
+          "notes": "两音节复合词，前主重音后次重音 ˈdɛdˌlaɪn；line 读 /laɪn/，结尾是 n 不是 m。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['dedlam] 把结尾的 n 写成了 m，本卡订正为 ˈdɛdˌlaɪn。deadline 强调『最后期限』，日常作业的到期日也可说 due date；赶在期限前完成是 meet the deadline，错过是 miss the deadline。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "project",
+      "chinese": "项目",
+      "ipa": "ˈprɑdʒɛkt",
+      "image": "vocab/workplace/03.webp",
+      "analysis": {
+        "sense": "A planned piece of work with a goal, done over a period of time.",
+        "definition": "A planned undertaking with a specific goal and timeline, such as building a product feature, writing a report, or renovating an office.",
+        "examples": [
+          "She leads a project to redesign the app.",
+          "The project is due at the end of the quarter."
+        ],
+        "forms": [
+          "projects"
+        ],
+        "wordFamily": [
+          {
+            "word": "project",
+            "pos": "verb",
+            "chinese": "投射；预计"
+          },
+          {
+            "word": "projection",
+            "pos": "noun",
+            "chinese": "预测；投影"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 proicere（向前抛出），pro- 向前 + iacere 扔；先有『抛出去的方案』，再发展为『项目、工程』。",
+        "mnemonic": "把想法『抛』到前面去推进，就是一个 project 项目。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'project' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；project manager、project deadline、side project 都是美国高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国科技公司 project 是日常工作单位。",
+          "evidence": [
+            "美国公司岗位名 project manager 极常见",
+            "side project 指业余项目"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈprɑ dʒɛkt",
+          "fastIpa": "ˈprɑdʒɛkt",
+          "notes": "名词重音在第一音节 ˈprɑdʒɛkt，j 读 /dʒ/；注意动词 project（投射、预计）重音移到第二音节 prəˈdʒɛkt。"
+        },
+        "usageNotes": "海报标音 ['prodʒekt] 中 ʒ 字形应为 /dʒ/，本卡按美式写 ˈprɑdʒɛkt。⚠️ 名词『项目』重音在前，动词『投射/预计』重音在后，读错重音听者会先愣一下。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "report",
+      "chinese": "报告",
+      "ipa": "rɪˈpɔrt",
+      "image": "vocab/workplace/04.webp",
+      "analysis": {
+        "sense": "A written or spoken account that gives information about something.",
+        "definition": "A document or spoken account that presents facts, findings, or progress, such as a weekly status report or a research report.",
+        "examples": [
+          "Please send me the report by noon.",
+          "The report shows sales grew 10 percent."
+        ],
+        "forms": [
+          "reports"
+        ],
+        "wordFamily": [
+          {
+            "word": "reporter",
+            "pos": "noun",
+            "chinese": "记者"
+          },
+          {
+            "word": "reportedly",
+            "pos": "adverb",
+            "chinese": "据报道"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 reportare（带回来、回报），re- 回 + portare 携带；把信息『带回来』给上级，就是报告。",
+        "mnemonic": "re（回）+ port（带）：把消息带回来，就是 report 报告。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'report' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；status report、annual report、report to（向……汇报）都是固定用法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司 weekly report、annual report 都是标准说法。",
+          "evidence": [
+            "美国上市公司每年发布 annual report",
+            "direct report 在美国职场指直接下属"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈpɔrt",
+          "fastIpa": "rɪˈpɔrt",
+          "notes": "两音节，重音在第二音节 rɪˈpɔrt；or 读 /ɔr/ 带儿化，别读成长 o 加 r 两段。"
+        },
+        "usageNotes": "海报标音 [rɪ'po:rt] 把元音写成长 o，本卡按美式写 rɪˈpɔrt。⚠️ 与《办理入职》主题里的 report 分清：那是动词『报到』，本词是名词『报告』，读音相同，靠词性和语境区分。职场里 direct report 还指『直接下属』。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "resignation",
+      "chinese": "辞职",
+      "ipa": "ˌrɛzɪɡˈneɪʃən",
+      "image": "vocab/workplace/05.webp",
+      "analysis": {
+        "sense": "The act of officially leaving a job, or a letter saying you are leaving.",
+        "definition": "A formal statement, often in writing, that you are leaving your job or position; also the act of resigning itself.",
+        "examples": [
+          "She handed in her resignation on Monday.",
+          "His resignation takes effect in two weeks."
+        ],
+        "forms": [
+          "resignations"
+        ],
+        "wordFamily": [
+          {
+            "word": "resign",
+            "pos": "verb",
+            "chinese": "辞职；辞去"
+          },
+          {
+            "word": "resigned",
+            "pos": "adjective",
+            "chinese": "顺从的；已辞职的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 resign，来自拉丁语 resignare（拆封、交还），re- 回 + signare 盖章签字；把印章交回去，就是辞去职务。",
+        "mnemonic": "re（交回）+ sign（签字盖章）：把章交回去，就是 resignation 辞职。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'resignation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "正式职场用语；hand in / submit your resignation 是标准搭配，口语里更常直接说 quit。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司离职流程里 resignation letter 是标准文件。",
+          "evidence": [
+            "美国职场 resignation letter 是正式辞职信",
+            "two weeks' notice 是美国辞职惯例说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌrɛ zɪɡ ˈneɪ ʃən",
+          "fastIpa": "ˌrɛzɪɡˈneɪʃən",
+          "notes": "四音节，主重音在第三音节 ˈneɪ，词首有次重音；g 要发音 /ɡ/，别吞掉。"
+        },
+        "usageNotes": "海报标音 [,rezɪɡ'neɪʃn] 方向对，本卡按美式写全词尾弱音节 ˌrɛzɪɡˈneɪʃən。口语说『我辞职了』常用 I quit；resignation 更正式，多用于辞职信和新闻报道。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "budget",
+      "chinese": "预算",
+      "ipa": "ˈbʌdʒɪt",
+      "image": "vocab/workplace/06.webp",
+      "analysis": {
+        "sense": "A plan for how much money will be spent, or the amount available to spend.",
+        "definition": "A financial plan that sets how much money can be spent on something over a period, or the total amount of money available for a purpose.",
+        "examples": [
+          "We need to stay within budget this quarter.",
+          "The project budget is fifty thousand dollars."
+        ],
+        "forms": [
+          "budgets"
+        ],
+        "wordFamily": [
+          {
+            "word": "budgetary",
+            "pos": "adjective",
+            "chinese": "预算的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 bougette（小皮包），据传英国财政大臣向议会提交财政计划时把文件装在皮包里打开，budget 于是成了『预算』。",
+        "mnemonic": "财政大臣打开小皮包公布花钱计划，就是 budget 预算。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'budget' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和家庭财务通用词；within budget、over budget、budget cut 都是高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司和家庭都用 budget 管理开支。",
+          "evidence": [
+            "美国人常用 budget app 记账",
+            "on a budget 在美国指手头紧、精打细算"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌ dʒɪt",
+          "fastIpa": "ˈbʌdʒɪt",
+          "notes": "两音节，重音在第一音节 ˈbʌdʒɪt；g 读 /dʒ/，词尾 t 轻读。"
+        },
+        "usageNotes": "海报标音 ['bʌdʒɪt] 中 ʒ 字形应为 /dʒ/，本卡按美式写 ˈbʌdʒɪt。budget 既可作名词『预算』也可作动词『做预算』；on a budget 不是『在预算上』，而是『预算有限、省着花』。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "vacation",
+      "chinese": "假期",
+      "ipa": "veɪˈkeɪʃən",
+      "image": "vocab/workplace/07.webp",
+      "analysis": {
+        "sense": "Time away from work or school for rest and travel.",
+        "definition": "A period of time when you are away from work or school to rest, travel, or relax; also the trip you take during that time.",
+        "examples": [
+          "We're taking a vacation in Hawaii next month.",
+          "She has ten vacation days left this year."
+        ],
+        "forms": [
+          "vacations"
+        ],
+        "wordFamily": [
+          {
+            "word": "vacate",
+            "pos": "verb",
+            "chinese": "腾出；离开"
+          },
+          {
+            "word": "vacant",
+            "pos": "adjective",
+            "chinese": "空着的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 vacare（空着、闲着），vacation 本义是『空出来的时间』，后来专指离开工作去休息的假期。",
+        "mnemonic": "vac- 是『空』：把工作清空一段时间，就是 vacation 假期。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'vacation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "美国日常高频词；vacation days、on vacation、vacation time 都是固定说法。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "『假期、休假旅行』义是美式标志词；英式日常更常说 holiday，holiday 在美国主要指法定节假日。",
+          "evidence": [
+            "美国公司福利写 paid vacation days",
+            "美国人问 How was your vacation 是寒暄常句"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "veɪ ˈkeɪ ʃən",
+          "fastIpa": "veɪˈkeɪʃən",
+          "notes": "三音节，重音在第二音节 ˈkeɪ；首音节读 /veɪ/，不是 /və/，更没有 r 音。"
+        },
+        "usageNotes": "⚠️ 海报标音 [ver'keɪʃn] 多了一个 r 音，本卡订正为 veɪˈkeɪʃən。⚠️ 在美国说假期用 vacation；holiday 多指感恩节、圣诞节这类法定节假日。带薪假期在美国公司常缩写为 PTO。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "client",
+      "chinese": "客户",
+      "ipa": "ˈklaɪənt",
+      "image": "vocab/workplace/08.webp",
+      "analysis": {
+        "sense": "A person or company that pays for professional services.",
+        "definition": "A person or organization that buys professional services, such as legal, consulting, or design work, from a person or firm.",
+        "examples": [
+          "Our biggest client renewed the contract.",
+          "She meets clients at their offices."
+        ],
+        "forms": [
+          "clients"
+        ],
+        "wordFamily": [
+          {
+            "word": "clientele",
+            "pos": "noun",
+            "chinese": "客户群"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 cliens（受庇护者、依附者），古罗马平民依附贵族寻求庇护，后来发展为『接受专业服务的人』。",
+        "mnemonic": "古代受贵族庇护的人，今天就是接受专业服务的 client 客户。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'client' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "专业服务行业用语；client meeting、client base 是固定搭配，零售业更常用 customer。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国律所、咨询公司都称服务对象为 client。",
+          "evidence": [
+            "美国律所称当事人为 client",
+            "client-facing role 是美国招聘高频词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈklaɪ ənt",
+          "fastIpa": "ˈklaɪənt",
+          "notes": "两音节，重音在第一音节 ˈklaɪənt；i 读双元音 /aɪ/，不是 r 音。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['klarənt] 把 /aɪ/ 写成了 r，本卡订正为 ˈklaɪənt。⚠️ client 多指律师、咨询、设计等专业服务的客户；商店里买东西的顾客是 customer，两者别混用。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "conference",
+      "chinese": "会议",
+      "ipa": "ˈkɑnfɚəns",
+      "image": "vocab/workplace/09.webp",
+      "analysis": {
+        "sense": "A large formal meeting where people discuss a topic over one or more days.",
+        "definition": "A formal gathering, often lasting several days, where people in a field meet to present talks, discuss ideas, and network.",
+        "examples": [
+          "She's speaking at a tech conference in Austin.",
+          "The conference runs from Monday to Wednesday."
+        ],
+        "forms": [
+          "conferences"
+        ],
+        "wordFamily": [
+          {
+            "word": "confer",
+            "pos": "verb",
+            "chinese": "商议；授予"
+          },
+          {
+            "word": "conference room",
+            "pos": "noun",
+            "chinese": "会议室"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 confer，来自拉丁语 conferre（带到一起），con- 一起 + ferre 带；把人『带到一起』讨论，就是会议。",
+        "mnemonic": "con（一起）+ fer（带）：把人带到一起开大会，就是 conference。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'conference' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和学术通用词；conference call、press conference、conference room 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国行业大会、学术会议都叫 conference。",
+          "evidence": [
+            "美国科技圈 yearly conference 是行业盛会",
+            "conference room 是美国办公室标配说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑn fɚ əns",
+          "fastIpa": "ˈkɑnfɚəns",
+          "notes": "三音节，重音在第一音节 ˈkɑn；第二音节弱读儿化 /fɚ/，词尾弱读 /əns/，别逐个重读。"
+        },
+        "usageNotes": "海报标音 ['kunferans] 首音节元音误标，本卡按美式写 ˈkɑnfɚəns。⚠️ conference 是大型正式会议（行业大会、学术会议）；日常小会是 meeting，电话会议是 conference call。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "proposal",
+      "chinese": "提案",
+      "ipa": "prəˈpoʊzəl",
+      "image": "vocab/workplace/10.webp",
+      "analysis": {
+        "sense": "A formal plan or suggestion put forward for others to consider.",
+        "definition": "A formal suggestion or plan presented to a group for discussion and approval, often in writing, such as a business or research proposal.",
+        "examples": [
+          "We submitted a proposal for the new project.",
+          "The board approved her proposal."
+        ],
+        "forms": [
+          "proposals"
+        ],
+        "wordFamily": [
+          {
+            "word": "propose",
+            "pos": "verb",
+            "chinese": "提议；求婚"
+          },
+          {
+            "word": "proposition",
+            "pos": "noun",
+            "chinese": "提议；主张"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 propose，来自拉丁语 proponere（摆到前面），pro- 向前 + ponere 放；把方案『摆到台面上』，就是提案。",
+        "mnemonic": "pro（向前）+ pose（放）：把方案摆到前面，就是 proposal 提案。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'proposal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场正式程度中等；submit a proposal、proposal deadline 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司竞标、学校申请都交 proposal。",
+          "evidence": [
+            "美国政府招标要求 submit a proposal",
+            "research proposal 是美国研究生申请材料"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "prə ˈpoʊ zəl",
+          "fastIpa": "prəˈpoʊzəl",
+          "notes": "三音节，重音在第二音节 ˈpoʊ；s 读浊音 /z/，词尾是成音节 /zəl/。"
+        },
+        "usageNotes": "海报标音 [pre'poozl] 首音节应弱读，本卡按美式写 prəˈpoʊzəl。proposal 是正式提交的方案；口头随口一提的想法是 idea 或 suggestion。求婚也叫 proposal，如 marriage proposal。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "negotiation",
+      "chinese": "谈判",
+      "ipa": "nɪˌɡoʊʃiˈeɪʃən",
+      "image": "vocab/workplace/11.webp",
+      "analysis": {
+        "sense": "Discussion between two sides aimed at reaching an agreement.",
+        "definition": "A formal discussion between two or more parties who are trying to reach an agreement on price, terms, salary, or other conditions.",
+        "examples": [
+          "Salary negotiation is normal after a job offer.",
+          "The negotiations lasted three weeks."
+        ],
+        "forms": [
+          "negotiations"
+        ],
+        "wordFamily": [
+          {
+            "word": "negotiate",
+            "pos": "verb",
+            "chinese": "谈判；协商"
+          },
+          {
+            "word": "negotiator",
+            "pos": "noun",
+            "chinese": "谈判者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 negotiari（做生意、处理事务），由 neg-（不）+ otium（闲暇）构成，本义是『不得闲地忙事务』，后来专指谈判协商。",
+        "mnemonic": "neg（不）+ oti（闲）：没空闲、坐下来谈条件，就是 negotiation 谈判。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'negotiation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "商务和外交用语；salary negotiation、under negotiation 是美国职场高频说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国求职谈薪资就叫 salary negotiation。",
+          "evidence": [
+            "美国求职指南必讲 salary negotiation",
+            "contract negotiation 是美国体育新闻常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "nɪ ˌɡoʊ ʃi ˈeɪ ʃən",
+          "fastIpa": "nɪˌɡoʊʃiˈeɪʃən",
+          "notes": "五音节，主重音在第四音节 ˈeɪ，第二音节有次重音；ti 读 /ʃi/，别读成 /ti/。"
+        },
+        "usageNotes": "海报标音 [m,gooʃi'eɪʃn] 首字符写成了 m、oo 应为双元音 /oʊ/，本卡按美式写 nɪˌɡoʊʃiˈeɪʃən。日常『商量』用 discuss 就够了；negotiation 指双方各有立场、要谈出条件的正式谈判，如谈薪资、谈合同。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "document",
+      "chinese": "文件",
+      "ipa": "ˈdɑkjəmənt",
+      "image": "vocab/workplace/12.webp",
+      "analysis": {
+        "sense": "A written or electronic record that contains information.",
+        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
+        "examples": [
+          "Please sign the document and send it back.",
+          "I saved the document to the shared drive."
+        ],
+        "forms": [
+          "documents"
+        ],
+        "wordFamily": [
+          {
+            "word": "documentation",
+            "pos": "noun",
+            "chinese": "文档；证明文件"
+          },
+          {
+            "word": "documentary",
+            "pos": "noun",
+            "chinese": "纪录片"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
+        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "evidence": [
+            "美国入职要签一堆 documents",
+            "Google Docs 在美国日常就叫 document"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɑ kjə mənt",
+          "fastIpa": "ˈdɑkjəmənt",
+          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+        },
+        "usageNotes": "海报标音 ['dokjument] 方向接近，本卡按美式写 ˈdɑkjəmənt。document 既可指纸质文件也可指电子文档；动词 document 是『记录、留档』，如 document the process。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "efficiency",
+      "chinese": "效率",
+      "ipa": "ɪˈfɪʃənsi",
+      "image": "vocab/workplace/13.webp",
+      "analysis": {
+        "sense": "The ability to do something well without wasting time, money, or energy.",
+        "definition": "The quality of achieving good results with little wasted time, effort, or resources; how productively a person, team, or machine works.",
+        "examples": [
+          "The new tool improved our efficiency a lot.",
+          "Energy efficiency saves money on bills."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "efficient",
+            "pos": "adjective",
+            "chinese": "高效的"
+          },
+          {
+            "word": "efficiently",
+            "pos": "adverb",
+            "chinese": "高效地"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "inefficiency"
+        ],
+        "confusables": [],
+        "history": "源自 efficient，来自拉丁语 efficere（做出来、达成），ex- 出 + facere 做；能把事情『做出来』而不浪费，就是效率。",
+        "mnemonic": "efficient（高效的）+ -cy，高效的程度就是 efficiency 效率。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'efficiency' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和技术通用词；energy efficiency、work efficiency、efficiency gains 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司绩效和能耗标签都用 efficiency。",
+          "evidence": [
+            "美国电器有 energy efficiency 标签",
+            "efficiency apartment 在美国指单间公寓"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪ ˈfɪ ʃən si",
+          "fastIpa": "ɪˈfɪʃənsi",
+          "notes": "四音节，重音在第二音节 ˈfɪ；ci 读 /ʃ/，词尾 -cy 读 /si/。"
+        },
+        "usageNotes": "海报标音 [ɪ'fɪʃnsi] 方向对，本卡按美式写全弱音节 ɪˈfɪʃənsi。efficiency 是不可数名词，一般不加 s；形容词是 efficient，别把 efficient 和 effective（有效的）混为一谈。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "contract",
+      "chinese": "合同",
+      "ipa": "ˈkɑnˌtrækt",
+      "image": "vocab/workplace/14.webp",
+      "analysis": {
+        "sense": "A formal written agreement that is legally binding.",
+        "definition": "A formal agreement between two or more parties, usually written and signed, that creates legal obligations for each side.",
+        "examples": [
+          "Read the contract carefully before you sign it.",
+          "Her contract runs through next June."
+        ],
+        "forms": [
+          "contracts"
+        ],
+        "wordFamily": [
+          {
+            "word": "contractor",
+            "pos": "noun",
+            "chinese": "承包商；合同工"
+          },
+          {
+            "word": "contractual",
+            "pos": "adjective",
+            "chinese": "合同的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "contrast"
+        ],
+        "history": "源自拉丁语 contrahere（拉到一起、订约），con- 一起 + trahere 拉；把双方『拉到一起』绑定的，就是合同。",
+        "mnemonic": "con（一起）+ tract（拉）：把双方拉到一起绑住，就是 contract 合同。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'contract' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "法律和职场正式用语；sign a contract、contract terms、under contract 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房、入职、签约都用 contract。",
+          "evidence": [
+            "美国租房要签 lease contract",
+            "independent contractor 是美国税务身份说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑn ˌtrækt",
+          "fastIpa": "ˈkɑnˌtrækt",
+          "notes": "名词主重音在第一音节、第二音节次重音 ˈkɑnˌtrækt；动词 contract（收缩、订约）重音移到第二音节 kənˈtrækt。"
+        },
+        "usageNotes": "海报标音 ['kontrækt] 方向接近，本卡按美式写 ˈkɑnˌtrækt。⚠️ 名词『合同』重音在前，动词『收缩』重音在后；别和 contrast（对比）听混，两词只差中间一个音。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "teamwork",
+      "chinese": "团队合作",
+      "ipa": "ˈtimˌwɝk",
+      "image": "vocab/workplace/15.webp",
+      "analysis": {
+        "sense": "Working together with others in a group to achieve a shared goal.",
+        "definition": "The combined effort of a group of people working together effectively, where each member contributes toward a common goal.",
+        "examples": [
+          "Good teamwork got the launch done on time.",
+          "The job requires strong teamwork skills."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "team",
+            "pos": "noun",
+            "chinese": "团队"
+          },
+          {
+            "word": "teammate",
+            "pos": "noun",
+            "chinese": "队友"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 team + work 构成的复合词：team 源自古英语 tēam（后代、家系，后指一组人、一队牲口），work 源自古英语 weorc（工作）；teamwork 19 世纪成词，随着现代企业组织兴起而流行。",
+        "mnemonic": "team（团队）+ work（工作）：团队一起干活，就是 teamwork 团队合作。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'teamwork' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；teamwork skills 是美国招聘和绩效评估的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司价值观和招聘要求里 teamwork 是标配词。",
+          "evidence": [
+            "美国招聘广告常写 teamwork skills",
+            "teamwork makes the dream work 是美国流行语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtim ˌwɝk",
+          "fastIpa": "ˈtimˌwɝk",
+          "notes": "两音节复合词，前主重音后次重音 ˈtimˌwɝk；work 的 or 读重读儿化音 /ɝ/。"
+        },
+        "usageNotes": "海报标音 ['ti:mwə:rk] 中 work 的元音应为重读儿化音，本卡按美式写 ˈtimˌwɝk。teamwork 是不可数名词；说『队友』是 teammate，『团队精神』也可说 team spirit。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "overtime",
+      "chinese": "加班",
+      "ipa": "ˈoʊvɚˌtaɪm",
+      "image": "vocab/workplace/16.webp",
+      "analysis": {
+        "sense": "Time worked beyond regular working hours, or pay for that extra time.",
+        "definition": "Hours worked beyond the normal schedule, and the extra pay received for those hours, often at a higher rate.",
+        "examples": [
+          "She worked overtime three nights this week.",
+          "Overtime pay is time and a half."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "over",
+            "pos": "preposition",
+            "chinese": "超过"
+          },
+          {
+            "word": "time",
+            "pos": "noun",
+            "chinese": "时间"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 over（超过）+ time（时间）构成的复合词，字面就是『超出正常工时的时间』，后来也指加班费。",
+        "mnemonic": "over（超过）+ time（时间）：超过正常工时的时间，就是 overtime 加班。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'overtime' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "职场日常词；work overtime、overtime pay 是固定搭配，体育里还指加时赛。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国劳动法和工资单上 overtime 是正式术语。",
+          "evidence": [
+            "美国工资单单列 overtime pay",
+            "NBA 加时赛也叫 overtime"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈoʊ vɚ ˌtaɪm",
+          "fastIpa": "ˈoʊvɚˌtaɪm",
+          "notes": "三音节，主重音在第一音节 ˈoʊ，time 有次重音；首音节是双元音 /oʊ/，不是长 oo。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['oovertarm] 把双元音写成 oo、把 /aɪ/ 写成 r，本卡订正为 ˈoʊvɚˌtaɪm。美国加班费常见说法是 time and a half（1.5 倍工资）；体育比赛的『加时赛』也叫 overtime。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "benefit",
+      "chinese": "福利",
+      "ipa": "ˈbɛnɪfɪt",
+      "image": "vocab/workplace/17.webp",
+      "analysis": {
+        "sense": "An advantage or extra thing an employer provides, such as health insurance.",
+        "definition": "Something good or helpful that you receive, especially extras from an employer such as health insurance, paid leave, or a retirement plan.",
+        "examples": [
+          "Health insurance is her most important benefit.",
+          "The job comes with great benefits."
+        ],
+        "forms": [
+          "benefits"
+        ],
+        "wordFamily": [
+          {
+            "word": "beneficial",
+            "pos": "adjective",
+            "chinese": "有益的"
+          },
+          {
+            "word": "beneficiary",
+            "pos": "noun",
+            "chinese": "受益人"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 beneficium（恩惠、好处），由 bene（好）+ -ficium（源自 facere，做）构成；『为你做的好事、给的好处』发展为福利、益处。",
+        "mnemonic": "bene（好）+ -fic（做，源自 facere）：公司为你做的好事、给的好处，就是 benefit 福利。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'benefit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；employee benefits、benefits package 是美国求职谈判的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国求职时 benefits 指医保、假期等福利包。",
+          "evidence": [
+            "美国 offer 谈判必谈 benefits package",
+            "open enrollment 是美国选 benefits 的时期"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɛ nɪ fɪt",
+          "fastIpa": "ˈbɛnɪfɪt",
+          "notes": "三音节，重音在第一音节 ˈbɛnɪfɪt；后两个音节弱读，t 轻读。"
+        },
+        "usageNotes": "海报标音 ['benɪfɪt] 方向对，本卡按美式写 ˈbɛnɪfɪt。⚠️ 指公司福利时多用复数 benefits（医保、假期、退休计划一整包）；单数 benefit 更常指『好处、益处』。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "salary",
+      "chinese": "薪水",
+      "ipa": "ˈsælɚi",
+      "image": "vocab/workplace/18.webp",
+      "analysis": {
+        "sense": "Fixed pay received regularly for a job, usually stated per year.",
+        "definition": "A fixed amount of money paid regularly by an employer for work, usually quoted as a yearly figure and paid monthly or biweekly.",
+        "examples": [
+          "Her starting salary is ninety thousand dollars.",
+          "The company pays her salary every two weeks."
+        ],
+        "forms": [
+          "salaries"
+        ],
+        "wordFamily": [
+          {
+            "word": "salaried",
+            "pos": "adjective",
+            "chinese": "拿固定薪水的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "celery"
+        ],
+        "history": "源自拉丁语 salarium，民间说法称罗马士兵领钱买盐（sal 是盐），但这多半是传说；可以确定的是它很早就指固定发放的报酬。",
+        "mnemonic": "传说 salary 和盐有关：古代拿钱买盐，今天拿固定薪水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'salary' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；starting salary、salary range、annual salary 是美国求职高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国招聘广告常标注 salary range。",
+          "evidence": [
+            "美国多州要求招聘广告写 salary range",
+            "salary negotiation 是美国求职必修课"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsæ lɚ i",
+          "fastIpa": "ˈsælɚi",
+          "notes": "三音节，重音在第一音节 ˈsælɚi；首元音是 /æ/，词尾是 /ɚi/，没有 n 音。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['seelan] 严重失真，结尾并无 n 音，本卡订正为 ˈsælɚi。salary 指固定年薪（白领多用），按小时计酬是 wage/hourly pay；别和 celery（芹菜）听混。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "promotion",
+      "chinese": "晋升",
+      "ipa": "prəˈmoʊʃən",
+      "image": "vocab/workplace/19.webp",
+      "analysis": {
+        "sense": "Being moved to a higher position at work with more responsibility and pay.",
+        "definition": "An advancement to a higher rank or job title, usually with greater responsibility and higher pay, given for good performance.",
+        "examples": [
+          "She earned a promotion to senior manager.",
+          "He's hoping for a promotion this year."
+        ],
+        "forms": [
+          "promotions"
+        ],
+        "wordFamily": [
+          {
+            "word": "promote",
+            "pos": "verb",
+            "chinese": "晋升；推广"
+          },
+          {
+            "word": "promotional",
+            "pos": "adjective",
+            "chinese": "促销的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "demotion"
+        ],
+        "confusables": [],
+        "history": "源自 promote，来自拉丁语 promovere（向前推进），pro- 向前 + movere 动；把人『向前推』一级，就是晋升。",
+        "mnemonic": "pro（向前）+ motion（动）：被向前推一级，就是 promotion 晋升。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about the workplace showing the English word 'promotion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场通用词；get a promotion、promotion criteria 是固定搭配，商业里还指促销推广。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公司晋升流程就叫 promotion cycle。",
+          "evidence": [
+            "美国科技公司有 promotion packet 说法",
+            "Black Friday promotion 在美国指促销活动"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "prə ˈmoʊ ʃən",
+          "fastIpa": "prəˈmoʊʃən",
+          "notes": "三音节，重音在第二音节 ˈmoʊ；首音节弱读 /prə/，ti 读 /ʃ/。"
+        },
+        "usageNotes": "海报标音 [pre'mooʃn] 首音节应弱读、oo 应为双元音，本卡按美式写 prəˈmoʊʃən。⚠️ promotion 在职场是『晋升』，在商场是『促销/推广』，靠语境区分；反义词 demotion 是『降职』。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1161 @@
+{
+  "id": "common-tools",
+  "accent": "amber",
+  "theme": "常见工具",
+  "themeEn": "Common Tools",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ac9927e000000001500921c?type=video&xsec_token=ABZgXu0W24DBqub0lGh_-pTy3lCDltZfU29Lb2EIvHXbs=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|常见工具的英语词汇",
+  "description": "本主题海报疑似 AI 生成：个别释义汉字错置、标音层有个别字符失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "bucket",
+      "chinese": "水桶",
+      "ipa": "ˈbʌkɪt",
+      "image": "vocab/common-tools/01.webp",
+      "analysis": {
+        "sense": "An open container with a handle, used for carrying water, paint, or other things.",
+        "definition": "A round open container, usually with a handle over the top, for carrying liquids or loose material such as water, sand, or paint.",
+        "examples": [
+          "Fill the bucket with soapy water.",
+          "He carried a bucket of paint up the ladder."
+        ],
+        "forms": [
+          "buckets"
+        ],
+        "wordFamily": [
+          {
+            "word": "bucketful",
+            "pos": "noun",
+            "chinese": "一桶的量"
+          }
+        ],
+        "synonyms": [
+          "pail"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语一类表示『小桶』的词，英语里 13 世纪左右已在用；从木桶到塑料桶，形状一直是敞口加提梁。",
+        "mnemonic": "bucket 提水：记住 bu- 的短促 /ʌ/，一桶水拎起来就走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'bucket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家里、工地、清洁都用的日常词；a bucket of water 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 pail 也常见，尤其指小一点的提桶，bucket 更通用。",
+          "evidence": [
+            "美国五金店货架标 5-gallon bucket",
+            "mop bucket 是拖把桶的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌ kɪt",
+          "fastIpa": "ˈbʌkɪt",
+          "notes": "重音在第一音节；bu 读 /bʌ/，不要读成 /bu/；词尾 -et 弱读 /ɪt/。"
+        },
+        "usageNotes": "⚠️ 海报标音 ['bukit] 把第一音节元音标成了 /u/，本卡按美式订正为 ˈbʌkɪt。pail 是近义词，美国人说 mop bucket（拖把桶）、paint bucket 都用 bucket。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "hammer",
+      "chinese": "锤子",
+      "ipa": "ˈhæmɚ",
+      "image": "vocab/common-tools/02.webp",
+      "analysis": {
+        "sense": "A tool with a heavy metal head on a handle, used for hitting nails into wood.",
+        "definition": "A hand tool with a heavy head fixed to a handle, used for driving nails, breaking things, or shaping metal; the claw end of a claw hammer pulls nails out.",
+        "examples": [
+          "Tap the nail in gently with the hammer.",
+          "He hit his thumb with the hammer."
+        ],
+        "forms": [
+          "hammers"
+        ],
+        "wordFamily": [
+          {
+            "word": "hammer",
+            "pos": "verb",
+            "chinese": "用锤子敲；反复敲打"
+          },
+          {
+            "word": "claw hammer",
+            "pos": "noun",
+            "chinese": "羊角锤"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 hamor，日耳曼语族的同源词遍布北欧；石器时代的石锤一路演变成今天的钢头木柄。",
+        "mnemonic": "hammer 敲钉子：ham- 张大嘴 /hæm/，一锤一下。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'hammer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；动词义『反复敲打、猛击』也很常用，如 hammer on the door。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 claw hammer（羊角锤）是最常见的家用款。",
+          "evidence": [
+            "美国工具区 claw hammer 是标配款式",
+            "hammer and nails 是固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhæ mɚ",
+          "fastIpa": "ˈhæmɚ",
+          "notes": "重音在第一音节；ha 读 /hæ/ 张大嘴，词尾 -er 弱读成儿化的 /ɚ/。"
+        },
+        "usageNotes": "海报标音 ['hæmər] 方向对，本卡按美式把词尾写成儿化音 ˈhæmɚ。mallet 是木槌/橡皮槌（头大而软），和铁头的 hammer 不是一回事。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "screwdriver",
+      "chinese": "螺丝刀",
+      "ipa": "ˈskruˌdraɪvɚ",
+      "image": "vocab/common-tools/03.webp",
+      "analysis": {
+        "sense": "A tool with a flat or cross-shaped tip, used for turning screws.",
+        "definition": "A hand tool with a handle and a shaped tip that fits into the head of a screw so you can turn it in or out; flathead and Phillips are the two common tip types.",
+        "examples": [
+          "Use a Phillips screwdriver for these screws.",
+          "The screwdriver slipped and scratched the wood."
+        ],
+        "forms": [
+          "screwdrivers"
+        ],
+        "wordFamily": [
+          {
+            "word": "screw",
+            "pos": "noun",
+            "chinese": "螺丝"
+          },
+          {
+            "word": "drive",
+            "pos": "verb",
+            "chinese": "驱动；拧入"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "screw（螺丝）加 driver（驱动者）：字面就是『拧螺丝的家伙』；screw 本身经古法语而来，螺纹紧固件普及后这个复合词才流行。",
+        "mnemonic": "screw + driver：开车一样把螺丝『开』进去，就是螺丝刀。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'screwdriver' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；买的时候要分 flathead（平头/一字）和 Phillips（十字）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；Phillips 是美国人发明的十字槽，Phillips screwdriver 在美国是固定说法。",
+          "evidence": [
+            "美国工具套装标 flathead and Phillips screwdrivers",
+            "cordless screwdriver 指充电式电动螺丝刀"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈskru ˌdraɪ vɚ",
+          "fastIpa": "ˈskruˌdraɪvɚ",
+          "notes": "主重音在 screw，driver 带次重音；screw 读 /skru/，dri 读 /draɪ/，词尾弱读 /vɚ/。"
+        },
+        "usageNotes": "海报标音 ['skru:draiver] 用长音冒号和字母拼写，本卡按美式重标 ˈskruˌdraɪvɚ。⚠️ 同名鸡尾酒 screwdriver 是伏特加加橙汁，靠语境区分。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "mop",
+      "chinese": "拖把",
+      "ipa": "mɑp",
+      "image": "vocab/common-tools/04.webp",
+      "analysis": {
+        "sense": "A tool with a long handle and a head of cloth or strings, used for washing floors.",
+        "definition": "A cleaning tool with a long handle and a head made of cloth strips, sponge, or microfiber, used wet to wash floors.",
+        "examples": [
+          "Wring out the mop before you start.",
+          "She mopped the kitchen floor after dinner."
+        ],
+        "forms": [
+          "mops"
+        ],
+        "wordFamily": [
+          {
+            "word": "mop",
+            "pos": "verb",
+            "chinese": "用拖把拖（地）"
+          },
+          {
+            "word": "mop bucket",
+            "pos": "noun",
+            "chinese": "拖把桶"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "可能源自拉丁语 mappa（布巾）：最早的拖把就是绑在长杆上的一块布，吸水擦地，原理几百年没变。",
+        "mnemonic": "mop 拖地：短短一个音节 /mɑp/，像拖把往地上一按。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'mop' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常词；动词 mop the floor 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市 spin mop（旋转拖把）、flat mop（平板拖把）都是货架上的常见说法。",
+          "evidence": [
+            "美国超市清洁区 spin mop 占一整排",
+            "mop and bucket 常成对出现"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mɑp",
+          "fastIpa": "mɑp",
+          "notes": "单音节，元音是开口的 /ɑ/，嘴巴张大，不要读成 /moʊp/。"
+        },
+        "usageNotes": "海报标音 [māp] 用长音符号标元音，本卡按美式写 mɑp。⚠️ 和 map（地图 /mæp/）只差元音：mop 是 /ɑ/，map 是 /æ/。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "wrench",
+      "chinese": "扳手",
+      "ipa": "rɛntʃ",
+      "image": "vocab/common-tools/05.webp",
+      "analysis": {
+        "sense": "A metal tool used for gripping and turning nuts and bolts.",
+        "definition": "A hand tool with jaws that grip a nut or bolt so you can turn it tight or loose; an adjustable wrench fits many sizes.",
+        "examples": [
+          "Tighten the bolt with a wrench.",
+          "Hand me the adjustable wrench, please."
+        ],
+        "forms": [
+          "wrenches"
+        ],
+        "wordFamily": [
+          {
+            "word": "wrench",
+            "pos": "verb",
+            "chinese": "猛拧；扭伤"
+          },
+          {
+            "word": "adjustable wrench",
+            "pos": "noun",
+            "chinese": "活扳手"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 wrencan（扭转）：扳手的核心动作就是『拧』，词义从扭转动作落到扭转用的工具上。",
+        "mnemonic": "wrench 拧螺母：w 不发音，开口就是 /rɛntʃ/，像把螺母猛地一拧。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'wrench' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；adjustable wrench（活扳手）、socket wrench（套筒扳手）是美国五金店的常见分类。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "wrench 是美式说法；英式英语里同一件工具叫 spanner，美国人基本不用 spanner。",
+          "evidence": [
+            "美国五金店货架分类写 wrenches",
+            "英式 spanner 在美国工具区几乎见不到"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɛntʃ",
+          "fastIpa": "rɛntʃ",
+          "notes": "w 不发音；元音是 /ɛ/，结尾 /ntʃ/ 三个辅音连读，不要吞掉 t。"
+        },
+        "usageNotes": "海报标音 [rentʃ] 方向对，本卡按美式把元音写成 /ɛ/：rɛntʃ。⚠️ 英式说法 spanner 在美国不通用，去五金店要说 wrench。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "broom",
+      "chinese": "扫帚",
+      "ipa": "brum",
+      "image": "vocab/common-tools/06.webp",
+      "analysis": {
+        "sense": "A brush with a long handle, used for sweeping floors.",
+        "definition": "A long-handled brush with stiff bristles, used for sweeping dust and dirt off floors; a dustpan collects what it sweeps up.",
+        "examples": [
+          "Sweep the porch with the broom.",
+          "She grabbed a broom and dustpan to clean up the glass."
+        ],
+        "forms": [
+          "brooms"
+        ],
+        "wordFamily": [
+          {
+            "word": "broomstick",
+            "pos": "noun",
+            "chinese": "扫帚柄"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 brōm，本指金雀花这种灌木——早期的扫帚就是捆一把金雀花的枝条，植物名慢慢变成了工具名。",
+        "mnemonic": "broom 扫地：oo 读长音 /u/，扫帚一挥，灰尘全走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'broom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "家务日常词；broom and dustpan（扫帚和簸箕）是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国超市 push broom 指推式大扫帚，angle broom 指斜角扫帚。",
+          "evidence": [
+            "美国超市清洁区 broom and dustpan 成套卖",
+            "push broom 是车库清扫的常见款"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "brum",
+          "fastIpa": "brum",
+          "notes": "单音节，oo 读 /u/；也有人读 /brʊm/，两种都可接受。"
+        },
+        "usageNotes": "海报标音 [brum] 与美式一致，本卡保留 brum。扫的动作是 sweep，簸箕是 dustpan，三件套一起记。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "pliers",
+      "chinese": "钳子",
+      "ipa": "ˈplaɪɚz",
+      "image": "vocab/common-tools/07.webp",
+      "analysis": {
+        "sense": "A tool with two handles and jaws, used for gripping, bending, or cutting wire.",
+        "definition": "A hand tool with two handles joined at a pivot and jaws at the end, used for gripping small objects, bending wire, or pulling nails; needle-nose pliers have long thin jaws.",
+        "examples": [
+          "Pull the nail out with pliers.",
+          "He bent the wire with a pair of pliers."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "needle-nose pliers",
+            "pos": "noun",
+            "chinese": "尖嘴钳"
+          },
+          {
+            "word": "ply",
+            "pos": "verb",
+            "chinese": "弯曲；使用（工具）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "来自 ply（弯曲）加 -er：字面是『用来弯东西的工具』，16 世纪起指这种双柄夹钳，法语 plier（弯曲）是同源词。",
+        "mnemonic": "pliers 夹东西：ply 是弯，钳子一夹一弯，词尾永远带 s。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'pliers' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；needle-nose pliers（尖嘴钳）、locking pliers（大力钳）是美国五金店常见分类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国工具套装里 pliers 是标配件，a pair of pliers 是固定说法。",
+          "evidence": [
+            "美国工具套装清单里 pliers 与 wrench 并列",
+            "needle-nose pliers 是电工常用款"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈplaɪ ɚz",
+          "fastIpa": "ˈplaɪɚz",
+          "notes": "重音在第一音节；ply 读 /plaɪ/，词尾 -ers 弱读成儿化的 /ɚz/。"
+        },
+        "usageNotes": "海报标音 ['plaɪərz] 方向对，本卡按美式把词尾写成儿化音 ˈplaɪɚz。⚠️ pliers 永远带 s，按复数处理：一把钳子说 a pair of pliers，动词用 are。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "rake",
+      "chinese": "耙子",
+      "ipa": "reɪk",
+      "image": "vocab/common-tools/08.webp",
+      "analysis": {
+        "sense": "A garden tool with a long handle and teeth, used for gathering leaves or leveling soil.",
+        "definition": "A long-handled garden tool with a row of teeth at the end, used for gathering leaves and grass or smoothing soil.",
+        "examples": [
+          "Rake the leaves into a pile.",
+          "He leveled the soil with a rake."
+        ],
+        "forms": [
+          "rakes"
+        ],
+        "wordFamily": [
+          {
+            "word": "rake",
+            "pos": "verb",
+            "chinese": "耙；搂集"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 raca，与德语 Rechen 同源；几千年里形制没大变，就是长柄加一排齿。",
+        "mnemonic": "rake 耙落叶：/reɪk/ 一耙一搂，叶子成堆。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'rake' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "园艺日常词；秋天 rake leaves（耙落叶）是美国郊区家庭的固定活计。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国园艺区 leaf rake（落叶耙）、garden rake（园艺耙）是常见分类。",
+          "evidence": [
+            "美国秋季 leaf rake 摆在园艺区入口",
+            "rake the leaves 是秋天的高频搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "reɪk",
+          "fastIpa": "reɪk",
+          "notes": "单音节，双元音 /eɪ/ 从 /e/ 滑向 /ɪ/，不要读成 /ræk/。"
+        },
+        "usageNotes": "海报标音 [reik] 用 ei 拼双元音，本卡按标准 IPA 写 reɪk。动词 rake leaves 就是耙落叶，名词动词同形。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "saw",
+      "chinese": "锯子",
+      "ipa": "sɔ",
+      "image": "vocab/common-tools/09.webp",
+      "analysis": {
+        "sense": "A tool with a toothed blade, used for cutting wood or metal.",
+        "definition": "A cutting tool with a blade edged with sharp teeth; you move it back and forth, or a motor drives it, to cut wood, metal, or plastic.",
+        "examples": [
+          "Cut the board with a saw.",
+          "The saw blade is dull and needs replacing."
+        ],
+        "forms": [
+          "saws"
+        ],
+        "wordFamily": [
+          {
+            "word": "saw",
+            "pos": "verb",
+            "chinese": "锯"
+          },
+          {
+            "word": "chainsaw",
+            "pos": "noun",
+            "chinese": "电锯（链锯）"
+          },
+          {
+            "word": "sawdust",
+            "pos": "noun",
+            "chinese": "锯末"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 saga，与拉丁语 secare（切）同源；齿刃来回拉切的原理从青铜时代一直用到电锯。",
+        "mnemonic": "saw 锯木头：/sɔ/ 张口长音，像锯子来回拉的声响。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'saw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；hand saw（手锯）、circular saw（圆锯）、chainsaw（链锯）按动力和形状分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 circular saw、table saw 是电动工具区的常见分类。",
+          "evidence": [
+            "美国工具区 saws 占一整面墙",
+            "sawdust 是木工车间的日常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sɔ",
+          "fastIpa": "sɔ",
+          "notes": "单音节，元音是开口的 /ɔ/，不要读成 /soʊ/；美国部分地区读 /sɑ/ 也可接受。"
+        },
+        "usageNotes": "⚠️ 海报标音 [so:] 把元音标成了长 o，本卡按美式订正为 sɔ。注意 saw 也是 see 的过去式（看见了），靠语境区分。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "shovel",
+      "chinese": "铲子",
+      "ipa": "ˈʃʌvəl",
+      "image": "vocab/common-tools/10.webp",
+      "analysis": {
+        "sense": "A tool with a broad blade and a handle, used for digging and moving dirt or snow.",
+        "definition": "A tool with a broad, often curved blade on a long handle, used for digging holes and lifting or moving dirt, sand, or snow.",
+        "examples": [
+          "Dig a hole with the shovel.",
+          "He shoveled snow off the driveway."
+        ],
+        "forms": [
+          "shovels"
+        ],
+        "wordFamily": [
+          {
+            "word": "shovel",
+            "pos": "verb",
+            "chinese": "铲；用铲子挖"
+          },
+          {
+            "word": "snow shovel",
+            "pos": "noun",
+            "chinese": "雪铲"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 scofl，与 shove（推）同源：铲的动作就是把刃口推进土里再抬起来，词根里藏着这个动作。",
+        "mnemonic": "shovel 铲土：shove 是推，把铲子推进土里就是 shovel。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'shovel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；冬天 snow shovel（雪铲）、shovel snow（铲雪）是美国北方的高频说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国冬季 snow shovel 是超市门口的季节性标配。",
+          "evidence": [
+            "美国北方冬天家家备 snow shovel",
+            "shovel the driveway 是雪后固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈʃʌ vəl",
+          "fastIpa": "ˈʃʌvəl",
+          "notes": "重音在第一音节；sho 读 /ʃʌ/，词尾 -vel 弱读 /vəl/，不要读成 /ʃoʊvəl/。"
+        },
+        "usageNotes": "⚠️ 海报标音字形失真（ʃ 和 ə 都写成了别的样子），本卡按美式重标 ˈʃʌvəl。spade 是尖头铁锹（挖土用），shovel 刃更宽、更适合铲雪铲沙。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "drill",
+      "chinese": "电钻",
+      "ipa": "drɪl",
+      "image": "vocab/common-tools/11.webp",
+      "analysis": {
+        "sense": "A power tool that spins a bit to make holes in wood, metal, or walls.",
+        "definition": "A tool, usually electric and cordless today, that spins a drill bit at high speed to bore holes or drive screws.",
+        "examples": [
+          "Drill a hole in the wall for the shelf.",
+          "The cordless drill ran out of battery."
+        ],
+        "forms": [
+          "drills"
+        ],
+        "wordFamily": [
+          {
+            "word": "drill",
+            "pos": "verb",
+            "chinese": "钻（孔）；训练"
+          },
+          {
+            "word": "drill bit",
+            "pos": "noun",
+            "chinese": "钻头"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "经荷兰语 drillen（钻孔）进入英语，本指旋转钻孔的动作；电钻普及后，drill 默认指电动款，手动款要加 hand 说明。",
+        "mnemonic": "drill 钻孔：/drɪl/ 短促有力，像钻头一下扎进去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'drill' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；cordless drill（充电电钻）是美国家庭工具箱的标配，drill bit 是钻头。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 cordless drill 是销量最大的电动工具之一。",
+          "evidence": [
+            "美国工具区 cordless drill 成排陈列",
+            "drill bit 按材质分 wood/metal/masonry"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "drɪl",
+          "fastIpa": "drɪl",
+          "notes": "单音节，元音是短促的 /ɪ/，不要读成 /draɪl/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [drrl] 缺了元音，本卡按美式订正为 drɪl。drill 还有『演习、训练』义（fire drill 消防演习），靠语境区分。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "axe",
+      "chinese": "斧头",
+      "ipa": "æks",
+      "image": "vocab/common-tools/12.webp",
+      "analysis": {
+        "sense": "A tool with a heavy blade on a handle, used for chopping wood.",
+        "definition": "A tool with a sharp, heavy blade fixed to a handle, used for chopping wood and splitting logs; a smaller one-handed version is a hatchet.",
+        "examples": [
+          "Chop firewood with an axe.",
+          "The axe split the log in one swing."
+        ],
+        "forms": [
+          "axes"
+        ],
+        "wordFamily": [
+          {
+            "word": "ax",
+            "pos": "noun",
+            "chinese": "斧头（美式常见拼法）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 æx，日耳曼语族同源词遍布欧洲；石斧是人类最古老的工具之一，形制几千年基本没变。",
+        "mnemonic": "axe 劈柴：/æks/ 张大嘴，一斧下去木头裂开。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'axe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；露营劈柴、壁炉备柴都用它，小号的叫 hatchet。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国更常见的拼写是 ax，axe 也完全可接受，两者读音相同。",
+          "evidence": [
+            "美国户外店货架多标 ax 或 axe",
+            "axe throwing（掷斧）是美国流行的娱乐项目"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "æks",
+          "fastIpa": "æks",
+          "notes": "单音节，元音是 /æ/ 张大嘴，结尾 /ks/ 两个辅音都要读出来。"
+        },
+        "usageNotes": "⚠️ 海报标音 [æaks] 把元音写重了，本卡按美式订正为 æks。美国拼写 ax 更常见，海报的 axe 拼法同样正确。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "level",
+      "chinese": "水平仪",
+      "ipa": "ˈlɛvəl",
+      "image": "vocab/common-tools/13.webp",
+      "analysis": {
+        "sense": "A tool with a bubble in liquid, used to check whether a surface is flat and horizontal.",
+        "definition": "A straight bar with a sealed vial of liquid and an air bubble; when the bubble sits between the lines, the surface is perfectly horizontal or vertical.",
+        "examples": [
+          "Check the shelf with a level before you drill.",
+          "The picture frame isn't level."
+        ],
+        "forms": [
+          "levels"
+        ],
+        "wordFamily": [
+          {
+            "word": "level",
+            "pos": "adjective",
+            "chinese": "水平的；平的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "经古法语 livel 源自拉丁语 libella（小天平）：水平仪的祖先是水准器，核心都是『找平』，词义从平引申到级别。",
+        "mnemonic": "level 找平：气泡居中就是 level，画面歪了也说 not level。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'level' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "装修日常词；形容词义『水平的』同样高频，如 Is the shelf level?"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；英式也说 spirit level，美国货架和口语里 level 就够了。",
+          "evidence": [
+            "美国工具区 torpedo level 是常见小款",
+            "Is it level? 是挂画时的固定问句"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛ vəl",
+          "fastIpa": "ˈlɛvəl",
+          "notes": "重音在第一音节；le 读 /lɛ/，词尾 -vel 弱读 /vəl/，两个音节不要读成一个。"
+        },
+        "usageNotes": "海报标音 ['level] 用字母拼写，本卡按美式重标 ˈlɛvəl。level 还有『水平、级别』义（sea level 海平面），靠语境区分。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "knife",
+      "chinese": "刀",
+      "ipa": "naɪf",
+      "image": "vocab/common-tools/14.webp",
+      "analysis": {
+        "sense": "A tool with a sharp blade, used for cutting food in the kitchen or materials as a utility tool.",
+        "definition": "A tool with a sharp metal blade fixed to a handle, used for cutting; in the kitchen larger versions chop and slice, and as a tool a utility knife or pocket knife cuts boxes, rope, and other materials.",
+        "examples": [
+          "Use a sharp knife to slice the bread.",
+          "Keep a utility knife in the toolbox for opening boxes."
+        ],
+        "forms": [
+          "knives"
+        ],
+        "wordFamily": [
+          {
+            "word": "knife",
+            "pos": "verb",
+            "chinese": "用刀刺；用刀切"
+          },
+          {
+            "word": "penknife",
+            "pos": "noun",
+            "chinese": "小折刀"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "knight"
+        ],
+        "history": "源自古英语 cnīf，k 在中古英语里还发音，后来在词首辅音丛里脱落，只剩拼写。复数 knives 的 f 变 v 是古英语浊化的遗留，和 wife→wives 同一规律。",
+        "mnemonic": "knife 的 k 是哑巴：只写不读，开口就是 /naɪf/；复数 f 变 v 成 knives。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'knife' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "厨房与工具日常词；chef's knife、steak knife 是厨房分类，utility knife（美工刀）、pocket knife（折叠小刀）是工具分类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；knife and fork 是固定搭配。",
+          "evidence": [
+            "美国餐桌 knife and fork 是固定搭配",
+            "steak knife 是美国牛排馆标配说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "naɪf",
+          "fastIpa": "naɪf",
+          "notes": "k 不发音；ai 是双元音 /aɪ/，从 /ɑ/ 滑向 /ɪ/。"
+        },
+        "usageNotes": "海报标音 [naif] 用 ai 拼双元音，本卡按标准 IPA 重标 naɪf。⚠️ 复数是 knives 不是 knifes。knight（骑士）与 knife 近音，两个词的 k 都不发音。工具语境里 utility knife 是美工刀/工具刀，pocket knife 是折叠小刀。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "tape measure",
+      "chinese": "卷尺",
+      "ipa": "ˈteɪp ˌmɛʒɚ",
+      "image": "vocab/common-tools/15.webp",
+      "analysis": {
+        "sense": "A flexible ruler that rolls up into a case, used for measuring length.",
+        "definition": "A long flexible strip marked with measurements that winds back into a small case; you pull it out to measure rooms, boards, or furniture.",
+        "examples": [
+          "Measure the wall with a tape measure.",
+          "The tape measure snapped back into its case."
+        ],
+        "forms": [
+          "tape measures"
+        ],
+        "wordFamily": [
+          {
+            "word": "tape",
+            "pos": "noun",
+            "chinese": "胶带；带子"
+          },
+          {
+            "word": "measure",
+            "pos": "verb",
+            "chinese": "测量"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "tape（带子）加 measure（测量）：字面是『测量的带子』；19 世纪钢卷尺出现后，这种可伸缩的尺子成了木工标配。",
+        "mnemonic": "tape measure 量尺寸：带子拉出来量，松手自己卷回去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'tape measure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "装修、搬家日常词；美国卷尺多同时标英寸和厘米，读数以英寸为主。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语也简称 tape，如 Hand me the tape。",
+          "evidence": [
+            "美国五金店 tape measure 按长度分 12ft/25ft",
+            "量家具尺寸是搬家季的高频场景"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈteɪp ˌmɛ ʒɚ",
+          "fastIpa": "ˈteɪp ˌmɛʒɚ",
+          "notes": "主重音在 tape，measure 带次重音；mea 读 /mɛ/，sure 读 /ʒɚ/，中间是浊音 /ʒ/ 不是 /ʃ/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [teip 'meʃər] 把 /ʒ/ 标成了 /ʃ/、重音也标反了，本卡按美式订正为 ˈteɪp ˌmɛʒɚ。tape 单独说多指胶带，卷尺要说全 tape measure。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "scissors",
+      "chinese": "剪刀",
+      "ipa": "ˈsɪzɚz",
+      "image": "vocab/common-tools/16.webp",
+      "analysis": {
+        "sense": "A cutting tool with two crossed blades that you open and close with your fingers.",
+        "definition": "A tool with two sharp blades joined in the middle; you put your fingers through the handles and squeeze to cut paper, cloth, or thread.",
+        "examples": [
+          "Cut the paper with scissors.",
+          "These scissors are too dull for fabric."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "scissor",
+            "pos": "verb",
+            "chinese": "剪（较少用）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "经古法语 cisoires 源自拉丁语 caedere（切）；拼写里的 sc 是后来学者按拉丁语硬加的，读音里根本没有 /sk/。",
+        "mnemonic": "scissors 剪纸：sc 不读 /sk/，开口就是 /sɪ/，词尾永远带 s。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'scissors' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；kitchen scissors（厨房剪）、fabric scissors（裁布剪）按用途分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国文具区 scissors 是开学清单的标配项。",
+          "evidence": [
+            "美国学校用品清单常列 scissors",
+            "a pair of scissors 是固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɪ zɚz",
+          "fastIpa": "ˈsɪzɚz",
+          "notes": "重音在第一音节；sci 读 /sɪ/，不要读成 /skɪ/；词尾弱读成儿化的 /zɚz/。"
+        },
+        "usageNotes": "海报标音 ['sizərz] 方向对，本卡按美式把词尾写成儿化音 ˈsɪzɚz。⚠️ scissors 永远带 s，按复数处理：一把剪刀说 a pair of scissors。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "nail",
+      "chinese": "钉子",
+      "ipa": "neɪl",
+      "image": "vocab/common-tools/17.webp",
+      "analysis": {
+        "sense": "A thin pointed piece of metal that you hammer into wood to hold things together.",
+        "definition": "A slim metal pin with a point at one end and a flat head at the other, driven into wood or walls with a hammer to fasten things.",
+        "examples": [
+          "Hammer a nail into the wall for the picture.",
+          "The board is held by two nails."
+        ],
+        "forms": [
+          "nails"
+        ],
+        "wordFamily": [
+          {
+            "word": "nail",
+            "pos": "verb",
+            "chinese": "钉；钉住"
+          },
+          {
+            "word": "fingernail",
+            "pos": "noun",
+            "chinese": "指甲"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 nægl——指甲和钉子从古英语起就是同一个词，因为形状都是一片尖而硬的东西，靠语境区分。",
+        "mnemonic": "nail 钉钉子：和指甲 fingernail 同一个 nail，形状都尖尖的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'nail' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常工具词；动词 nail it 引申为『搞定了、做得漂亮』，口语里非常高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 nails 按长度和用途分装成盒卖。",
+          "evidence": [
+            "hammer and nails 是固定搭配",
+            "You nailed it! 是美国口语的夸奖句"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "neɪl",
+          "fastIpa": "neɪl",
+          "notes": "单音节，双元音 /eɪ/ 从 /e/ 滑向 /ɪ/，词尾 l 要读出来。"
+        },
+        "usageNotes": "海报标音 [neil] 用 ei 拼双元音，本卡按标准 IPA 写 neɪl。⚠️ nail 也是『指甲』，fingernail 说全了才不会混。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "file",
+      "chinese": "锉刀",
+      "ipa": "faɪl",
+      "image": "vocab/common-tools/18.webp",
+      "analysis": {
+        "sense": "A metal tool with a rough surface, used for smoothing or shaping wood and metal.",
+        "definition": "A steel tool covered with fine teeth or a rough surface; you rub it back and forth to smooth edges or shape wood, metal, or nails.",
+        "examples": [
+          "Smooth the edge with a file.",
+          "She filed her nails after trimming them."
+        ],
+        "forms": [
+          "files"
+        ],
+        "wordFamily": [
+          {
+            "word": "file",
+            "pos": "verb",
+            "chinese": "锉；归档"
+          },
+          {
+            "word": "nail file",
+            "pos": "noun",
+            "chinese": "指甲锉"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 fēol，日耳曼语族同源词指锉磨的工具；『文件』义来自另一条线（把文件串在绳上归档），两个 file 是同形异源。",
+        "mnemonic": "file 锉平：和指甲锉 nail file 同一个 file，来回磨就平了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'file' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "工具义日常可用；nail file（指甲锉）是美甲用品里的高频词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 metal file、wood file 按材质分类。",
+          "evidence": [
+            "nail file 是美国药妆店美甲区的标配",
+            "file down the rough edge 是常见搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "faɪl",
+          "fastIpa": "faɪl",
+          "notes": "单音节，双元音 /aɪ/ 从 /ɑ/ 滑向 /ɪ/，词尾 l 要读出来。"
+        },
+        "usageNotes": "海报标音 [fail] 用 ai 拼双元音，本卡按标准 IPA 写 faɪl。⚠️ file 还有『文件、档案』义，工具语境靠搭配区分，如 metal file。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "chisel",
+      "chinese": "凿子",
+      "ipa": "ˈtʃɪzəl",
+      "image": "vocab/common-tools/19.webp",
+      "analysis": {
+        "sense": "A tool with a sharp flat edge, used for carving or cutting wood and stone.",
+        "definition": "A tool with a sharp, flat blade on a handle; you push it or strike it with a mallet to carve, cut, or shape wood, stone, or metal.",
+        "examples": [
+          "Carve the groove with a chisel.",
+          "He sharpened the chisel before starting."
+        ],
+        "forms": [
+          "chisels"
+        ],
+        "wordFamily": [
+          {
+            "word": "chisel",
+            "pos": "verb",
+            "chinese": "凿；雕刻"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "经古法语 cisel 源自拉丁语 caesellum（小切割工具），与 scissors 的词根 caedere（切）同源，核心都是『切削』。",
+        "mnemonic": "chisel 凿木头：chi 读 /tʃɪ/，一凿一削出形状。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'chisel' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "木工日常词；wood chisel（木工凿）是美国五金店的常见分类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国木工区 wood chisels 常成套出售。",
+          "evidence": [
+            "美国五金店 wood chisel set 是常见套装",
+            "chisel and mallet 常成对使用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʃɪ zəl",
+          "fastIpa": "ˈtʃɪzəl",
+          "notes": "重音在第一音节；chi 读 /tʃɪ/，词尾 -sel 弱读 /zəl/，中间是浊音 /z/。"
+        },
+        "usageNotes": "⚠️ 海报中文误印成『错子』，正确说法是『凿子』，本卡已订正。海报标音 ['tlizel] 字形失真，本卡按美式重标 ˈtʃɪzəl。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "nut",
+      "chinese": "螺母",
+      "ipa": "nʌt",
+      "image": "vocab/common-tools/20.webp",
+      "analysis": {
+        "sense": "A small metal block with a threaded hole that screws onto a bolt to hold things together.",
+        "definition": "A small piece of metal, usually six-sided, with a threaded hole through it; it screws onto a bolt so the pair clamps parts together.",
+        "examples": [
+          "Tighten the nut with a wrench.",
+          "The bolt and nut hold the bracket in place."
+        ],
+        "forms": [
+          "nuts"
+        ],
+        "wordFamily": [
+          {
+            "word": "hex nut",
+            "pos": "noun",
+            "chinese": "六角螺母"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 hnutu，本指坚果；螺母义据说来自形状联想——六角的小金属块像一颗坚果，名字就这么借过去了。",
+        "mnemonic": "nut 螺母：和坚果同一个 nut，小小一颗拧在螺栓上。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'nut' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "五金日常词；nuts and bolts 引申为『具体细节、基本构成』，职场口语高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 hex nut、wing nut（蝶形螺母）是常见分类。",
+          "evidence": [
+            "nuts and bolts 是美国职场的高频习语",
+            "wing nut 可以用手拧紧"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "nʌt",
+          "fastIpa": "nʌt",
+          "notes": "单音节，元音是短促的 /ʌ/，不要读成 /nut/。"
+        },
+        "usageNotes": "⚠️ 海报标音 [nut] 把元音标成了 /u/，本卡按美式订正为 nʌt。nut 也是『坚果』，五金语境靠 bolt、wrench 等搭配区分。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "bolt",
+      "chinese": "螺栓",
+      "ipa": "boʊlt",
+      "image": "vocab/common-tools/21.webp",
+      "analysis": {
+        "sense": "A metal pin with threads and a head, used with a nut to fasten things together.",
+        "definition": "A thick metal pin with a head at one end and screw threads at the other; it passes through parts and a nut screws on to clamp them.",
+        "examples": [
+          "The bolt goes through both boards.",
+          "He tightened each bolt with a socket wrench."
+        ],
+        "forms": [
+          "bolts"
+        ],
+        "wordFamily": [
+          {
+            "word": "bolt",
+            "pos": "verb",
+            "chinese": "用螺栓固定；冲出"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 bolt，本指弩箭、门闩一类粗短的杆状物；螺纹紧固件普及后，bolt 落到这种带头带螺纹的杆上。",
+        "mnemonic": "bolt 螺栓：和 nut 成对，bolt 穿过去、nut 拧上来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'bolt' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "五金日常词；bolt 还有『门闩』和动词『冲出』义，靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 bolts 按直径和长度整墙陈列。",
+          "evidence": [
+            "nuts and bolts 常成对出现",
+            "door bolt 指门上的插销"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "boʊlt",
+          "fastIpa": "boʊlt",
+          "notes": "单音节，双元音 /oʊ/ 从 /o/ 滑向 /ʊ/，结尾 /lt/ 两个辅音都要读。"
+        },
+        "usageNotes": "⚠️ 海报标音 [boolt] 把双元音标成了长音，本卡按美式订正为 boʊlt。screw（螺丝）直接拧进材料，bolt（螺栓）要穿过去配 nut。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "screw",
+      "chinese": "螺丝",
+      "ipa": "skru",
+      "image": "vocab/common-tools/22.webp",
+      "analysis": {
+        "sense": "A metal pin with a spiral thread that you turn into wood or metal to hold things together.",
+        "definition": "A pointed metal fastener with a spiral thread around it; turning it with a screwdriver drives it into wood or metal and holds parts together.",
+        "examples": [
+          "Drive the screw into the board.",
+          "One screw is loose on the hinge."
+        ],
+        "forms": [
+          "screws"
+        ],
+        "wordFamily": [
+          {
+            "word": "screwdriver",
+            "pos": "noun",
+            "chinese": "螺丝刀"
+          },
+          {
+            "word": "screw",
+            "pos": "verb",
+            "chinese": "拧（螺丝）；搞砸（口语）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "经古法语 escroue 进入英语，更早的来源不完全确定；螺旋纹的发明让 screw 从木制压榨螺杆一路变成今天的金属螺丝。",
+        "mnemonic": "screw 螺丝：scr- 开头连读，配 screwdriver 一起记。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common tools showing the English word 'screw' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "五金日常词；wood screw（木螺丝）、drywall screw（石膏板螺丝）按用途分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国五金店 screws 按用途和长度分装成盒。",
+          "evidence": [
+            "drywall screws 是美国装修的消耗品",
+            "loose screw 是日常维修的高频说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "skru",
+          "fastIpa": "skru",
+          "notes": "单音节，scr 三个辅音连读，元音是长音 /u/，不要读成 /skrʌ/。"
+        },
+        "usageNotes": "海报标音 [skru:] 方向对，本卡按美式去掉长音符号写 skru。⚠️ screw 作动词口语里有『搞砸』义（screw up），正式场合慎用。"
+      }
+    }
+  ]
+}

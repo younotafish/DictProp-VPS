@@ -1,0 +1,1049 @@
+{
+  "id": "pilates",
+  "accent": "violet",
+  "theme": "普拉提",
+  "themeEn": "Pilates",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6aea82ed0000000007001fda?type=video&xsec_token=ABf6SmaTuWuXvpg48T8kldomHbepsC5QGU3ZTg2N5hjBc=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|普拉提的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处字符失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "abdominal",
+      "chinese": "腹部的",
+      "ipa": "æbˈdɑmənl̩",
+      "image": "vocab/pilates/01.webp",
+      "analysis": {
+        "sense": "Relating to the abdomen — the belly area and the muscles that cover it.",
+        "definition": "Of or relating to the abdomen; in fitness talk, the abdominal muscles (often shortened to abs) that flex and brace the trunk.",
+        "examples": [
+          "Engage your abdominal muscles before you lift your legs.",
+          "He felt a sharp pain in his abdominal area after the workout."
+        ],
+        "forms": [
+          "abdominals"
+        ],
+        "wordFamily": [
+          {
+            "word": "abdomen",
+            "pos": "noun",
+            "chinese": "腹部"
+          },
+          {
+            "word": "abs",
+            "pos": "noun",
+            "chinese": "腹肌"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 abdomen（腹部、肚子），加上形容词后缀 -al。普拉提里 abdominal 几乎总和 muscles 连用，指腹肌群。",
+        "mnemonic": "abdominal = abdomen（腹部）+ -al（……的）：腹部的，练的正是这一圈。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'abdominal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "健身与医学语境通用；口语里腹肌多直接说 abs，abdominal muscles 是教练口令里的正式说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式重音在第二音节，元音读 /ɑ/。",
+          "evidence": [
+            "美国健身房口令 engage your abdominals",
+            "医学语境 abdominal pain（腹痛）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "æb ˈdɑ mə nl̩",
+          "fastIpa": "æbˈdɑmənl̩",
+          "notes": "四音节，重音在第二音节 /dɑ/；词尾是成音节的 /l̩/，海报标音把尾音节写成 minl，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『腹部的』正确。abdominal 多作形容词（abdominal muscles 腹肌）；复数 abdominals 可作名词指腹肌，口语更常说 abs（six-pack abs 六块腹肌）。普拉提口令 engage your abdominals 就是『收紧腹肌』。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "alignment",
+      "chinese": "对位；对齐",
+      "ipa": "əˈlaɪnmənt",
+      "image": "vocab/pilates/02.webp",
+      "analysis": {
+        "sense": "The correct positioning of body parts in a line — in Pilates, how the head, ribs, pelvis and feet stack.",
+        "definition": "The arrangement of parts in a straight line or correct relative position; in movement practice, keeping the joints stacked so force travels cleanly through the body.",
+        "examples": [
+          "Check your alignment: ears over shoulders, shoulders over hips.",
+          "Good alignment protects your lower back during the exercise."
+        ],
+        "forms": [
+          "alignments"
+        ],
+        "wordFamily": [
+          {
+            "word": "align",
+            "pos": "verb",
+            "chinese": "使对齐；排成一线"
+          },
+          {
+            "word": "aligned",
+            "pos": "adjective",
+            "chinese": "对齐的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "assignment"
+        ],
+        "history": "源自法语 aligner（排成一线），由 à（到）+ ligne（线）构成——字面就是『排到一条线上』。普拉提借用它指身体各部位的对位关系。",
+        "mnemonic": "a-line-ment：把身体排到一条 line（线）上，就是 alignment。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'alignment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "普拉提/瑜伽/物理治疗的专业词；日常也可指轮胎定位（wheel alignment）、文本对齐。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国普拉提与物理治疗课程里 alignment 是核心术语。",
+          "evidence": [
+            "美国普拉提课程口令 check your alignment",
+            "汽车维修 wheel alignment（四轮定位）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈlaɪn mənt",
+          "fastIpa": "əˈlaɪnmənt",
+          "notes": "三音节，重音在第二音节 /laɪn/；首音节弱读 /ə/。海报标音字形失真，应按美式重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『对齐』只对了一半：普拉提里 alignment 指身体对位——头、肋骨、骨盆、脚踝的相对位置是否在一条力线上，不只是『排整齐』。常见搭配 neutral alignment（中立位对位）。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "balance",
+      "chinese": "平衡",
+      "ipa": "ˈbæləns",
+      "image": "vocab/pilates/03.webp",
+      "analysis": {
+        "sense": "The ability to stay steady and not fall; also a state where opposing forces are equal.",
+        "definition": "A condition in which weight is evenly distributed so a person or object stays steady; in exercise, the skill of controlling your center of gravity over your base of support.",
+        "examples": [
+          "Stand on one leg to test your balance.",
+          "Pilates improves balance, especially as you get older."
+        ],
+        "forms": [
+          "balances",
+          "balanced",
+          "balancing"
+        ],
+        "wordFamily": [
+          {
+            "word": "balanced",
+            "pos": "adjective",
+            "chinese": "平衡的"
+          },
+          {
+            "word": "imbalance",
+            "pos": "noun",
+            "chinese": "失衡"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "imbalance"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 bilanx（双盘天平，bi- 两 + lanx 盘），经法语进入英语。天平两盘等重画面，引申为身体与生活的平衡。",
+        "mnemonic": "balance 的老家是双盘天平：两边一样重，就稳住了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'balance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常与健身都高频；work-life balance（工作生活平衡）是美国职场固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；首音节读 /bæ/。",
+          "evidence": [
+            "美国健身内容 balance training（平衡训练）",
+            "职场词 work-life balance"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbæl əns",
+          "fastIpa": "ˈbæləns",
+          "notes": "两音节，重音在第一音节；æ 是『唉』口型的短元音，海报标音把 æ 和 ə 都写成了 a，应重标。"
+        },
+        "usageNotes": "海报 gloss『平衡』正确。balance 还可作动词『使平衡、权衡』：Balance on one foot（单脚站稳）。注意与 stability 分工：balance 是不摔倒的控制能力，stability 是关节/躯干的稳定程度。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "breathing",
+      "chinese": "呼吸",
+      "ipa": "ˈbriðɪŋ",
+      "image": "vocab/pilates/04.webp",
+      "analysis": {
+        "sense": "The process of taking air into the lungs and letting it out; in Pilates, timed with each movement.",
+        "definition": "The act of inhaling and exhaling; Pilates treats controlled breathing as a core principle, coordinating the breath with the hardest part of each exercise.",
+        "examples": [
+          "Focus on your breathing and move slowly.",
+          "Lateral breathing keeps your abdominals engaged while you breathe."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "breathe",
+            "pos": "verb",
+            "chinese": "呼吸"
+          },
+          {
+            "word": "breath",
+            "pos": "noun",
+            "chinese": "一口气；呼吸"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 brǣþ（气息、蒸汽），与 breath 同源。-ing 形式把『呼吸』这个动作名词化，健身语境里专指呼吸方式与节奏。",
+        "mnemonic": "breathing 是 breath（气息）动起来：吸进来、呼出去的整个过程。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'breathing' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常词；普拉提里是六大原则之一，教练口令常说 breathing pattern（呼吸模式）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；th 读浊音 /ð/。",
+          "evidence": [
+            "美国普拉提课程 lateral breathing（横向呼吸）",
+            "日常说法 deep breathing（深呼吸）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbri ðɪŋ",
+          "fastIpa": "ˈbriðɪŋ",
+          "notes": "两音节，重音在第一音节；中间 th 是浊音 /ð/（声带振动），不是清音 /θ/。海报标音方向对，应去掉长音符号按美式重标。"
+        },
+        "usageNotes": "⚠️ 三词分清：breathing（呼吸过程，名词）、breathe（呼吸，动词，词尾 e 不发音但 th 浊化）、breath（名词，一口气，th 清音）。普拉提特有说法 lateral breathing：吸气时肋骨向两侧扩张、腹部保持收紧。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "stretch",
+      "chinese": "拉伸；伸展",
+      "ipa": "strɛtʃ",
+      "image": "vocab/pilates/05.webp",
+      "analysis": {
+        "sense": "To pull something out to its full length, or to extend your body or a limb as far as it will go.",
+        "definition": "To make something longer or wider by pulling; to extend your arms, legs, or back to loosen up, especially after sitting or before exercise.",
+        "examples": [
+          "Stretch your arms up over your head.",
+          "On the reformer, stretch your spine long over your legs."
+        ],
+        "forms": [
+          "stretches",
+          "stretched",
+          "stretching"
+        ],
+        "wordFamily": [
+          {
+            "word": "stretch",
+            "pos": "noun",
+            "chinese": "伸展；一段（时间/路程）"
+          },
+          {
+            "word": "stretchy",
+            "pos": "adjective",
+            "chinese": "有弹性的"
+          }
+        ],
+        "synonyms": [
+          "extend"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "scratch"
+        ],
+        "history": "源自古英语 streccan（拉长、铺开），与 straight（直的）同源：把弯着的东西拉直、拉长，就是 stretch。",
+        "mnemonic": "stretch 和 straight 同根：把卷着的身体『拉直拉长』，就是伸展。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'stretch' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频；晨起、运动前后、久坐之后，美国人说 stretch 的频率极高。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国健身与办公健康内容里 stretch breaks（伸展休息）是常见词。",
+          "evidence": [
+            "办公室健康建议 stretch every hour",
+            "瑜伽里的 stretch your back"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "strɛtʃ",
+          "fastIpa": "strɛtʃ",
+          "notes": "只有一个音节 strɛtʃ；开头 str- 三连辅音连贯读出；e 读短音 /ɛ/，结尾 tch 收尾。海报标音 /stretʃ/ 的 e 应读 /ɛ/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『拉伸』之外，这里还标『伸展』：stretch 既可指把身体或肢体伸展开，也可指把东西拉长。stretch 还可形容布料『有弹性』。普拉提里名词说法 a good stretch 指『拉伸感很到位』。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "concentration",
+      "chinese": "专注",
+      "ipa": "ˌkɑnsənˈtreɪʃən",
+      "image": "vocab/pilates/06.webp",
+      "analysis": {
+        "sense": "Focused attention on one thing; in Pilates, full mental focus on the movement and the muscles working.",
+        "definition": "The action of focusing all your attention on a single object or task; one of the original Pilates principles — mind fully engaged in every repetition.",
+        "examples": [
+          "Pilates takes concentration — you can't just go through the motions.",
+          "Her concentration broke when her phone buzzed."
+        ],
+        "forms": [
+          "concentrations"
+        ],
+        "wordFamily": [
+          {
+            "word": "concentrate",
+            "pos": "verb",
+            "chinese": "集中注意力；浓缩"
+          },
+          {
+            "word": "concentrated",
+            "pos": "adjective",
+            "chinese": "集中的；浓缩的"
+          }
+        ],
+        "synonyms": [
+          "focus"
+        ],
+        "antonyms": [
+          "distraction"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 concentrare（汇聚到中心，con- 一起 + centrum 中心）。注意力汇聚到一个中心点，就是专注；化学里『浓度』也是同一画面。",
+        "mnemonic": "con-centration：把注意力全部汇到 center（中心）一点，就是专注。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'concentration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与正式语境都可用；普拉提六大原则之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式首音节读 /kɑn/。",
+          "evidence": [
+            "美国普拉提课程讲 concentration 原则",
+            "日常说法 lose concentration（走神）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌkɑn sən ˈtreɪ ʃən",
+          "fastIpa": "ˌkɑnsənˈtreɪʃən",
+          "notes": "四音节，主重音在第三音节 /treɪ/，第一音节次重音；海报标音方向对，弱读元音应按美式标全。"
+        },
+        "usageNotes": "海报 gloss『专注』正确。concentration 另有『浓度』义（sugar concentration 糖浓度），靠语境区分；动词 concentrate on 表示『专注于』。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "stability",
+      "chinese": "稳定性",
+      "ipa": "stəˈbɪləti",
+      "image": "vocab/pilates/07.webp",
+      "analysis": {
+        "sense": "The quality of being firm, steady and not easily moved; in Pilates, control of the trunk and joints under load.",
+        "definition": "The state of being stable — resistant to change or collapse; in exercise, the ability of muscles to hold a joint or the spine steady while other parts move.",
+        "examples": [
+          "Core stability protects your spine when you lift heavy things.",
+          "The exercise builds shoulder stability."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "stable",
+            "pos": "adjective",
+            "chinese": "稳定的"
+          },
+          {
+            "word": "stabilize",
+            "pos": "verb",
+            "chinese": "使稳定"
+          }
+        ],
+        "synonyms": [
+          "steadiness"
+        ],
+        "antonyms": [
+          "instability"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 stabilis（站得稳的），与 stand（站立）同源。站得住、不晃，就是 stability。",
+        "mnemonic": "stability 和 stand 同根：站得稳、不倒，就是稳定性。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'stability' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "健身、医学、工程通用；普拉提里多指躯干与关节稳定。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国物理治疗与普拉提课程里 core stability 是核心术语，重音在第二音节。",
+          "evidence": [
+            "美国物理治疗 core stability",
+            "健身口令 stability ball（健身球）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "stə ˈbɪ lə ti",
+          "fastIpa": "stəˈbɪləti",
+          "notes": "四音节，重音在第二音节 /bɪ/；首尾音节弱读。海报标音字形失真，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『稳定性』正确。与 balance 分工：stability 是结构本身稳不稳（如骨盆、肩关节），balance 是整个人不摔倒的控制。stability ball 是美国健身房里的大健身球。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "control",
+      "chinese": "控制",
+      "ipa": "kənˈtroʊl",
+      "image": "vocab/pilates/08.webp",
+      "analysis": {
+        "sense": "The power to direct or restrain something; in Pilates, slow, precise movement with no momentum.",
+        "definition": "The ability to manage or direct movement; Pilates was originally called Contrology — every exercise is done slowly, with the muscles, not momentum, doing the work.",
+        "examples": [
+          "Lower your legs with control — don't just drop them.",
+          "She has amazing control over every movement."
+        ],
+        "forms": [
+          "controls",
+          "controlled",
+          "controlling"
+        ],
+        "wordFamily": [
+          {
+            "word": "controllable",
+            "pos": "adjective",
+            "chinese": "可控制的"
+          },
+          {
+            "word": "controller",
+            "pos": "noun",
+            "chinese": "控制器；控制者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "patrol"
+        ],
+        "history": "源自中古法语 contre rolle（对照登记簿），原指用副本核对账目，后引申为掌控、支配。普拉提创始人 Joseph Pilates 曾把这套方法命名为 Contrology（控制学）。",
+        "mnemonic": "control 的画面是拿着登记簿核对一切：每一步都在掌控之中。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'control' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；普拉提里是核心原则，口令 with control 极常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；重音在第二音节，o 读双元音 /oʊ/。",
+          "evidence": [
+            "美国普拉提口令 move with control",
+            "日常说法 lose control（失控）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kən ˈtroʊl",
+          "fastIpa": "kənˈtroʊl",
+          "notes": "两音节，重音在第二音节；首音节弱读 /kən/。海报标音把 oʊ 写成了 oː，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『控制』正确。普拉提语境里 control 不是『管住别人』，而是动作全程由肌肉控制、不靠惯性甩动；创始人原名 Contrology 正源于此。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "spine",
+      "chinese": "脊柱",
+      "ipa": "spaɪn",
+      "image": "vocab/pilates/09.webp",
+      "analysis": {
+        "sense": "The backbone — the column of vertebrae running down the back.",
+        "definition": "The series of small bones (vertebrae) from the skull to the pelvis that supports the trunk and protects the spinal cord; Pilates exercises constantly articulate and mobilize it.",
+        "examples": [
+          "Roll down slowly, one vertebra at a time, and feel your spine lengthen.",
+          "Good posture takes pressure off your spine."
+        ],
+        "forms": [
+          "spines"
+        ],
+        "wordFamily": [
+          {
+            "word": "spinal",
+            "pos": "adjective",
+            "chinese": "脊柱的"
+          }
+        ],
+        "synonyms": [
+          "backbone"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "spin"
+        ],
+        "history": "源自拉丁语 spina（刺、荆棘），脊椎的棘突像一排小刺，故名。植物的刺、书脊（spine of a book）都是同一比喻。",
+        "mnemonic": "spine 原义是『刺』：脊椎棘突排成一列小刺，就是脊柱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'spine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与医学通用；neutral spine（脊柱中立位）是普拉提/健身固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；日常也说 backbone。",
+          "evidence": [
+            "美国普拉提口令 neutral spine",
+            "日常说法 spine of a book（书脊）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "spaɪn",
+          "fastIpa": "spaɪn",
+          "notes": "单音节，i 读双元音 /aɪ/；海报标音字形失真，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『脊柱』正确。普拉提高频搭配：neutral spine（中立位）、spinal articulation（逐节活动脊柱）、lengthen your spine（拉长脊柱）。注意与 spin（旋转）只差尾音 n。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "core",
+      "chinese": "核心肌群；核心",
+      "ipa": "kɔr",
+      "image": "vocab/pilates/10.webp",
+      "analysis": {
+        "sense": "In fitness, the muscles of the midsection — abs, lower back, and around the pelvis — that stabilize the body; the word's core sense is the center of something.",
+        "definition": "The muscles of the middle of the body — the abdominals, lower back and hips — that stabilize the trunk; more generally, the central part of anything.",
+        "examples": [
+          "Engage your core and slowly roll up from the mat.",
+          "You need a stable core for heavy squats and deadlifts."
+        ],
+        "forms": [
+          "cores"
+        ],
+        "wordFamily": [
+          {
+            "word": "hardcore",
+            "pos": "adjective",
+            "chinese": "硬核的；死硬的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "core 14 世纪初见于英语，指水果的『果心、果核』，引申为任何事物的中心部分。其来源未定论：一说来自古法语 cor／coeur『心』、拉丁语 cor『心脏』（与 heart 同根 *kerd-），即『像心脏一样居于中心』；另一说认为它与拉丁语 corpus『身体』一系的词有关。Etymonline 明言其 origin uncertain，倾向前说但不下定论。健身义『躯干核心肌群』是 20 世纪末普拉提与功能训练普及后的新引申。",
+        "mnemonic": "苹果正中间的果核叫 core——身体正中间的那圈肌肉，就是你的 core。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'core' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "健身课程的高频词（engage your core、core strength）；本义『核心』则是全语域通用词，正式写作里也常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "英美通用；发音差异只在 r：美式 kɔr 卷舌到底，英式 kɔː 无 r 带长音，海报标音即英式标法。",
+          "evidence": [
+            "美式词典 core 标为 kɔr，带卷舌 r",
+            "美国普拉提口令 engage your core（收紧核心）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kɔr",
+          "fastIpa": "kɔr",
+          "notes": "单音节，美式结尾 r 卷舌收住；不要按海报英式 kɔːr 拖长音又吞 r。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『核心』太笼统：普拉提里 core 专指核心肌群。core ≠ abs：abs 只指腹直肌等腹部肌肉，core 还包括下背、臀部和骨盆底肌。常见搭配：core strength、engage your core（收紧核心，教练高频口令）。另注意 core 还有『果核；地核；芯片核心』等义；形容词义『核心的』（core values）见《形容重要》主题。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "reformer",
+      "chinese": "普拉提核心床",
+      "ipa": "rɪˈfɔrmɚ",
+      "image": "vocab/pilates/11.webp",
+      "analysis": {
+        "sense": "The main Pilates apparatus: a bed-like frame with a sliding carriage, springs and straps for resistance.",
+        "definition": "A piece of Pilates equipment with a moving carriage on rails, adjustable springs for resistance, a footbar and straps; the centerpiece of most US Pilates studios.",
+        "examples": [
+          "Our studio has eight reformers, so classes cap at eight people.",
+          "Add a spring on the reformer to make it harder."
+        ],
+        "forms": [
+          "reformers"
+        ],
+        "wordFamily": [
+          {
+            "word": "reform",
+            "pos": "verb",
+            "chinese": "改革；重塑"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "performer"
+        ],
+        "history": "由 reform（重塑、改造）+ -er 构成，名称取『重塑』之意。Joseph Pilates 在 20 世纪上半叶发明这台器械，用弹簧阻力辅助训练；与社会改革者（reformer）同形异义。具体的命名动机并无确切自述，记词时理解为『重塑身体的器械』即可，不必当作史实。",
+        "mnemonic": "re-former = 重新塑造身体的机器：滑床加弹簧，练出新体态。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'reformer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "普拉提专业器械名；美国工作室课程表上 reformer class 与 mat class 并列。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国普拉提工作室普遍以 reformer 课程为主打。",
+          "evidence": [
+            "美国工作室课程名 Reformer Pilates",
+            "口令 add a spring / take a spring off"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈfɔr mɚ",
+          "fastIpa": "rɪˈfɔrmɚ",
+          "notes": "三音节，重音在第二音节 /fɔr/，词尾弱读 /mɚ/ 带儿化。海报标音多写了一个 r，应按美式重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『核心床』是中文行业叫法，英文就叫 reformer（不要直译成 core bed，美国人听不懂）。部件说法：carriage（滑床）、springs（弹簧，口令 add a spring 加一根）、footbar（脚杆）、straps（拉带）。reformer Pilates 与 mat Pilates（垫上普拉提）是美国工作室两大课型。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "exhale",
+      "chinese": "呼气",
+      "ipa": "ɛksˈheɪl",
+      "image": "vocab/pilates/12.webp",
+      "analysis": {
+        "sense": "To breathe out — let air leave the lungs.",
+        "definition": "To expel air from the lungs; in Pilates you typically exhale on the effort, the hardest part of the movement.",
+        "examples": [
+          "Exhale as you curl up, inhale as you lower down.",
+          "She exhaled slowly and relaxed her shoulders."
+        ],
+        "forms": [
+          "exhales",
+          "exhaled",
+          "exhaling"
+        ],
+        "wordFamily": [
+          {
+            "word": "exhalation",
+            "pos": "noun",
+            "chinese": "呼气；呼出"
+          }
+        ],
+        "synonyms": [
+          "breathe out"
+        ],
+        "antonyms": [
+          "inhale"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 exhalare（呼出气息，ex- 向外 + halare 呼吸）。与 inhale（吸入）构成一对方向相反的呼吸词。",
+        "mnemonic": "ex- 是『向外』：exhale 就是把气向外呼出去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'exhale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与健身/冥想通用；教练口令 exhale on the effort。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式重音在第二音节。",
+          "evidence": [
+            "美国瑜伽/普拉提口令 exhale and fold",
+            "冥想引导 breathe in, exhale slowly"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɛks ˈheɪl",
+          "fastIpa": "ɛksˈheɪl",
+          "notes": "两音节，重音在第二音节；首音节读 /ɛks/。海报标音方向对，应按美式重标首元音。"
+        },
+        "usageNotes": "海报 gloss『呼气』正确。与 inhale 成对：普拉提口令常是 inhale to prepare, exhale to move（吸气准备、呼气发力）。日常口语也说 breathe out，exhale 更书面/专业。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "posture",
+      "chinese": "姿势；体态",
+      "ipa": "ˈpɑstʃɚ",
+      "image": "vocab/pilates/13.webp",
+      "analysis": {
+        "sense": "The position in which you hold your body when standing or sitting.",
+        "definition": "The way the body is held — alignment of head, shoulders, spine and pelvis; good posture is a central goal of Pilates training.",
+        "examples": [
+          "Pilates is great for improving your posture.",
+          "Sit up straight — your posture affects your back."
+        ],
+        "forms": [
+          "postures"
+        ],
+        "wordFamily": [
+          {
+            "word": "postural",
+            "pos": "adjective",
+            "chinese": "姿势的；体态的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 positura（放置的方式），与 position 同源。身体被『放置』成什么样子，就是 posture。",
+        "mnemonic": "posture 和 position 同根：身体摆成什么 position，就是什么 posture。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'posture' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；good/bad posture 是美国人谈体态的固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式首音节读 /pɑs/，词尾儿化 /tʃɚ/。",
+          "evidence": [
+            "美国健康内容 posture correction（体态矫正）",
+            "日常提醒 sit up straight, watch your posture"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɑs tʃɚ",
+          "fastIpa": "ˈpɑstʃɚ",
+          "notes": "两音节，重音在第一音节；词尾 /tʃɚ/ 带儿化。海报标音方向对，应按美式重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『姿势』之外，这里还标『体态』：普拉提语境里 posture 更偏日常的体态与站姿坐姿。slouch（弯腰驼背地坐/站）是 bad posture 的典型动作；posture 还可指『立场、姿态』（a defensive posture），靠语境区分。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "flexibility",
+      "chinese": "柔韧性",
+      "ipa": "ˌflɛksəˈbɪləti",
+      "image": "vocab/pilates/14.webp",
+      "analysis": {
+        "sense": "The ability of muscles and joints to move through a full range of motion without stiffness.",
+        "definition": "The quality of bending easily without breaking; in fitness, the range of motion available at a joint, improved by stretching and Pilates work.",
+        "examples": [
+          "Yoga and Pilates both improve flexibility.",
+          "He lost flexibility after years at a desk job."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "flexible",
+            "pos": "adjective",
+            "chinese": "柔韧的；灵活的"
+          },
+          {
+            "word": "flex",
+            "pos": "verb",
+            "chinese": "弯曲；绷紧（肌肉）"
+          }
+        ],
+        "synonyms": [
+          "suppleness"
+        ],
+        "antonyms": [
+          "stiffness"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 flexibilis（可弯曲的），由 flectere（弯曲）派生。能弯而不折，就是柔韧；引申为计划、时间的灵活性。",
+        "mnemonic": "flexibility 的根是 flex（弯）：弯得开、折不断，就是柔韧。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'flexibility' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "健身与日常通用；flexible schedule（弹性时间）是职场高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国健身内容讲 flexibility training，职场也说 flexible hours，重音在第三音节。",
+          "evidence": [
+            "美国健身内容 flexibility training",
+            "职场词 flexible hours"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌflɛk sə ˈbɪ lə ti",
+          "fastIpa": "ˌflɛksəˈbɪləti",
+          "notes": "五音节，主重音在第三音节 /bɪ/，第一音节次重音。海报标音字形失真，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『柔韧性』正确。注意 flex 在健身房另有『绷紧肌肉展示』义（flex your biceps 秀肱二头肌），与柔韧无关；flexibility 还指时间/计划的灵活性。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "pelvis",
+      "chinese": "骨盆",
+      "ipa": "ˈpɛlvɪs",
+      "image": "vocab/pilates/15.webp",
+      "analysis": {
+        "sense": "The bowl-shaped bony structure at the base of the spine that supports the organs of the lower abdomen.",
+        "definition": "The basin-like ring of bones (hip bones, sacrum, coccyx) connecting the spine to the legs and protecting the bladder and other pelvic organs.",
+        "examples": [
+          "Keep your pelvis neutral as you lift one leg on the reformer.",
+          "The bladder sits low in the pelvis, protected by bone."
+        ],
+        "forms": [
+          "pelvises",
+          "pelves"
+        ],
+        "wordFamily": [
+          {
+            "word": "pelvic",
+            "pos": "adjective",
+            "chinese": "骨盆的；盆腔的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 pelvis（盆、洗脸盆）；解剖学家看这圈骨头形状像一只盆，就直接拿『盆』命名——骨盆的字面意思就是盆。",
+        "mnemonic": "pelvis 的拉丁原义就是『盆』：想象一只骨头做的盆托着膀胱等器官，就是骨盆。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'pelvis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "解剖与日常健康语境都用，属基础医学词；形容词 pelvic 在美国健康内容里很常见（pelvic floor 盆底）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式首音节读 /pɛ/。",
+          "evidence": [
+            "美国女性健康高频词 pelvic floor（盆底）",
+            "pelvic exam（盆腔检查）是美国体检常用说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɛl vɪs",
+          "fastIpa": "ˈpɛlvɪs",
+          "notes": "两音节，重音在第一音节；首音节读 /pɛ/ 短音。海报标音把 ɛ 写成了 e，应按美式重标。普拉提口令常说 neutral pelvis（骨盆中立位）。"
+        },
+        "usageNotes": "⚠️ 重点区分：pelvis 单用指骨盆（海报 gloss 正确）；但 renal pelvis 是肾内收集尿液的漏斗区，中文是『肾盂』，见到 renal 修饰时不能译成骨盆。普拉提里 pelvic tilt（骨盆倾斜）、pelvic floor（盆底肌）是高频搭配。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "movement",
+      "chinese": "动作；运动",
+      "ipa": "ˈmuvmənt",
+      "image": "vocab/pilates/16.webp",
+      "analysis": {
+        "sense": "An act of moving; in Pilates, a controlled exercise or motion of the body.",
+        "definition": "The act or process of moving; in exercise instruction, a specific motion or exercise pattern performed with control.",
+        "examples": [
+          "Every movement in Pilates starts from the core.",
+          "Slow, controlled movements build more strength than fast ones."
+        ],
+        "forms": [
+          "movements"
+        ],
+        "wordFamily": [
+          {
+            "word": "move",
+            "pos": "verb",
+            "chinese": "移动；动"
+          }
+        ],
+        "synonyms": [
+          "motion"
+        ],
+        "antonyms": [
+          "stillness"
+        ],
+        "confusables": [
+          "moment"
+        ],
+        "history": "由 move（移动，源自拉丁语 movere）+ -ment 构成。普拉提把每个练习动作称为一个 movement，强调动作质量而非次数。",
+        "mnemonic": "movement 就是 move 名词化：身体动起来的每一个动作。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'movement' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与健身通用；movement 还可指社会运动（civil rights movement）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；首音节读 /muv/。",
+          "evidence": [
+            "美国健身口令 controlled movement",
+            "日常说法 bowel movement（排便，医学委婉语）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmuv mənt",
+          "fastIpa": "ˈmuvmənt",
+          "notes": "两音节，重音在第一音节；第二音节弱读 /mənt/。海报标音方向对，应去掉长音符号按美式重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『动作』之外，这里还标『运动』：普拉提里 movement 多指单个动作，泛指运动时也可指身体活动。⚠️ 与 moment（时刻）只差一个字母，听读都要分清。movement 另有『（社会）运动』义；医学委婉语 bowel movement 指排便，日常聊天慎用。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "mat",
+      "chinese": "垫子",
+      "ipa": "mæt",
+      "image": "vocab/pilates/17.webp",
+      "analysis": {
+        "sense": "A thick pad placed on the floor for exercise; mat Pilates is done on the floor without machines.",
+        "definition": "A flat piece of padded material used as a surface for floor exercises; in Pilates, mat work is the original floor-based form, contrasted with reformer work.",
+        "examples": [
+          "Roll out your mat and lie on your back.",
+          "Mat classes are cheaper than reformer classes at most studios."
+        ],
+        "forms": [
+          "mats"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "mad"
+        ],
+        "history": "源自古英语 matt（编织垫），更早来自拉丁语 matta（草席）。从草席到现代防滑健身垫，功能始终是铺在地上的垫层。",
+        "mnemonic": "mat 就是铺在地上的一层垫：瑜伽垫、普拉提垫、门垫都是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'mat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频；美国工作室课程表 mat vs reformer 并列。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；mat class 是美国普拉提/瑜伽工作室固定课名。",
+          "evidence": [
+            "美国工作室 Mat Pilates 课程",
+            "日常词 welcome mat（迎宾门垫）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mæt",
+          "fastIpa": "mæt",
+          "notes": "单音节，æ 是张口短元音；海报标音正确，美式标法与此一致。"
+        },
+        "usageNotes": "海报 gloss『垫子』正确。⚠️ 美国健身房里 mat Pilates（垫上普拉提）与 reformer Pilates（核心床普拉提）是两种课型，价格和强度都不同，报名时看清。mat 还可指门垫、桌垫。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "lengthen",
+      "chinese": "拉长；延展",
+      "ipa": "ˈlɛŋθən",
+      "image": "vocab/pilates/18.webp",
+      "analysis": {
+        "sense": "To make or become longer; in Pilates, to extend the spine or limbs away from the center.",
+        "definition": "To extend in length; as a Pilates cue, to reach the spine tall and limbs long, creating space between the vertebrae rather than compressing them.",
+        "examples": [
+          "Lengthen through the crown of your head as you roll up.",
+          "The days lengthen in spring."
+        ],
+        "forms": [
+          "lengthens",
+          "lengthened",
+          "lengthening"
+        ],
+        "wordFamily": [
+          {
+            "word": "length",
+            "pos": "noun",
+            "chinese": "长度"
+          },
+          {
+            "word": "long",
+            "pos": "adjective",
+            "chinese": "长的"
+          }
+        ],
+        "synonyms": [
+          "extend",
+          "elongate"
+        ],
+        "antonyms": [
+          "shorten"
+        ],
+        "confusables": [],
+        "history": "由 length（长度）+ 动词后缀 -en（使变得……）构成，与 shorten、strengthen 同构。普拉提借它作口令：把脊柱向两端拉长。",
+        "mnemonic": "length + -en = 使变长：lengthen 就是拉长。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'lengthen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常可用，普拉提/瑜伽口令里极高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；th 读清音 /θ/。",
+          "evidence": [
+            "美国普拉提口令 lengthen your spine",
+            "日常说法 lengthen the deadline（延长截止期）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɛŋ θən",
+          "fastIpa": "ˈlɛŋθən",
+          "notes": "两音节，重音在第一音节；中间 th 是清音 /θ/，舌尖轻触上齿。海报标音方向对，应按美式重标。"
+        },
+        "usageNotes": "⚠️ 海报 gloss『延展』偏书面，普拉提口令里就是『拉长』：lengthen through your spine（把脊柱拉长）、lengthen your legs away（双腿向远伸）。反义 shorten（缩短）。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "inhale",
+      "chinese": "吸气",
+      "ipa": "ɪnˈheɪl",
+      "image": "vocab/pilates/19.webp",
+      "analysis": {
+        "sense": "To breathe in — draw air into the lungs.",
+        "definition": "To take air into the lungs; in Pilates, inhaling usually prepares the movement or opens the chest before the effort.",
+        "examples": [
+          "Inhale through your nose, exhale through your mouth.",
+          "He inhaled deeply before diving in."
+        ],
+        "forms": [
+          "inhales",
+          "inhaled",
+          "inhaling"
+        ],
+        "wordFamily": [
+          {
+            "word": "inhalation",
+            "pos": "noun",
+            "chinese": "吸气；吸入"
+          },
+          {
+            "word": "inhaler",
+            "pos": "noun",
+            "chinese": "吸入器（哮喘药）"
+          }
+        ],
+        "synonyms": [
+          "breathe in"
+        ],
+        "antonyms": [
+          "exhale"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 inhalare（吸入气息，in- 向内 + halare 呼吸），与 exhale 方向相对。医学里 inhaler 是哮喘吸入器。",
+        "mnemonic": "in- 是『向内』：inhale 就是把气向内吸进来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about Pilates showing the English word 'inhale' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常与健身/医学通用；教练口令 inhale to prepare。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；重音在第二音节。",
+          "evidence": [
+            "美国瑜伽/普拉提口令 inhale, arms up",
+            "医学词 asthma inhaler（哮喘吸入器）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈheɪl",
+          "fastIpa": "ɪnˈheɪl",
+          "notes": "两音节，重音在第二音节；首音节读 /ɪn/。海报标音字形失真，应按美式重标。"
+        },
+        "usageNotes": "海报 gloss『吸气』正确，与 exhale 成对。⚠️ inhale 还用于『吸入（烟雾/粉尘）』的警告语境（do not inhale fumes 勿吸入烟雾）；日常口语说 breathe in 更随意。"
+      }
+    }
+  ]
+}
